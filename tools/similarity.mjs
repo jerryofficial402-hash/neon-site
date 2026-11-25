@@ -1,26 +1,29 @@
-// Near-duplicate check: word 5-gram shingles of each page's main text, Jaccard vs. its most similar sibling.
-// node tools/similarity.mjs <glob-ish prefix regex>   e.g.  "^[a-z-]+-car-shipping/index.html$"
+// How similar are pages of one type to each other? (main-content word 5-gram Jaccard)
+//   node tools/similarity.mjs state|city
 import fs from 'node:fs';
-import path from 'node:path';
 import * as cheerio from 'cheerio';
-const re = new RegExp(process.argv[2]);
-const files = [];
-(function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (/^(node_modules|\.git|tools|\.claude)$/.test(e.name)) continue; const p = path.join(d, e.name); e.isDirectory() ? walk(p) : p.endsWith('.html') && re.test(p.split(path.sep).join('/')) && files.push(p); } })('.');
-const pages = files.map(f => {
+const kind = process.argv[2] || 'state';
+const sm = fs.readFileSync('sitemap.xml', 'utf8');
+let urls = [...sm.matchAll(/<loc>https:\/\/neonautotransport\.com([^<]+)<\/loc>/g)].map(m => m[1]);
+urls = kind === 'state' ? urls.filter(u => /^\/[a-z-]+-car-shipping\/$/.test(u) && !/-to-|-(ca|va)-car-shipping/.test(u))
+  : urls.filter(u => /^\/routes\/city\/[^/]+\/$/.test(u) && !/-to-/.test(u));
+const file = (u) => { const p = u.replace(/^\/|\/$/g, ''); for (const f of [p + '/index.html', p + '.html']) if (fs.existsSync(f)) return f; };
+const shingles = (t) => { const w = t.toLowerCase().replace(/[^a-z0-9$ ]+/g, ' ').split(/\s+/).filter(Boolean); const s = new Set(); for (let i = 0; i + 5 <= w.length; i++) s.add(w.slice(i, i + 5).join(' ')); return [s, w.length]; };
+const data = [];
+for (const u of urls) {
+  const f = file(u); if (!f) continue;
   const $ = cheerio.load(fs.readFileSync(f, 'utf8'));
-  $('script,style,header,footer,nav,noscript,form,.nx-ihero-facts,.nx-mini-quote').remove();
-  const name = f.split(path.sep).join('/').replace(/\/index\.html$|\.html$/, '');
-  // neutralise the page's own place names so templates with swapped names still match
-  const words = $('main').text().toLowerCase().replace(/[^a-z0-9$ ]+/g, ' ').split(/\s+/).filter(Boolean);
-  const sh = new Set(); for (let i = 0; i + 5 <= words.length; i++) sh.add(words.slice(i, i + 5).join(' '));
-  return { name, n: words.length, sh };
+  $('script,style,nav,header,footer,form').remove();
+  const [s, n] = shingles($('main').text() || $('body').text());
+  data.push({ u, s, n });
+}
+const res = data.map(a => {
+  let best = 0, bu = '';
+  for (const b of data) { if (a === b) continue; let inter = 0; for (const x of a.s) if (b.s.has(x)) inter++; const j = inter / (a.s.size + b.s.size - inter); if (j > best) { best = j; bu = b.u; } }
+  // share of this page's text that also appears on ANY other page of the type
+  let shared = 0; for (const x of a.s) if (data.some(b => b !== a && b.s.has(x))) shared++;
+  return { u: a.u, words: a.n, maxSim: +best.toFixed(2), closest: bu, sharedPct: Math.round(100 * shared / Math.max(1, a.s.size)) };
 });
-const rows = pages.map(p => {
-  let best = 0, who = '';
-  for (const q of pages) { if (q === p) continue; let inter = 0; for (const s of p.sh) if (q.sh.has(s)) inter++; const j = inter / (p.sh.size || 1); if (j > best) { best = j; who = q.name; } }
-  return { page: p.name, words: p.n, sharedWithClosest: +(best * 100).toFixed(0), closest: who };
-}).sort((a, b) => b.sharedWithClosest - a.sharedWithClosest);
-fs.writeFileSync('tools/out/similarity.json', JSON.stringify(rows, null, 1));
-const b = [0, 20, 40, 60, 80, 101]; for (let i = 0; i < b.length - 1; i++) console.log(`${b[i]}-${b[i + 1] - 1}% shared:`, rows.filter(r => r.sharedWithClosest >= b[i] && r.sharedWithClosest < b[i + 1]).length);
-rows.slice(0, 12).forEach(r => console.log(r.sharedWithClosest + '%', r.words, r.page, '~', r.closest));
-console.log('...least:'); rows.slice(-6).forEach(r => console.log(r.sharedWithClosest + '%', r.words, r.page));
+res.sort((a, b) => b.sharedPct - a.sharedPct);
+const avg = (k) => Math.round(res.reduce((s, r) => s + r[k], 0) / res.length);
+console.log(JSON.stringify({ kind, pages: res.length, avgWords: avg('words'), avgSharedPct: avg('sharedPct'), top: res.slice(0, 12), bottom: res.slice(-5), all: res.map(r => [r.u, r.words, r.sharedPct]) }, null, 1));
