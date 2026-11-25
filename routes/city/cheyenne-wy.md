@@ -1,232 +1,83 @@
 ---
-title: "Car Shipping Cheyenne, WY | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Cheyenne, WY: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/cheyenne-wy/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Cheyenne, WY with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Cheyenne, WY: Denver $200–$375, Seattle $750–$1,100 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Cheyenne, WY Car Shipping
 
-# Car Shipping in Cheyenne, WY
+Door-to-door car shipping for Cheyenne, WY: about $200–$375 to Denver and $750–$1,100 to Seattle on an open carrier. Nothing to pay until a carrier is assigned.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Cheyenne, WY and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Cheyenne, WY
 
-Planning to ship a car to or from Wyoming? Whether you're relocating to the Equality State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Shipping a sedan between Cheyenne and Denver, CO (about 120 miles) costs roughly **$200–$375** on an open carrier and takes 1–2 days. Longer moves, such as Cheyenne to Seattle, WA (about 1,170 miles), run **$750–$1,100** and 3–5 days. Carriers reach Cheyenne on I-25, I-80 and I-180. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Wyoming  ](/cost-calculator/)
+## Cost to Ship a Car to or from Cheyenne
 
-## Popular Cheyenne Auto Transport Routes
+Cheyenne is the capital and most populous city of Wyoming. These are estimates for one running sedan, in either direction. Short runs like Cheyenne to Denver cost more per mile, because loading and city driving take the same time on any trip; the 1,170-mile move to Seattle works out to about $0.79 a mile.
 
-For a clearer picture of what your Cheyenne car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Cheyenne. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Cheyenne ↔ [Denver, CO](/colorado-car-shipping/) | ~120 mi | $200 – $375 | $300 – $550 | 1–2 days |
+| Cheyenne ↔ [Salt Lake City, UT](/utah-car-shipping/) | ~440 mi | $325 – $575 | $475 – $825 | 2–3 days |
+| Cheyenne ↔ [Albuquerque, NM](/new-mexico-car-shipping/) | ~520 mi | $375 – $650 | $550 – $950 | 2–3 days |
+| Cheyenne ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~1,060 mi | $700 – $1,050 | $1,025 – $1,525 | 2–4 days |
+| Cheyenne ↔ [Dallas, TX](/texas-car-shipping/) | ~870 mi | $575 – $900 | $825 – $1,300 | 2–4 days |
+| Cheyenne ↔ [Seattle, WA](/washington-car-shipping/) | ~1,170 mi | $750 – $1,100 | $1,100 – $1,600 | 3–5 days |
 
-### Top 5 Routes for Car Shipping TO Cheyenne
+Because Cheyenne sits off the busiest carrier lanes, a quote here can run $50–$150 above the same distance between two large metros. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Cheyenne | 923 miles | 2-4 days |  ~$827  
-Florida | Cheyenne | 2136 miles | 5-7 days |  ~$1325  
-Washington | Cheyenne | 2488 miles | 6-8 days |  ~$1458  
-New Jersey | Cheyenne | 1257 miles | 3-5 days |  ~$1221  
-New York | Cheyenne | 1892 miles | 4-6 days |  ~$1162  
-  
-### Top 5 Routes for Car Shipping FROM Cheyenne
+## Car Carrier Pickup and Delivery in Cheyenne
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Cheyenne | California | 963 miles | 2-4 days |  ~$809  
-Cheyenne | Florida | 2176 miles | 5-7 days |  ~$1310  
-Cheyenne | Washington | 2528 miles | 6-8 days |  ~$1223  
-Cheyenne | New Jersey | 1297 miles | 3-5 days |  ~$1327  
-Cheyenne | New York | 1932 miles | 4-6 days |  ~$849  
-  
-## Factors that Affect Wyoming Shipping Prices
+Cheyenne is the capital of Wyoming and the county seat of Laramie County. It was founded in 1867. It sits about 6,063 feet above sea level. A town the size of Cheyenne (about 65,132 people) doesn't get a dedicated truck every day; most carriers fit it in between Denver and other stops. Plan on 2–5 days for pickup, and a meeting point near I-25 helps.
 
-### Distance
+- **Population:** 65,132 people (2020 census), in Laramie County.
+- **Interstates:** I-25, I-80 and I-180 — the routes carriers use to reach Cheyenne.
+- **Nearest large hub:** Denver, CO, about 120 miles away, so many carriers serving that metro also pick up here.
+- **Students:** shipping a car to or from Laramie County Community College? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Cheyenne
 
-### Route
+Lake-effect and winter storms can push a Cheyenne pickup back a day. Carriers keep running, but side streets may not be passable for a 75-foot truck until they're plowed. At 6,063 feet, winter mountain passes on the way in can slow trucks for a day.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+The sweet spot for Cheyenne is usually **late spring through early fall**.
 
-### Season
+## Cities Near Cheyenne We Also Serve
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Laramie, WY car shipping](/routes/city/laramie-wy/) (~50 mi)
+- [Fort Collins, CO car shipping](/routes/city/fort-collins-co/) (~50 mi)
 
-### Vehicle Type
+## Moving to or from Cheyenne
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+Relocating to Cheyenne? Registration in Wyoming goes through the county treasurer in Wyoming. Our [Wyoming car shipping guide](/wyoming-car-shipping/) covers the paperwork and statewide routes. Get a price for your exact Cheyenne address in the [quote calculator](/cost-calculator/); you pay nothing until a carrier with $500,000 cargo insurance is assigned.
 
-### Traffic Patterns
+## Get Your Cheyenne Car Shipping Quote
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Cheyenne Car Shipping FAQs
 
-### Carrier Availability
+### How much does it cost to ship a car from Cheyenne to Denver?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $200–$375 for a sedan on an open carrier for the roughly 120-mile trip, usually 1–2 days after pickup.
 
-### Open vs Enclosed
+### How much does it cost to ship a car from Cheyenne to Seattle?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+About $750–$1,100 on an open carrier and $1,100–$1,600 enclosed for about 1,170 miles. Transit is usually 3–5 days.
 
-### Population Density
+### How long does it take to get a car picked up in Cheyenne?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Usually 2–5 days after you book; carriers often combine Cheyenne with nearby larger cities.
 
-TIPS & TRICKS
+### Which highways do car carriers use to reach Cheyenne?
 
-## Tips & Tricks for Saving on Vehicle Shipping
+Mostly I-25, I-80 and I-180. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-### Off Season Savings
+### What's the nearest big carrier hub to Cheyenne?
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Wyoming, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Cheyenne
-
-Whether you’re relocating to Cheyenne for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Cheyenne, Wyoming. Located near major Wyoming highways like I-80, I-25, Cheyenne is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Cheyenne
-
-Neon makes it easy to find Cheyenne car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Cheyenne. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the high winds and extreme mountain snow common in Wyoming, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Wyoming Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from WY? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Wyoming? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Wyoming? +
-
-For most Wyoming shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in WY
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Wyoming.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Cheyenne
-
-Neon Auto Transport can ship your car to or from Cheyenne or any surrounding area in Wyoming. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Cheyenne
-
-82006, 82052, 82048, 82029, 82038, 82044, 82045, 82052, 82042, 82019, 82035, 82040
-
-#### North Cheyenne
-
-82106, 82152, 82148, 82129, 82138, 82144, 82145, 82152, 82142, 82119, 82135, 82140
-
-#### South Cheyenne
-
-82206, 82252, 82248, 82229, 82238, 82244, 82245, 82252, 82242, 82219, 82235, 82240
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Wyoming Car Shipping Services](/wyoming-car-shipping/)
-  * [Casper Car Shipping](/routes/city/casper-wy/)
-  * [Gillette Car Shipping](/routes/city/gillette-wy/)
-
-
-### Cheyenne Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Cheyenne** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Cheyenne area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Cheyenne Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Denver, CO, about 120 miles away. Salt Lake City, UT (440 miles) and Albuquerque, NM (520 miles) are next, so trucks serving those metros often pick up in Cheyenne on the same trip.

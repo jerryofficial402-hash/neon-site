@@ -1,232 +1,84 @@
 ---
-title: "Car Shipping Vancouver, WA | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Vancouver, WA: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/vancouver-wa/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Vancouver, WA with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Vancouver, WA: Seattle $225–$400, Orlando $1,300–$1,775 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Vancouver, WA Car Shipping
 
-# Car Shipping in Vancouver, WA
+Moving a car in or out of Vancouver? Open-carrier prices start around $225 for the 170-mile run to Seattle, and run $1,300–$1,775 coast to coast to Orlando, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Vancouver, WA and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Vancouver, WA
 
-Planning to ship a car to or from Washington? Whether you're relocating to the Evergreen State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Vancouver is part of the Portland metro area (about 10 miles from Portland), so carriers serving Portland pick up here every week. Shipping a sedan between Vancouver and Seattle, WA (about 170 miles) costs roughly **$225–$400** on an open carrier and takes 1–2 days. Longer moves, such as Vancouver to Orlando, FL (about 3,030 miles), run **$1,300–$1,775** and 6–10 days. Carriers reach Vancouver on I-5 and I-205. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Washington  ](/cost-calculator/)
+## Cost to Ship a Car to or from Vancouver
 
-## Popular Vancouver Auto Transport Routes
+These are estimates for one running sedan, in either direction. Short runs like Vancouver to Seattle cost more per mile, because loading and city driving take the same time on any trip; the 3,030-mile move to Orlando works out to about $0.51 a mile.
 
-For a clearer picture of what your Vancouver car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Vancouver. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Vancouver ↔ [Seattle, WA](/washington-car-shipping/) | ~170 mi | $225 – $400 | $325 – $575 | 1–2 days |
+| Vancouver ↔ [Boise, ID](/idaho-car-shipping/) | ~420 mi | $325 – $575 | $475 – $825 | 2–3 days |
+| Vancouver ↔ [Sacramento, CA](/routes/city/sacramento-ca/) | ~590 mi | $400 – $700 | $575 – $1,025 | 2–3 days |
+| Vancouver ↔ [Dallas, TX](/texas-car-shipping/) | ~1,960 mi | $1,075 – $1,450 | $1,550 – $2,100 | 4–7 days |
+| Vancouver ↔ [New York City, NY](/new-york-car-shipping/) | ~2,930 mi | $1,275 – $1,750 | $1,850 – $2,550 | 6–10 days |
+| Vancouver ↔ [Orlando, FL](/florida-car-shipping/) | ~3,030 mi | $1,300 – $1,775 | $1,875 – $2,575 | 6–10 days |
 
-### Top 5 Routes for Car Shipping TO Vancouver
+Competition among the many carriers serving Vancouver keeps quotes close to the low end of these ranges when your dates are flexible. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Vancouver | 1474 miles | 3-5 days |  ~$1077  
-Florida | Vancouver | 807 miles | 2-4 days |  ~$801  
-New Jersey | Vancouver | 1488 miles | 3-5 days |  ~$1012  
-New York | Vancouver | 1891 miles | 4-6 days |  ~$1281  
-Illinois | Vancouver | 2012 miles | 5-7 days |  ~$1064  
-  
-### Top 5 Routes for Car Shipping FROM Vancouver
+## Car Carrier Pickup and Delivery in Vancouver
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Vancouver | California | 1428 miles | 3-5 days |  ~$917  
-Vancouver | Florida | 761 miles | 2-4 days |  ~$952  
-Vancouver | New Jersey | 1442 miles | 3-5 days |  ~$789  
-Vancouver | New York | 1845 miles | 4-6 days |  ~$1080  
-Vancouver | Illinois | 1966 miles | 5-7 days |  ~$1570  
-  
-## Factors that Affect Washington Shipping Prices
+Vancouver is the county seat of Clark County. It was founded in 1825. Carriers pass through Vancouver every week, so pickup is usually set within 1–3 days of booking. Downtown blocks, apartment complexes and gated communities often can't fit a 75-foot car hauler; the driver will then meet you at a wide street or store parking lot nearby.
 
-### Distance
+- **Population:** 190,915 people (2020 census), in Clark County.
+- **Interstates:** I-5 and I-205 — the routes carriers use to reach Vancouver.
+- **Metro area:** Portland, about 10 miles away — one of the busiest car carrier hubs in the region.
+- **Students:** shipping a car to or from Clark College? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Vancouver
 
-### Route
+Rain is common from October to May but rarely delays carriers on the interstates. Snow on mountain passes such as Snoqualmie or the Siskiyous can add a day in winter.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+If you can choose, **late spring through early fall** tends to give Vancouver shippers the easiest scheduling.
 
-### Season
+## Cities Near Vancouver We Also Serve
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Portland, OR car shipping](/routes/city/portland-or/) (~10 mi)
+- [Gresham, OR car shipping](/routes/city/gresham-or/) (~15 mi)
+- [Salem, OR car shipping](/routes/city/salem-or/) (~60 mi)
 
-### Vehicle Type
+## Relocating to Vancouver, WA
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+Moving to Vancouver? New Washington residents title and register their car with the Washington Department of Licensing. Our [Washington car shipping guide](/washington-car-shipping/) covers the paperwork and statewide routes. To book, enter your Vancouver ZIP (such as 98660) in the [quote calculator](/cost-calculator/); we offer the job to carriers already running I-5, each carrying $500,000 in cargo insurance.
 
-### Traffic Patterns
+## Get Your Vancouver Car Shipping Quote
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Vancouver Car Shipping FAQs
 
-### Carrier Availability
+### How much does it cost to ship a car from Vancouver to Seattle?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $225–$400 for a sedan on an open carrier for the roughly 170-mile trip, usually 1–2 days after pickup.
 
-### Open vs Enclosed
+### How much does it cost to ship a car from Vancouver to Orlando?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+About $1,300–$1,775 on an open carrier and $1,875–$2,575 enclosed for about 3,030 miles. Transit is usually 6–10 days.
 
-### Population Density
+### How long does it take to get a car picked up in Vancouver?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Usually 1–3 days after you book, because carriers pass through Vancouver every week.
 
-TIPS & TRICKS
+### Which highways do car carriers use to reach Vancouver?
 
-## Tips & Tricks for Saving on Vehicle Shipping
+Mostly I-5 and I-205. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-### Off Season Savings
+### Is Vancouver part of a carrier hub?
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Washington, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Vancouver
-
-Whether you’re relocating to Vancouver for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Vancouver, Washington. Located near major Washington highways like I-5, I-90, Vancouver is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Vancouver
-
-Neon makes it easy to find Vancouver car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Vancouver. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the heavy rain and Cascade mountain snow common in Washington, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Washington Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from WA? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Washington? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Washington? +
-
-For most Washington shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in WA
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Washington.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Vancouver
-
-Neon Auto Transport can ship your car to or from Vancouver or any surrounding area in Washington. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Vancouver
-
-98009, 98018, 98021, 98005, 98027, 98040, 98007, 98030, 98052, 98053, 98051, 98018
-
-#### North Vancouver
-
-98109, 98118, 98121, 98105, 98127, 98140, 98107, 98130, 98152, 98153, 98151, 98118
-
-#### South Vancouver
-
-98209, 98218, 98221, 98205, 98227, 98240, 98207, 98230, 98252, 98253, 98251, 98218
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Washington Car Shipping Services](/washington-car-shipping/)
-  * [San Diego Ca To Seattle Car Shipping](/routes/city/san-diego-ca-to-seattle-wa/)
-  * [Seattle Car Shipping](/routes/city/seattle-wa/)
-
-
-### Vancouver Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Vancouver** utilize primary commercial freight routes including **I-5 and I-90**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Vancouver area.
-
-#### Pacific Northwest Interstate Corridor
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Vancouver Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Yes. Vancouver is in the Portland metro area, about 10 miles from Portland, so carriers pick up here every week. The next big hubs are Seattle, WA (170 miles) and Boise, ID (420 miles).

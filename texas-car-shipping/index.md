@@ -182,7 +182,7 @@ A huge share of Texas auto transport never crosses state lines — it’s Texans
 
   * **Registration deadline** — new Texas residents are generally required to register their vehicle with the [county tax office](https://www.txdmv.gov/motorists/new-to-texas) within 30 days of establishing residency.
 
-  * **Safety and emissions inspection** — Texas requires an annual vehicle safety inspection as part of registration. Vehicles registered in several major metro counties — including Dallas-Fort Worth, Houston-Galveston-Brazoria, Austin, and El Paso — also require an emissions test.
+  * **Safety and emissions inspection** — Since January 1, 2025, regular passenger cars no longer need a Texas safety inspection; a $7.50 inspection program fee is paid with registration instead. Vehicles registered in several major metro counties — including Dallas-Fort Worth, Houston-Galveston-Brazoria, Austin, and El Paso — also require an emissions test.
 
   * **Non-running vehicles** — if your car doesn’t start or drive, tell your transporter before pickup, not at the curb. Winch-loading typically adds $100–$250 to the price.
 

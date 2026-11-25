@@ -495,6 +495,16 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Abhi Google ki taraf se baaqi (hafton mein):** GSC Enhancements — Product snippets (13) aur Merchant listings (21) 0 par aane chahiye; Review snippets kam honge (sirf homepage/reviews); Pages report mein naye pages index. **Check: 3 Dec, 9 Dec.** Tab tak "done" nahi.
 **Agla content kaam:** state pages "Crawled – currently not indexed" — kitne state pages is haal mein hain, sample check karke unka content behtar karna.
 
+### 3p. 196 city pages (/routes/city/…) — rebuilt unique from data (owner: "sab unique karo")
+
+**Kyun:** GSC (sitemap filter): sirf 121/435 indexed; 204 city pages 70–96% ek doosre ki copy (Charleston SC vs WV 0.79), aur purane pages mein ghalat data (Florida→Charleston WV "2,464 mi"). 90 din: city pages 2 clicks / 1.79K impressions.
+
+**Kya kiya:** `tools/city-data.mjs` + `tools/city-enrich.mjs` (204 shehar: coords, population, county, interstates, founded, rivers, capital/county seat) → `tools/city-gen.mjs` → 196 pages (~1,030 words). Similarity avg 0.33 (pehle ~0.78). QA: 0 errors. Texas page ki purani "annual safety inspection" line theek.
+**Baaqi:** Alaska/Hawaii ke 8 city pages (alag research).
+
+**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+**Check (live ke baad):** GSC Pages (sitemap filter) — indexed 121 se upar; city pages ki impressions.
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |

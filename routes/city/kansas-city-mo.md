@@ -1,232 +1,85 @@
 ---
-title: "Car Shipping Kansas City, MO | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Kansas City, MO: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/kansas-city-mo/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Kansas City, MO with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Kansas City, MO: Omaha $250–$425, Los Angeles $975–$1,325 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Kansas City, MO Car Shipping
 
-# Car Shipping in Kansas City, MO
+Auto transport to and from Kansas City and the rest of Jackson County. Shipping a car to Omaha, NE costs about $250–$425, and a long move to Los Angeles, CA about $975–$1,325 on an open carrier, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Kansas City, MO and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Kansas City, MO
 
-Planning to ship a car to or from Missouri? Whether you're relocating to the Show Me State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Shipping a sedan between Kansas City and Omaha, NE (about 200 miles) costs roughly **$250–$425** on an open carrier and takes 1–2 days. Longer moves, such as Kansas City to Los Angeles, CA (about 1,620 miles), run **$975–$1,325** and 4–7 days. Carriers reach Kansas City on I-70, I-435 and I-470. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Missouri  ](/cost-calculator/)
+## Cost to Ship a Car to or from Kansas City
 
-## Popular Kansas City Auto Transport Routes
+These are estimates for one running sedan, in either direction. From Kansas City that works out to about $1.69 a mile to Omaha and $0.71 a mile to Los Angeles.
 
-For a clearer picture of what your Kansas City car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Kansas City. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Kansas City ↔ [Omaha, NE](/nebraska-car-shipping/) | ~200 mi | $250 – $425 | $375 – $625 | 1–2 days |
+| Kansas City ↔ [St. Louis, MO](/missouri-car-shipping/) | ~290 mi | $275 – $475 | $400 – $700 | 1–2 days |
+| Kansas City ↔ [Oklahoma City, OK](/oklahoma-car-shipping/) | ~350 mi | $300 – $525 | $425 – $750 | 2–3 days |
+| Kansas City ↔ [Orlando, FL](/florida-car-shipping/) | ~1,260 mi | $825 – $1,175 | $1,200 – $1,700 | 3–5 days |
+| Kansas City ↔ [Phoenix, AZ](/arizona-car-shipping/) | ~1,260 mi | $825 – $1,175 | $1,200 – $1,700 | 3–5 days |
+| Kansas City ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~1,620 mi | $975 – $1,325 | $1,425 – $1,925 | 4–7 days |
 
-### Top 5 Routes for Car Shipping TO Kansas City
+Large metros like Kansas City get the best per-mile rates, because a full truck is easy to fill here. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Kansas City | 835 miles | 2-4 days |  ~$1461  
-Florida | Kansas City | 1526 miles | 3-5 days |  ~$871  
-Washington | Kansas City | 2431 miles | 6-8 days |  ~$936  
-New Jersey | Kansas City | 1883 miles | 4-6 days |  ~$755  
-New York | Kansas City | 1047 miles | 2-4 days |  ~$1508  
-  
-### Top 5 Routes for Car Shipping FROM Kansas City
+## Car Carrier Pickup and Delivery in Kansas City
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Kansas City | California | 802 miles | 2-4 days |  ~$1299  
-Kansas City | Florida | 1493 miles | 3-5 days |  ~$965  
-Kansas City | Washington | 2398 miles | 6-8 days |  ~$761  
-Kansas City | New Jersey | 1850 miles | 4-6 days |  ~$1480  
-Kansas City | New York | 1014 miles | 2-4 days |  ~$1139  
-  
-## Factors that Affect Missouri Shipping Prices
+Kansas City is the county seat of Jackson County and on the Missouri River. It was founded in 1853. With a population of 508,090, Kansas City is on the regular schedule of most long-haul car carriers, and a pickup date is usually confirmed within 1–3 days. If your street is narrow or gated, plan to meet the truck at a nearby lot.
 
-### Distance
+- **Population:** 508,090 people (2020 census), in Jackson County.
+- **Interstates:** I-70, I-435 and I-470 — the routes carriers use to reach Kansas City.
+- **Nearest large hub:** Omaha, NE, about 200 miles away.
+- **Students:** shipping a car to or from University of Missouri? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Kansas City
 
-### Route
+Kansas City has few weather delays. Plan around holidays and the summer moving rush instead, which affect timing far more than rain or snow here.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+For the best mix of price and reliable timing in Kansas City, ship in **fall and early spring**.
 
-### Season
+## Cities Near Kansas City We Also Serve
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Kansas City, KS car shipping](/routes/city/kansas-city-ks/) (~10 mi)
+- [Overland Park, KS car shipping](/routes/city/overland-park-ks/) (~10 mi)
+- [Olathe, KS car shipping](/routes/city/olathe-ks/) (~20 mi)
+- [Topeka, KS car shipping](/routes/city/topeka-ks/) (~75 mi)
 
-### Vehicle Type
+## New in Kansas City?
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+If Kansas City is your new home, you'll register the car with the Missouri Department of Revenue once it arrives. Our [Missouri car shipping guide](/missouri-car-shipping/) covers the paperwork and statewide routes. Booking takes a minute in our [quote calculator](/cost-calculator/) (start with Kansas City ZIP 64101); every carrier we assign carries $500,000 in cargo insurance.
 
-### Traffic Patterns
+## Get Your Kansas City Car Shipping Quote
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Kansas City Car Shipping FAQs
 
-### Carrier Availability
+### How much does it cost to ship a car from Kansas City to Omaha?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $250–$425 for a sedan on an open carrier for the roughly 200-mile trip, usually 1–2 days after pickup.
 
-### Open vs Enclosed
+### How much does it cost to ship a car from Kansas City to Los Angeles?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+About $975–$1,325 on an open carrier and $1,425–$1,925 enclosed for about 1,620 miles. Transit is usually 4–7 days.
 
-### Population Density
+### How long does it take to get a car picked up in Kansas City?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Usually 1–3 days after you book, because carriers pass through Kansas City every week.
 
-TIPS & TRICKS
+### Which highways do car carriers use to reach Kansas City?
 
-## Tips & Tricks for Saving on Vehicle Shipping
+Mostly I-70, I-435 and I-470. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-### Off Season Savings
+### What's the nearest big carrier hub to Kansas City?
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Missouri, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Kansas City
-
-Whether you’re relocating to Kansas City for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Kansas City, Missouri. Located near major Missouri highways like I-70, I-44, I-55, Kansas City is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Kansas City
-
-Neon makes it easy to find Kansas City car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Kansas City. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the central US variable weather patterns common in Missouri, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Missouri Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from MO? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Missouri? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Missouri? +
-
-For most Missouri shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in MO
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Missouri.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Kansas City
-
-Neon Auto Transport can ship your car to or from Kansas City or any surrounding area in Missouri. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Kansas City
-
-63017, 63017, 63007, 63048, 63039, 63056, 63045, 63022, 63041, 63028, 63030, 63038
-
-#### North Kansas City
-
-63117, 63117, 63107, 63148, 63139, 63156, 63145, 63122, 63141, 63128, 63130, 63138
-
-#### South Kansas City
-
-63217, 63217, 63207, 63248, 63239, 63256, 63245, 63222, 63241, 63228, 63230, 63238
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Missouri Car Shipping Services](/missouri-car-shipping/)
-  * [Columbia Car Shipping](/routes/city/columbia-mo/)
-  * [Springfield Car Shipping](/routes/city/springfield-mo/)
-
-
-### Kansas City Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Kansas City** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Kansas City area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Kansas City Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Omaha, NE, about 200 miles away. St. Louis, MO (290 miles) and Oklahoma City, OK (350 miles) are next, so trucks serving those metros often pick up in Kansas City on the same trip.

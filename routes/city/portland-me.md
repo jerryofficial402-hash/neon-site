@@ -1,232 +1,89 @@
 ---
-title: "Car Shipping Portland, ME | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Portland, ME: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/portland-me/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Portland, ME with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Portland, ME: Boston $200–$375, Los Angeles $1,350–$1,825 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Portland, ME Car Shipping
 
-# Car Shipping in Portland, ME
+Door-to-door car shipping for Portland, ME: about $200–$375 to Boston and $1,350–$1,825 to Los Angeles on an open carrier. Nothing to pay until a carrier is assigned.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Portland, ME and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Portland, ME
 
-Planning to ship a car to or from Maine? Whether you're relocating to the Pine Tree State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+From Portland, the nearest major hub is Boston, MA: about 120 miles, **$200–$375** and 1–2 days on an open carrier. The longest common move, to Los Angeles, CA, is about 3,150 miles, **$1,350–$1,825** and 6–10 days. Carriers reach Portland on I-295 and I-95. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Maine  ](/cost-calculator/)
+## Cost to Ship a Car to or from Portland
 
-## Popular Portland Auto Transport Routes
+Portland is the most populous city in Maine. These are estimates for one running sedan, in either direction. Short runs like Portland to Boston cost more per mile, because loading and city driving take the same time on any trip; the 3,150-mile move to Los Angeles works out to about $0.50 a mile.
 
-For a clearer picture of what your Portland car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Portland. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Portland ↔ [Boston, MA](/massachusetts-car-shipping/) | ~120 mi | $200 – $375 | $300 – $550 | 1–2 days |
+| Portland ↔ [New York City, NY](/new-york-car-shipping/) | ~340 mi | $300 – $500 | $425 – $725 | 2–3 days |
+| Portland ↔ [Philadelphia, PA](/pennsylvania-car-shipping/) | ~430 mi | $325 – $575 | $475 – $825 | 2–3 days |
+| Portland ↔ [Orlando, FL](/florida-car-shipping/) | ~1,460 mi | $925 – $1,275 | $1,350 – $1,850 | 3–5 days |
+| Portland ↔ [Dallas, TX](/texas-car-shipping/) | ~1,940 mi | $1,050 – $1,450 | $1,525 – $2,100 | 4–7 days |
+| Portland ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~3,150 mi | $1,350 – $1,825 | $1,950 – $2,650 | 6–10 days |
 
-### Top 5 Routes for Car Shipping TO Portland
+Because Portland sits off the busiest carrier lanes, a quote here can run $50–$150 above the same distance between two large metros. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Portland | 2390 miles | 5-7 days |  ~$1439  
-Florida | Portland | 1152 miles | 2-4 days |  ~$1532  
-Washington | Portland | 1201 miles | 3-5 days |  ~$1000  
-New Jersey | Portland | 1463 miles | 3-5 days |  ~$1062  
-New York | Portland | 1840 miles | 4-6 days |  ~$1112  
-  
-### Top 5 Routes for Car Shipping FROM Portland
+## Car Carrier Pickup and Delivery in Portland
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Portland | California | 2389 miles | 5-7 days |  ~$1221  
-Portland | Florida | 1151 miles | 2-4 days |  ~$1190  
-Portland | Washington | 1200 miles | 3-5 days |  ~$902  
-Portland | New Jersey | 1462 miles | 3-5 days |  ~$1312  
-Portland | New York | 1839 miles | 4-6 days |  ~$1190  
-  
-## Factors that Affect Maine Shipping Prices
+Portland is the county seat of Cumberland County. It was founded in 1632. A town the size of Portland (about 68,408 people) doesn't get a dedicated truck every day; most carriers fit it in between Boston and other stops. Plan on 2–5 days for pickup, and a meeting point near I-295 helps.
 
-### Distance
+- **Population:** 68,408 people (2020 census), in Cumberland County.
+- **Interstates:** I-295 and I-95 — the routes carriers use to reach Portland.
+- **Nearest large hub:** Boston, MA, about 120 miles away, so many carriers serving that metro also pick up here.
+- **Students:** shipping a car to or from University of Southern Maine? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Portland
 
-### Route
+Winters around Portland bring snow and road salt. Storms can delay pickups by a day, and drivers may meet you on a plowed main road if side streets aren't cleared. Washing off salt before pickup makes the inspection more accurate.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+Portland is in snowbird country. Southbound trucks to Florida and Arizona fill up from October to December, and northbound ones from March to May; if your dates are flexible, avoid those windows.
 
-### Season
+The sweet spot for Portland is usually **late spring through early fall**.
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+## Cities Near Portland We Also Serve
 
-### Vehicle Type
+- [South Portland, ME car shipping](/routes/city/south-portland-me/) (~5 mi)
+- [Lewiston, ME car shipping](/routes/city/lewiston-me/) (~35 mi)
+- [Concord, NH car shipping](/routes/city/concord-nh/) (~85 mi)
+- [Derry, NH car shipping](/routes/city/derry-nh/) (~90 mi)
+- [Manchester, NH car shipping](/routes/city/manchester-nh/) (~90 mi)
+- [Nashua, NH car shipping](/routes/city/nashua-nh/) (~105 mi)
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+## Moving to or from Portland
 
-### Traffic Patterns
+Relocating to Portland? Registration in Maine goes through the Maine BMV. Our [Maine car shipping guide](/maine-car-shipping/) covers the paperwork and statewide routes. Get a price for your exact Portland address in the [quote calculator](/cost-calculator/); you pay nothing until a carrier with $500,000 cargo insurance is assigned.
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Get Your Portland Car Shipping Quote
 
-### Carrier Availability
+## Portland Car Shipping FAQs
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+### How much does it cost to ship a car from Portland to Boston?
 
-### Open vs Enclosed
+About $200–$375 for a sedan on an open carrier for the roughly 120-mile trip, usually 1–2 days after pickup.
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+### How much does it cost to ship a car from Portland to Los Angeles?
 
-### Population Density
+About $1,350–$1,825 on an open carrier and $1,950–$2,650 enclosed for about 3,150 miles. Transit is usually 6–10 days.
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+### How long does it take to get a car picked up in Portland?
 
-TIPS & TRICKS
+Usually 2–5 days after you book; carriers often combine Portland with nearby larger cities.
 
-## Tips & Tricks for Saving on Vehicle Shipping
+### Which highways do car carriers use to reach Portland?
 
-### Off Season Savings
+Mostly I-295 and I-95. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
+### What's the nearest big carrier hub to Portland?
 
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Maine, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Portland
-
-Whether you’re relocating to Portland for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Portland, Maine. Located near major Maine highways like I-95, Portland is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Portland
-
-Neon makes it easy to find Portland car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Portland. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the extreme northern winter snowfalls common in Maine, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Maine Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from ME? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Maine? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Maine? +
-
-For most Maine shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in ME
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Maine.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Portland
-
-Neon Auto Transport can ship your car to or from Portland or any surrounding area in Maine. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Portland
-
-3914, 3950, 3909, 3932, 3952, 3913, 3913, 3957, 3954, 3958, 3928, 3936
-
-#### North Portland
-
-4014, 4050, 4009, 4032, 4052, 4013, 4013, 4057, 4054, 4058, 4028, 4036
-
-#### South Portland
-
-4114, 4150, 4109, 4132, 4152, 4113, 4113, 4157, 4154, 4158, 4128, 4136
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Maine Car Shipping Services](/maine-car-shipping/)
-  * [Bangor Car Shipping](/routes/city/bangor-me/)
-  * [Lewiston Car Shipping](/routes/city/lewiston-me/)
-
-
-### Portland Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Portland** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Portland area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Portland Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Boston, MA, about 120 miles away. New York City, NY (340 miles) and Philadelphia, PA (430 miles) are next, so trucks serving those metros often pick up in Portland on the same trip.

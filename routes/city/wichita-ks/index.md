@@ -1,232 +1,78 @@
 ---
-title: "Car Shipping Wichita, KS | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Wichita, KS: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/wichita-ks/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Wichita, KS with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Wichita, KS: Oklahoma City $225–$400, Los Angeles $900–$1,250 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Wichita, KS Car Shipping
 
-# Car Shipping in Wichita, KS
+Moving a car in or out of Wichita? Open-carrier prices start around $225 for the 180-mile run to Oklahoma City, and run $900–$1,250 coast to coast to Los Angeles, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Wichita, KS and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Wichita, KS
 
-Planning to ship a car to or from Kansas? Whether you're relocating to the Sunflower State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Shipping a sedan between Wichita and Oklahoma City, OK (about 180 miles) costs roughly **$225–$400** on an open carrier and takes 1–2 days. Longer moves, such as Wichita to Los Angeles, CA (about 1,430 miles), run **$900–$1,250** and 3–5 days. Carriers reach Wichita on I-135, I-235 and I-35. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Kansas  ](/cost-calculator/)
+## Cost to Ship a Car to or from Wichita
 
-## Popular Wichita Auto Transport Routes
+These are estimates for one running sedan, in either direction. Short runs like Wichita to Oklahoma City cost more per mile, because loading and city driving take the same time on any trip; the 1,430-mile move to Los Angeles works out to about $0.75 a mile.
 
-For a clearer picture of what your Wichita car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Wichita. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Wichita ↔ [Oklahoma City, OK](/oklahoma-car-shipping/) | ~180 mi | $225 – $400 | $325 – $575 | 1–2 days |
+| Wichita ↔ [Kansas City, MO](/missouri-car-shipping/) | ~210 mi | $250 – $425 | $375 – $625 | 1–2 days |
+| Wichita ↔ [Omaha, NE](/nebraska-car-shipping/) | ~310 mi | $275 – $475 | $400 – $700 | 2–3 days |
+| Wichita ↔ [Orlando, FL](/florida-car-shipping/) | ~1,340 mi | $875 – $1,225 | $1,275 – $1,775 | 3–5 days |
+| Wichita ↔ [Phoenix, AZ](/arizona-car-shipping/) | ~1,050 mi | $675 – $1,025 | $975 – $1,475 | 2–4 days |
+| Wichita ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~1,430 mi | $900 – $1,250 | $1,300 – $1,825 | 3–5 days |
 
-### Top 5 Routes for Car Shipping TO Wichita
+Competition among the many carriers serving Wichita keeps quotes close to the low end of these ranges when your dates are flexible. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Wichita | 1928 miles | 4-6 days |  ~$1206  
-Florida | Wichita | 1577 miles | 3-5 days |  ~$1520  
-Washington | Wichita | 918 miles | 2-4 days |  ~$1083  
-New Jersey | Wichita | 1441 miles | 3-5 days |  ~$1246  
-New York | Wichita | 2591 miles | 6-8 days |  ~$872  
-  
-### Top 5 Routes for Car Shipping FROM Wichita
+## Car Carrier Pickup and Delivery in Wichita
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Wichita | California | 1922 miles | 4-6 days |  ~$750  
-Wichita | Florida | 1571 miles | 3-5 days |  ~$989  
-Wichita | Washington | 912 miles | 2-4 days |  ~$1275  
-Wichita | New Jersey | 1435 miles | 3-5 days |  ~$880  
-Wichita | New York | 2585 miles | 6-8 days |  ~$1017  
-  
-## Factors that Affect Kansas Shipping Prices
+Wichita is the county seat of Sedgwick County. It was founded in 1868. Carriers pass through Wichita every week, so pickup is usually set within 1–3 days of booking. Downtown blocks, apartment complexes and gated communities often can't fit a 75-foot car hauler; the driver will then meet you at a wide street or store parking lot nearby.
 
-### Distance
+- **Population:** 397,532 people (2020 census), in Sedgwick County.
+- **Interstates:** I-135, I-235 and I-35 — the routes carriers use to reach Wichita.
+- **Nearest large hub:** Oklahoma City, OK, about 180 miles away.
+- **Students:** shipping a car to or from Wichita State University? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Wichita
 
-### Route
+Wichita has few weather delays. Plan around holidays and the summer moving rush instead, which affect timing far more than rain or snow here.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+If you can choose, **fall and early spring** tends to give Wichita shippers the easiest scheduling.
 
-### Season
+## Relocating to Wichita, KS
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+Moving to Wichita? New Kansas residents title and register their car with the Kansas Department of Revenue (through your county treasurer). Our [Kansas car shipping guide](/kansas-car-shipping/) covers the paperwork and statewide routes. To book, enter your Wichita ZIP (such as 67201) in the [quote calculator](/cost-calculator/); we offer the job to carriers already running I-135, each carrying $500,000 in cargo insurance.
 
-### Vehicle Type
+## Get Your Wichita Car Shipping Quote
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+## Wichita Car Shipping FAQs
 
-### Traffic Patterns
+### How much does it cost to ship a car from Wichita to Oklahoma City?
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+About $225–$400 for a sedan on an open carrier for the roughly 180-mile trip, usually 1–2 days after pickup.
 
-### Carrier Availability
+### How much does it cost to ship a car from Wichita to Los Angeles?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $900–$1,250 on an open carrier and $1,300–$1,825 enclosed for about 1,430 miles. Transit is usually 3–5 days.
 
-### Open vs Enclosed
+### How long does it take to get a car picked up in Wichita?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+Usually 1–3 days after you book, because carriers pass through Wichita every week.
 
-### Population Density
+### Which highways do car carriers use to reach Wichita?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Mostly I-135, I-235 and I-35. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-TIPS & TRICKS
+### What's the nearest big carrier hub to Wichita?
 
-## Tips & Tricks for Saving on Vehicle Shipping
-
-### Off Season Savings
-
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Kansas, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Wichita
-
-Whether you’re relocating to Wichita for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Wichita, Kansas. Located near major Kansas highways like I-70, I-35, Wichita is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Wichita
-
-Neon makes it easy to find Wichita car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Wichita. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the tornado alley winds and severe storms common in Kansas, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Kansas Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from KS? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Kansas? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Kansas? +
-
-For most Kansas shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in KS
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Kansas.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Wichita
-
-Neon Auto Transport can ship your car to or from Wichita or any surrounding area in Kansas. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Wichita
-
-66010, 66048, 66018, 66038, 66013, 66014, 66018, 66016, 66058, 66030, 66056, 66049
-
-#### North Wichita
-
-66110, 66148, 66118, 66138, 66113, 66114, 66118, 66116, 66158, 66130, 66156, 66149
-
-#### South Wichita
-
-66210, 66248, 66218, 66238, 66213, 66214, 66218, 66216, 66258, 66230, 66256, 66249
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Kansas Car Shipping Services](/kansas-car-shipping/)
-  * [Kansas City Car Shipping](/routes/city/kansas-city-ks/)
-  * [Olathe Car Shipping](/routes/city/olathe-ks/)
-
-
-### Wichita Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Wichita** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Wichita area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Wichita Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Oklahoma City, OK, about 180 miles away. Kansas City, MO (210 miles) and Omaha, NE (310 miles) are next, so trucks serving those metros often pick up in Wichita on the same trip.

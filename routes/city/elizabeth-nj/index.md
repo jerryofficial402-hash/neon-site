@@ -1,232 +1,89 @@
 ---
-title: "Car Shipping Elizabeth, NJ | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Elizabeth, NJ: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/elizabeth-nj/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Elizabeth, NJ with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Elizabeth, NJ: Philadelphia $200–$350, Los Angeles $1,275–$1,750 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Elizabeth, NJ Car Shipping
 
-# Car Shipping in Elizabeth, NJ
+Door-to-door car shipping for Elizabeth, NJ: about $200–$350 to Philadelphia and $1,275–$1,750 to Los Angeles on an open carrier. Nothing to pay until a carrier is assigned.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Elizabeth, NJ and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Elizabeth, NJ
 
-Planning to ship a car to or from New Jersey? Whether you're relocating to the Garden State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Elizabeth is part of the New York City metro area (about 10 miles from New York City), so carriers serving New York City pick up here every week. From Elizabeth, the next major hub beyond New York City is Philadelphia, PA: about 80 miles, **$200–$350** and 1–2 days on an open carrier. The longest common move, to Los Angeles, CA, is about 2,920 miles, **$1,275–$1,750** and 6–10 days. Carriers reach Elizabeth on I-95 and I-278. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for New Jersey  ](/cost-calculator/)
+## Cost to Ship a Car to or from Elizabeth
 
-## Popular Elizabeth Auto Transport Routes
+These are estimates for one running sedan, in either direction. Short runs like Elizabeth to Philadelphia cost more per mile, because loading and city driving take the same time on any trip; the 2,920-mile move to Los Angeles works out to about $0.52 a mile.
 
-For a clearer picture of what your Elizabeth car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Elizabeth. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Elizabeth ↔ [Philadelphia, PA](/pennsylvania-car-shipping/) | ~80 mi | $200 – $350 | $300 – $500 | 1–2 days |
+| Elizabeth ↔ [Washington, DC](/washington-dc-car-shipping/) | ~230 mi | $250 – $425 | $375 – $625 | 1–2 days |
+| Elizabeth ↔ [Boston, MA](/massachusetts-car-shipping/) | ~240 mi | $250 – $450 | $375 – $650 | 1–2 days |
+| Elizabeth ↔ [Orlando, FL](/florida-car-shipping/) | ~1,120 mi | $725 – $1,075 | $1,050 – $1,550 | 3–5 days |
+| Elizabeth ↔ [Dallas, TX](/texas-car-shipping/) | ~1,630 mi | $975 – $1,325 | $1,425 – $1,925 | 4–7 days |
+| Elizabeth ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~2,920 mi | $1,275 – $1,750 | $1,850 – $2,550 | 6–10 days |
 
-### Top 5 Routes for Car Shipping TO Elizabeth
+Busy lanes in and out of Elizabeth keep prices competitive, so you'll usually pay less per mile than from a small town. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Elizabeth | 2030 miles | 5-7 days |  ~$1572  
-Florida | Elizabeth | 803 miles | 2-4 days |  ~$825  
-Washington | Elizabeth | 2210 miles | 5-7 days |  ~$1567  
-New York | Elizabeth | 1338 miles | 3-5 days |  ~$1318  
-Illinois | Elizabeth | 2022 miles | 5-7 days |  ~$1093  
-  
-### Top 5 Routes for Car Shipping FROM Elizabeth
+## Car Carrier Pickup and Delivery in Elizabeth
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Elizabeth | California | 1988 miles | 5-7 days |  ~$1054  
-Elizabeth | Florida | 761 miles | 2-4 days |  ~$1215  
-Elizabeth | Washington | 2168 miles | 5-7 days |  ~$1017  
-Elizabeth | New York | 1296 miles | 3-5 days |  ~$1501  
-Elizabeth | Illinois | 1980 miles | 5-7 days |  ~$1558  
-  
-## Factors that Affect New Jersey Shipping Prices
+Elizabeth is the county seat of Union County. It was founded in 1665. Because so many carriers already run through Elizabeth on I-95 and I-278, getting a truck here is rarely the problem; expect pickup 1–3 days after you book. Tight downtown and apartment streets may mean a short meet-up nearby.
 
-### Distance
+- **Population:** 137,298 people (2020 census), in Union County.
+- **Interstates:** I-95 and I-278 — the routes carriers use to reach Elizabeth.
+- **Metro area:** New York City, about 10 miles away — one of the busiest car carrier hubs in the region.
+- **Students:** shipping a car to or from Rutgers University? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Elizabeth
 
-### Route
+From December to March, snow and road salt are the main things that slow shipments around Elizabeth. Clear the driveway or meet the truck on a plowed road, and rinse the salt off first so the inspection is accurate.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+Elizabeth is in snowbird country. Southbound trucks to Florida and Arizona fill up from October to December, and northbound ones from March to May; if your dates are flexible, avoid those windows.
 
-### Season
+The sweet spot for Elizabeth is usually **late spring through early fall**.
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+## Cities Near Elizabeth We Also Serve
 
-### Vehicle Type
+- [Newark, NJ car shipping](/routes/city/newark-nj/) (~5 mi)
+- [Jersey City, NJ car shipping](/routes/city/jersey-city-nj/) (~10 mi)
+- [New York City, NY car shipping](/routes/city/new-york-city-ny/) (~15 mi)
+- [Paterson, NJ car shipping](/routes/city/paterson-nj/) (~20 mi)
+- [Yonkers, NY car shipping](/routes/city/yonkers-ny/) (~30 mi)
+- [Stamford, CT car shipping](/routes/city/stamford-ct/) (~55 mi)
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+## Moving to or from Elizabeth
 
-### Traffic Patterns
+Relocating to Elizabeth? Registration in New Jersey goes through the New Jersey MVC. Our [New Jersey car shipping guide](/new-jersey-car-shipping/) covers the paperwork and statewide routes. Get a price for your exact Elizabeth address in the [quote calculator](/cost-calculator/); you pay nothing until a carrier with $500,000 cargo insurance is assigned.
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Get Your Elizabeth Car Shipping Quote
 
-### Carrier Availability
+## Elizabeth Car Shipping FAQs
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+### How much does it cost to ship a car from Elizabeth to Philadelphia?
 
-### Open vs Enclosed
+About $200–$350 for a sedan on an open carrier for the roughly 80-mile trip, usually 1–2 days after pickup.
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+### How much does it cost to ship a car from Elizabeth to Los Angeles?
 
-### Population Density
+About $1,275–$1,750 on an open carrier and $1,850–$2,550 enclosed for about 2,920 miles. Transit is usually 6–10 days.
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+### How long does it take to get a car picked up in Elizabeth?
 
-TIPS & TRICKS
+Usually 1–3 days after you book, because carriers pass through Elizabeth every week.
 
-## Tips & Tricks for Saving on Vehicle Shipping
+### Which highways do car carriers use to reach Elizabeth?
 
-### Off Season Savings
+Mostly I-95 and I-278. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
+### Is Elizabeth part of a carrier hub?
 
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in New Jersey, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Elizabeth
-
-Whether you’re relocating to Elizabeth for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Elizabeth, New Jersey. Located near major New Jersey highways like I-95 (NJ Turnpike), I-80, Elizabeth is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Elizabeth
-
-Neon makes it easy to find Elizabeth car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Elizabeth. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the variable coastal and winter weather common in New Jersey, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## New Jersey Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from NJ? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from New Jersey? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in New Jersey? +
-
-For most New Jersey shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in NJ
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from New Jersey.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Elizabeth
-
-Neon Auto Transport can ship your car to or from Elizabeth or any surrounding area in New Jersey. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Elizabeth
-
-7040, 7043, 7052, 7040, 7015, 7022, 7032, 7015, 7053, 7031, 7024, 7015
-
-#### North Elizabeth
-
-7140, 7143, 7152, 7140, 7115, 7122, 7132, 7115, 7153, 7131, 7124, 7115
-
-#### South Elizabeth
-
-7240, 7243, 7252, 7240, 7215, 7222, 7232, 7215, 7253, 7231, 7224, 7215
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [New Jersey Car Shipping Services](/new-jersey-car-shipping/)
-  * [Jersey City Car Shipping](/routes/city/jersey-city-nj/)
-  * [Newark Car Shipping](/routes/city/newark-nj/)
-
-
-### Elizabeth Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Elizabeth** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Elizabeth area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Elizabeth Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Yes. Elizabeth is in the New York City metro area, about 10 miles from New York City, so carriers pick up here every week. The next big hubs are Philadelphia, PA (80 miles) and Washington, DC (230 miles).

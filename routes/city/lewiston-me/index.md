@@ -1,232 +1,87 @@
 ---
-title: "Car Shipping Lewiston, ME | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Lewiston, ME: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/lewiston-me/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Lewiston, ME with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Lewiston, ME: Boston $225–$375, Los Angeles $1,350–$1,825 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Lewiston, ME Car Shipping
 
-# Car Shipping in Lewiston, ME
+Auto transport to and from Lewiston and the rest of Androscoggin County. Shipping a car to Boston, MA costs about $225–$375, and a long move to Los Angeles, CA about $1,350–$1,825 on an open carrier, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Lewiston, ME and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Lewiston, ME
 
-Planning to ship a car to or from Maine? Whether you're relocating to the Pine Tree State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Shipping a sedan between Lewiston and Boston, MA (about 150 miles) costs roughly **$225–$375** on an open carrier and takes 1–2 days. Longer moves, such as Lewiston to Los Angeles, CA (about 3,150 miles), run **$1,350–$1,825** and 6–10 days. Carriers reach Lewiston on I-95, I-295 and I-495. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Maine  ](/cost-calculator/)
+## Cost to Ship a Car to or from Lewiston
 
-## Popular Lewiston Auto Transport Routes
+These are estimates for one running sedan, in either direction. Short runs like Lewiston to Boston cost more per mile, because loading and city driving take the same time on any trip; the 3,150-mile move to Los Angeles works out to about $0.50 a mile.
 
-For a clearer picture of what your Lewiston car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Lewiston. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Lewiston ↔ [Boston, MA](/massachusetts-car-shipping/) | ~150 mi | $225 – $375 | $325 – $550 | 1–2 days |
+| Lewiston ↔ [New York City, NY](/new-york-car-shipping/) | ~360 mi | $300 – $525 | $425 – $750 | 2–3 days |
+| Lewiston ↔ [Philadelphia, PA](/pennsylvania-car-shipping/) | ~460 mi | $350 – $600 | $500 – $875 | 2–3 days |
+| Lewiston ↔ [Orlando, FL](/florida-car-shipping/) | ~1,490 mi | $925 – $1,275 | $1,350 – $1,850 | 3–5 days |
+| Lewiston ↔ [Dallas, TX](/texas-car-shipping/) | ~1,950 mi | $1,050 – $1,450 | $1,525 – $2,100 | 4–7 days |
+| Lewiston ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~3,150 mi | $1,350 – $1,825 | $1,950 – $2,650 | 6–10 days |
 
-### Top 5 Routes for Car Shipping TO Lewiston
+Rural addresses around Lewiston can add $50–$150, since the driver has to detour from the main route. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Lewiston | 1592 miles | 3-5 days |  ~$1185  
-Florida | Lewiston | 1720 miles | 4-6 days |  ~$1491  
-Washington | Lewiston | 1042 miles | 2-4 days |  ~$1010  
-New Jersey | Lewiston | 2547 miles | 6-8 days |  ~$922  
-New York | Lewiston | 1275 miles | 3-5 days |  ~$1152  
-  
-### Top 5 Routes for Car Shipping FROM Lewiston
+## Car Carrier Pickup and Delivery in Lewiston
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Lewiston | California | 1548 miles | 3-5 days |  ~$836  
-Lewiston | Florida | 1676 miles | 4-6 days |  ~$1225  
-Lewiston | Washington | 998 miles | 2-4 days |  ~$1286  
-Lewiston | New Jersey | 2503 miles | 6-8 days |  ~$1120  
-Lewiston | New York | 1231 miles | 3-5 days |  ~$1112  
-  
-## Factors that Affect Maine Shipping Prices
+Lewiston is on the Androscoggin River. Carriers reach Lewiston in Androscoggin County on their way to or from larger metros, so pickup usually takes 2–5 days to schedule. Meeting the driver near I-95 can save a day.
 
-### Distance
+- **Population:** 37,121 people (2020 census), in Androscoggin County.
+- **Interstates:** I-95, I-295 and I-495 — the routes carriers use to reach Lewiston.
+- **Nearest large hub:** Boston, MA, about 150 miles away.
+- **Students:** shipping a car to or from Bates College? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Lewiston
 
-### Route
+Lake-effect and winter storms can push a Lewiston pickup back a day. Carriers keep running, but side streets may not be passable for a 75-foot truck until they're plowed.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+Snowbird season matters here: many Maine drivers ship south to Florida or Arizona from October to December and back north from March to May, which pushes prices up on those lanes. Shipping against that flow is usually cheaper.
 
-### Season
+For the best mix of price and reliable timing in Lewiston, ship in **late spring through early fall**.
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+## Cities Near Lewiston We Also Serve
 
-### Vehicle Type
+- [Portland, ME car shipping](/routes/city/portland-me/) (~35 mi)
+- [South Portland, ME car shipping](/routes/city/south-portland-me/) (~40 mi)
+- [Bangor, ME car shipping](/routes/city/bangor-me/) (~105 mi)
+- [Concord, NH car shipping](/routes/city/concord-nh/) (~110 mi)
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+## New in Lewiston?
 
-### Traffic Patterns
+If Lewiston is your new home, you'll register the car with the Maine BMV once it arrives. Our [Maine car shipping guide](/maine-car-shipping/) covers the paperwork and statewide routes. Booking takes a minute in our [quote calculator](/cost-calculator/) (start with Lewiston ZIP 04240); every carrier we assign carries $500,000 in cargo insurance.
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Get Your Lewiston Car Shipping Quote
 
-### Carrier Availability
+## Lewiston Car Shipping FAQs
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+### How much does it cost to ship a car from Lewiston to Boston?
 
-### Open vs Enclosed
+About $225–$375 for a sedan on an open carrier for the roughly 150-mile trip, usually 1–2 days after pickup.
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+### How much does it cost to ship a car from Lewiston to Los Angeles?
 
-### Population Density
+About $1,350–$1,825 on an open carrier and $1,950–$2,650 enclosed for about 3,150 miles. Transit is usually 6–10 days.
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+### How long does it take to get a car picked up in Lewiston?
 
-TIPS & TRICKS
+Usually 2–5 days after you book; carriers often combine Lewiston with nearby larger cities.
 
-## Tips & Tricks for Saving on Vehicle Shipping
+### Which highways do car carriers use to reach Lewiston?
 
-### Off Season Savings
+Mostly I-95, I-295 and I-495. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
+### What's the nearest big carrier hub to Lewiston?
 
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Maine, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Lewiston
-
-Whether you’re relocating to Lewiston for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Lewiston, Maine. Located near major Maine highways like I-95, Lewiston is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Lewiston
-
-Neon makes it easy to find Lewiston car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Lewiston. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the extreme northern winter snowfalls common in Maine, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Maine Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from ME? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Maine? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Maine? +
-
-For most Maine shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in ME
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Maine.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Lewiston
-
-Neon Auto Transport can ship your car to or from Lewiston or any surrounding area in Maine. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Lewiston
-
-3911, 3910, 3949, 3926, 3955, 3949, 3952, 3917, 3930, 3952, 3930, 3953
-
-#### North Lewiston
-
-4011, 4010, 4049, 4026, 4055, 4049, 4052, 4017, 4030, 4052, 4030, 4053
-
-#### South Lewiston
-
-4111, 4110, 4149, 4126, 4155, 4149, 4152, 4117, 4130, 4152, 4130, 4153
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Maine Car Shipping Services](/maine-car-shipping/)
-  * [Bangor Car Shipping](/routes/city/bangor-me/)
-  * [Portland Car Shipping](/routes/city/portland-me/)
-
-
-### Lewiston Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Lewiston** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Lewiston area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Lewiston Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Boston, MA, about 150 miles away. New York City, NY (360 miles) and Philadelphia, PA (460 miles) are next, so trucks serving those metros often pick up in Lewiston on the same trip.

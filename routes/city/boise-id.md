@@ -1,232 +1,83 @@
 ---
-title: "Car Shipping Boise, ID | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Boise, ID: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/boise-id/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Boise, ID with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Boise, ID: Salt Lake City $300–$525, Chicago $1,000–$1,375 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Boise, ID Car Shipping
 
-# Car Shipping in Boise, ID
+Moving a car in or out of Boise? Open-carrier prices start around $300 for the 360-mile run to Salt Lake City, and run $1,000–$1,375 coast to coast to Chicago, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Boise, ID and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Boise, ID
 
-Planning to ship a car to or from Idaho? Whether you're relocating to the Gem State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Shipping a sedan between Boise and Salt Lake City, UT (about 360 miles) costs roughly **$300–$525** on an open carrier and takes 2–3 days. Longer moves, such as Boise to Chicago, IL (about 1,740 miles), run **$1,000–$1,375** and 4–7 days. Carriers reach Boise on I-84 and I-184. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Idaho  ](/cost-calculator/)
+## Cost to Ship a Car to or from Boise
 
-## Popular Boise Auto Transport Routes
+Boise is the capital of Idaho, U.S.. These are estimates for one running sedan, in either direction. From Boise that works out to about $1.15 a mile to Salt Lake City and $0.68 a mile to Chicago.
 
-For a clearer picture of what your Boise car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Boise. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Boise ↔ [Salt Lake City, UT](/utah-car-shipping/) | ~360 mi | $300 – $525 | $425 – $750 | 2–3 days |
+| Boise ↔ [Portland, OR](/oregon-car-shipping/) | ~410 mi | $325 – $550 | $475 – $800 | 2–3 days |
+| Boise ↔ [Seattle, WA](/washington-car-shipping/) | ~480 mi | $350 – $600 | $500 – $875 | 2–3 days |
+| Boise ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~800 mi | $525 – $850 | $750 – $1,225 | 2–4 days |
+| Boise ↔ [Dallas, TX](/texas-car-shipping/) | ~1,550 mi | $950 – $1,300 | $1,375 – $1,875 | 3–5 days |
+| Boise ↔ [Chicago, IL](/illinois-car-shipping/) | ~1,740 mi | $1,000 – $1,375 | $1,450 – $2,000 | 4–7 days |
 
-### Top 5 Routes for Car Shipping TO Boise
+Quotes for Boise are usually mid-range: not a big hub, but busy enough that you won't pay a rural surcharge. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Boise | 1862 miles | 4-6 days |  ~$1034  
-Florida | Boise | 2284 miles | 5-7 days |  ~$1378  
-Washington | Boise | 2185 miles | 5-7 days |  ~$1138  
-New Jersey | Boise | 1229 miles | 3-5 days |  ~$798  
-New York | Boise | 2277 miles | 5-7 days |  ~$1138  
-  
-### Top 5 Routes for Car Shipping FROM Boise
+## Car Carrier Pickup and Delivery in Boise
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Boise | California | 1838 miles | 4-6 days |  ~$1293  
-Boise | Florida | 2260 miles | 5-7 days |  ~$984  
-Boise | Washington | 2161 miles | 5-7 days |  ~$1406  
-Boise | New Jersey | 1205 miles | 3-5 days |  ~$1375  
-Boise | New York | 2253 miles | 5-7 days |  ~$1408  
-  
-## Factors that Affect Idaho Shipping Prices
+Boise is the capital of Idaho, the county seat of Ada County and on the Boise River. It was founded in 1863. Boise sees steady carrier traffic thanks to I-84 and I-184, and most pickups are scheduled 2–4 days after booking. Most residential streets in Ada County work for a carrier; cul-de-sacs may need a short meet-up at a main road.
 
-### Distance
+- **Population:** 235,684 people (2020 census), in Ada County.
+- **Interstates:** I-84 and I-184 — the routes carriers use to reach Boise.
+- **Nearest large hub:** Salt Lake City, UT, about 360 miles away.
+- **Students:** shipping a car to or from Boise State University? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Boise
 
-### Route
+From December to March, snow and road salt are the main things that slow shipments around Boise. Clear the driveway or meet the truck on a plowed road, and rinse the salt off first so the inspection is accurate.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+If you can choose, **late spring through early fall** tends to give Boise shippers the easiest scheduling.
 
-### Season
+## Cities Near Boise We Also Serve
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Meridian, ID car shipping](/routes/city/meridian-id/) (~10 mi)
+- [Nampa, ID car shipping](/routes/city/nampa-id/) (~20 mi)
 
-### Vehicle Type
+## Relocating to Boise, ID
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+Moving to Boise? New Idaho residents title and register their car with the Idaho Transportation Department (through your county). Our [Idaho car shipping guide](/idaho-car-shipping/) covers the paperwork and statewide routes. To book, enter your Boise ZIP (such as 83701) in the [quote calculator](/cost-calculator/); we offer the job to carriers already running I-84, each carrying $500,000 in cargo insurance.
 
-### Traffic Patterns
+## Get Your Boise Car Shipping Quote
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Boise Car Shipping FAQs
 
-### Carrier Availability
+### How much does it cost to ship a car from Boise to Salt Lake City?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $300–$525 for a sedan on an open carrier for the roughly 360-mile trip, usually 2–3 days after pickup.
 
-### Open vs Enclosed
+### How much does it cost to ship a car from Boise to Chicago?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+About $1,000–$1,375 on an open carrier and $1,450–$2,000 enclosed for about 1,740 miles. Transit is usually 4–7 days.
 
-### Population Density
+### How long does it take to get a car picked up in Boise?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Usually 2–4 days after you book.
 
-TIPS & TRICKS
+### Which highways do car carriers use to reach Boise?
 
-## Tips & Tricks for Saving on Vehicle Shipping
+Mostly I-84 and I-184. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-### Off Season Savings
+### What's the nearest big carrier hub to Boise?
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Idaho, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Boise
-
-Whether you’re relocating to Boise for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Boise, Idaho. Located near major Idaho highways like I-84, I-15, Boise is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Boise
-
-Neon makes it easy to find Boise car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Boise. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the winter snow and mountainous passes common in Idaho, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Idaho Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from ID? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Idaho? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Idaho? +
-
-For most Idaho shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in ID
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Idaho.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Boise
-
-Neon Auto Transport can ship your car to or from Boise or any surrounding area in Idaho. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Boise
-
-83205, 83247, 83205, 83228, 83244, 83222, 83239, 83241, 83245, 83228, 83225, 83245
-
-#### North Boise
-
-83305, 83347, 83305, 83328, 83344, 83322, 83339, 83341, 83345, 83328, 83325, 83345
-
-#### South Boise
-
-83405, 83447, 83405, 83428, 83444, 83422, 83439, 83441, 83445, 83428, 83425, 83445
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Idaho Car Shipping Services](/idaho-car-shipping/)
-  * [Idaho Falls Car Shipping](/routes/city/idaho-falls-id/)
-  * [Meridian Car Shipping](/routes/city/meridian-id/)
-
-
-### Boise Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Boise** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Boise area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Boise Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Salt Lake City, UT, about 360 miles away. Portland, OR (410 miles) and Seattle, WA (480 miles) are next, so trucks serving those metros often pick up in Boise on the same trip.

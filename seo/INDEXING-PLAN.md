@@ -41,3 +41,12 @@ Unique city pages to keep indexed (shared text <50%): los-angeles-ca, fresno-ca,
 
 - 3 Dec and 10 Dec: Pages report (sitemap filter) — indexed count should rise from 121; validation progress.
 - State pages indexed one by one after B + C.
+
+## 5. Update 26 Nov 2026 — owner decision: make city pages unique (not noindex)
+
+- 196 duplicate city pages rebuilt with `tools/city-gen.mjs` from verified data in `seo/data/cities.json`
+  (coordinates: Zippopotam/Wikidata; population, county, founded, rivers, capital/county seat: Wikidata; interstates: Wikipedia article).
+- Each page: 6-route price table (3 nearest hubs + 3 long routes; distance = straight line × 1.2, Lake Michigan/Erie detours; prices from route-page model),
+  metro/size-based pickup notes, region weather, snowbird note, state registration office, university note, nearby city links, 5 FAQs with city numbers.
+- Duplication: closest-page similarity avg **0.33** (old **~0.78**); 196/196 pass QA (`node tools/city-qa.mjs`).
+- Not done: 8 Alaska/Hawaii city pages (need ocean-shipping research), still old template.

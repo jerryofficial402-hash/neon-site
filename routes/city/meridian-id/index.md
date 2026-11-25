@@ -1,232 +1,83 @@
 ---
-title: "Car Shipping Meridian, ID | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Meridian, ID: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/meridian-id/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Meridian, ID with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Meridian, ID: Salt Lake City $300–$525, Chicago $1,000–$1,375 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Meridian, ID Car Shipping
 
-# Car Shipping in Meridian, ID
+Auto transport to and from Meridian and the rest of Ada County. Shipping a car to Salt Lake City, UT costs about $300–$525, and a long move to Chicago, IL about $1,000–$1,375 on an open carrier, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Meridian, ID and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Meridian, ID
 
-Planning to ship a car to or from Idaho? Whether you're relocating to the Gem State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+Meridian is part of the Boise metro area (about 10 miles from Boise), so carriers serving Boise pick up here every week. From Meridian, the next major hub beyond Boise is Salt Lake City, UT: about 360 miles, **$300–$525** and 2–3 days on an open carrier. The longest common move, to Chicago, IL, is about 1,750 miles, **$1,000–$1,375** and 4–7 days. Carriers reach Meridian on I-84. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Idaho  ](/cost-calculator/)
+## Cost to Ship a Car to or from Meridian
 
-## Popular Meridian Auto Transport Routes
+These are estimates for one running sedan, in either direction. From Meridian that works out to about $1.15 a mile to Salt Lake City and $0.68 a mile to Chicago.
 
-For a clearer picture of what your Meridian car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Meridian. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Meridian ↔ [Salt Lake City, UT](/utah-car-shipping/) | ~360 mi | $300 – $525 | $425 – $750 | 2–3 days |
+| Meridian ↔ [Portland, OR](/oregon-car-shipping/) | ~400 mi | $325 – $550 | $475 – $800 | 2–3 days |
+| Meridian ↔ [Seattle, WA](/washington-car-shipping/) | ~480 mi | $350 – $600 | $500 – $875 | 2–3 days |
+| Meridian ↔ [Los Angeles, CA](/routes/city/los-angeles-ca/) | ~800 mi | $525 – $850 | $750 – $1,225 | 2–4 days |
+| Meridian ↔ [Dallas, TX](/texas-car-shipping/) | ~1,550 mi | $950 – $1,300 | $1,375 – $1,875 | 3–5 days |
+| Meridian ↔ [Chicago, IL](/illinois-car-shipping/) | ~1,750 mi | $1,000 – $1,375 | $1,450 – $2,000 | 4–7 days |
 
-### Top 5 Routes for Car Shipping TO Meridian
+Large metros like Meridian get the best per-mile rates, because a full truck is easy to fill here. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Meridian | 1321 miles | 3-5 days |  ~$1168  
-Florida | Meridian | 1034 miles | 2-4 days |  ~$794  
-Washington | Meridian | 1617 miles | 4-6 days |  ~$1586  
-New Jersey | Meridian | 1118 miles | 2-4 days |  ~$1282  
-New York | Meridian | 2493 miles | 6-8 days |  ~$918  
-  
-### Top 5 Routes for Car Shipping FROM Meridian
+## Car Carrier Pickup and Delivery in Meridian
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Meridian | California | 1292 miles | 3-5 days |  ~$997  
-Meridian | Florida | 1005 miles | 2-4 days |  ~$1102  
-Meridian | Washington | 1588 miles | 4-6 days |  ~$1319  
-Meridian | New Jersey | 1089 miles | 2-4 days |  ~$1310  
-Meridian | New York | 2464 miles | 6-8 days |  ~$1415  
-  
-## Factors that Affect Idaho Shipping Prices
+It was founded in 1893. With a population of 117,635, Meridian is on the regular schedule of most long-haul car carriers, and a pickup date is usually confirmed within 1–3 days. If your street is narrow or gated, plan to meet the truck at a nearby lot.
 
-### Distance
+- **Population:** 117,635 people (2020 census), in Ada County.
+- **Interstates:** I-84 — the route carriers use to reach Meridian.
+- **Metro area:** Boise, about 10 miles away — one of the busiest car carrier hubs in the region.
+- **Students:** shipping a car to or from Boise State University? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Meridian
 
-### Route
+Lake-effect and winter storms can push a Meridian pickup back a day. Carriers keep running, but side streets may not be passable for a 75-foot truck until they're plowed.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+For the best mix of price and reliable timing in Meridian, ship in **late spring through early fall**.
 
-### Season
+## Cities Near Meridian We Also Serve
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Boise, ID car shipping](/routes/city/boise-id/) (~10 mi)
+- [Nampa, ID car shipping](/routes/city/nampa-id/) (~10 mi)
 
-### Vehicle Type
+## New in Meridian?
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+If Meridian is your new home, you'll register the car with the Idaho Transportation Department (through your county) once it arrives. Our [Idaho car shipping guide](/idaho-car-shipping/) covers the paperwork and statewide routes. Booking takes a minute in our [quote calculator](/cost-calculator/) (start with Meridian ZIP 83642); every carrier we assign carries $500,000 in cargo insurance.
 
-### Traffic Patterns
+## Get Your Meridian Car Shipping Quote
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Meridian Car Shipping FAQs
 
-### Carrier Availability
+### How much does it cost to ship a car from Meridian to Salt Lake City?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $300–$525 for a sedan on an open carrier for the roughly 360-mile trip, usually 2–3 days after pickup.
 
-### Open vs Enclosed
+### How much does it cost to ship a car from Meridian to Chicago?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+About $1,000–$1,375 on an open carrier and $1,450–$2,000 enclosed for about 1,750 miles. Transit is usually 4–7 days.
 
-### Population Density
+### How long does it take to get a car picked up in Meridian?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Usually 1–3 days after you book, because carriers pass through Meridian every week.
 
-TIPS & TRICKS
+### Which highways do car carriers use to reach Meridian?
 
-## Tips & Tricks for Saving on Vehicle Shipping
+Mostly I-84. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-### Off Season Savings
+### Is Meridian part of a carrier hub?
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Idaho, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Meridian
-
-Whether you’re relocating to Meridian for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Meridian, Idaho. Located near major Idaho highways like I-84, I-15, Meridian is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Meridian
-
-Neon makes it easy to find Meridian car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Meridian. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the winter snow and mountainous passes common in Idaho, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Idaho Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from ID? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Idaho? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Idaho? +
-
-For most Idaho shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in ID
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Idaho.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Meridian
-
-Neon Auto Transport can ship your car to or from Meridian or any surrounding area in Idaho. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Meridian
-
-83239, 83218, 83232, 83254, 83253, 83253, 83212, 83239, 83235, 83254, 83219, 83228
-
-#### North Meridian
-
-83339, 83318, 83332, 83354, 83353, 83353, 83312, 83339, 83335, 83354, 83319, 83328
-
-#### South Meridian
-
-83439, 83418, 83432, 83454, 83453, 83453, 83412, 83439, 83435, 83454, 83419, 83428
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Idaho Car Shipping Services](/idaho-car-shipping/)
-  * [Boise Car Shipping](/routes/city/boise-id/)
-  * [Idaho Falls Car Shipping](/routes/city/idaho-falls-id/)
-
-
-### Meridian Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Meridian** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Meridian area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Meridian Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Yes. Meridian is in the Boise metro area, about 10 miles from Boise, so carriers pick up here every week. The next big hubs are Salt Lake City, UT (360 miles) and Portland, OR (400 miles).

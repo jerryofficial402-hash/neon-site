@@ -1,232 +1,82 @@
 ---
-title: "Car Shipping Eugene, OR | Free Quotes & Instant Rates | Neon"
+title: "Car Shipping Eugene, OR: Cost to Ship a Car & Routes | Neon"
 url: https://neonautotransport.com/routes/city/eugene-or/
-date: 2026-08-27
-modified: 2026-08-27
+modified: 2026-11-26
 author: "Neon Auto Transport"
-description: "Ship a car to or from Eugene, OR with door-to-door open and enclosed auto transport. No upfront deposit. FMCSA licensed. Get a free instant quote."
-type: "service"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Ship a car to or from Eugene, OR: Portland $200–$375, Orlando $1,300–$1,775 on an open carrier. Door-to-door, $0 upfront."
 ---
 
-FMCSA & US Dot Approved 
+# Eugene, OR Car Shipping
 
-# Car Shipping in Eugene, OR
+Moving a car in or out of Eugene? Open-carrier prices start around $200 for the 120-mile run to Portland, and run $1,300–$1,775 coast to coast to Orlando, with $0 upfront.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Neon Auto Transport provides door-to-door car shipping in Eugene, OR and all surrounding areas. Open transport averages $0.50–$1.00 per mile depending on route. Enclosed shipping is available for luxury and classic cars. FMCSA-licensed broker (MC 1703787 | USDOT 4355879) offering $0 deposit and $500k insurance. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Car Shipping in Eugene, OR
 
-Planning to ship a car to or from Oregon? Whether you're relocating to the Beaver State or sending a vehicle across the country, Neon Auto Transport ensures a stress-free experience with upfront pricing and our highly vetted carrier network.
+From Eugene, the nearest major hub is Portland, OR: about 120 miles, **$200–$375** and 1–2 days on an open carrier. The longest common move, to Orlando, FL, is about 3,030 miles, **$1,300–$1,775** and 6–10 days. Carriers reach Eugene on I-5 and I-105. Neon Auto Transport books FMCSA-registered carriers door to door with $0 upfront; get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Get a Quote for Oregon  ](/cost-calculator/)
+## Cost to Ship a Car to or from Eugene
 
-## Popular Eugene Auto Transport Routes
+These are estimates for one running sedan, in either direction. Short runs like Eugene to Portland cost more per mile, because loading and city driving take the same time on any trip; the 3,030-mile move to Orlando works out to about $0.51 a mile.
 
-For a clearer picture of what your Eugene car shipping transit time and cost could be, we've compiled a table highlighting a few of the most common routes to and from Eugene. Please keep in mind that these are general estimates based on annual data. 
+| Route | Distance | Open carrier | Enclosed | Transit |
+| --- | --- | --- | --- | --- |
+| Eugene ↔ [Portland, OR](/oregon-car-shipping/) | ~120 mi | $200 – $375 | $300 – $550 | 1–2 days |
+| Eugene ↔ [Seattle, WA](/washington-car-shipping/) | ~300 mi | $275 – $475 | $400 – $700 | 2–3 days |
+| Eugene ↔ [Boise, ID](/idaho-car-shipping/) | ~410 mi | $325 – $550 | $475 – $800 | 2–3 days |
+| Eugene ↔ [Dallas, TX](/texas-car-shipping/) | ~1,930 mi | $1,050 – $1,450 | $1,525 – $2,100 | 4–7 days |
+| Eugene ↔ [New York City, NY](/new-york-car-shipping/) | ~2,970 mi | $1,300 – $1,750 | $1,875 – $2,550 | 6–10 days |
+| Eugene ↔ [Orlando, FL](/florida-car-shipping/) | ~3,030 mi | $1,300 – $1,775 | $1,875 – $2,575 | 6–10 days |
 
-### Top 5 Routes for Car Shipping TO Eugene
+Quotes for Eugene are usually mid-range: not a big hub, but busy enough that you won't pay a rural surcharge. An SUV adds roughly $100–$250 and a pickup truck $150–$350 to any of these routes; see [how car shipping cost is calculated](/car-shipping-cost/).
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-California | Eugene | 2306 miles | 5-7 days |  ~$1067  
-Florida | Eugene | 908 miles | 2-4 days |  ~$1408  
-Washington | Eugene | 1809 miles | 4-6 days |  ~$892  
-New Jersey | Eugene | 2560 miles | 6-8 days |  ~$1200  
-New York | Eugene | 845 miles | 2-4 days |  ~$1596  
-  
-### Top 5 Routes for Car Shipping FROM Eugene
+## Car Carrier Pickup and Delivery in Eugene
 
-Shipping From | Shipping To | Average Distance | Time Estimate | Price Estimate  
----|---|---|---|---  
-Eugene | California | 2264 miles | 5-7 days |  ~$1526  
-Eugene | Florida | 866 miles | 2-4 days |  ~$1034  
-Eugene | Washington | 1767 miles | 4-6 days |  ~$1031  
-Eugene | New Jersey | 2518 miles | 6-8 days |  ~$765  
-Eugene | New York | 803 miles | 2-4 days |  ~$1152  
-  
-## Factors that Affect Oregon Shipping Prices
+Eugene is the county seat of Lane County. It was founded in 1846. Eugene sees steady carrier traffic thanks to I-5 and I-105, and most pickups are scheduled 2–4 days after booking. Most residential streets in Lane County work for a carrier; cul-de-sacs may need a short meet-up at a main road.
 
-### Distance
+- **Population:** 176,654 people (2020 census), in Lane County.
+- **Interstates:** I-5 and I-105 — the routes carriers use to reach Eugene.
+- **Nearest large hub:** Portland, OR, about 120 miles away, so many carriers serving that metro also pick up here.
+- **Students:** shipping a car to or from University of Oregon? Book 2–3 weeks before move-in or move-out week, when demand peaks. See [college car shipping](/services/college-car-shipping/).
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+## Best Time to Ship a Car in Eugene
 
-### Route
+Rain is common from October to May but rarely delays carriers on the interstates. Snow on mountain passes such as Snoqualmie or the Siskiyous can add a day in winter.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+If you can choose, **late spring through early fall** tends to give Eugene shippers the easiest scheduling.
 
-### Season
+## Cities Near Eugene We Also Serve
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Salem, OR car shipping](/routes/city/salem-or/) (~75 mi)
 
-### Vehicle Type
+## Relocating to Eugene, OR
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+Moving to Eugene? New Oregon residents title and register their car with the Oregon DMV. Our [Oregon car shipping guide](/oregon-car-shipping/) covers the paperwork and statewide routes. To book, enter your Eugene ZIP (such as 97401) in the [quote calculator](/cost-calculator/); we offer the job to carriers already running I-5, each carrying $500,000 in cargo insurance.
 
-### Traffic Patterns
+## Get Your Eugene Car Shipping Quote
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+## Eugene Car Shipping FAQs
 
-### Carrier Availability
+### How much does it cost to ship a car from Eugene to Portland?
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+About $200–$375 for a sedan on an open carrier for the roughly 120-mile trip, usually 1–2 days after pickup.
 
-### Open vs Enclosed
+### How much does it cost to ship a car from Eugene to Orlando?
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+About $1,300–$1,775 on an open carrier and $1,875–$2,575 enclosed for about 3,030 miles. Transit is usually 6–10 days.
 
-### Population Density
+### How long does it take to get a car picked up in Eugene?
 
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
+Usually 2–4 days after you book.
 
-TIPS & TRICKS
+### Which highways do car carriers use to reach Eugene?
 
-## Tips & Tricks for Saving on Vehicle Shipping
+Mostly I-5 and I-105. The driver will call ahead to agree on a pickup spot the truck can reach.
 
-### Off Season Savings
+### What's the nearest big carrier hub to Eugene?
 
-Car shipping rates drop during the off-season. Even shifting your shipment by a few weeks can lead to real savings. Avoid peak moving seasons like summer and major holidays to get the best rates.
-
-### Flexible Pickup & Delivery
-
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For pickups and drop-offs in Oregon, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
-
-## Shipping a car TO Eugene
-
-Whether you’re relocating to Eugene for work, buying a car from an out-of-state auction, or adding to a classic car collection, you need a professional to ship your vehicle. Neon Auto Transport provides top-tier vehicle shipping directly to Eugene, Oregon. Located near major Oregon highways like I-5, I-84, Eugene is a highly accessible route for both Open and Enclosed auto transport carriers. 
-
-## Shipping a car FROM Eugene
-
-Neon makes it easy to find Eugene car shipping near you. Our expansive network of over 10,000 verified carriers reliably transports vehicles all over the country from Eugene. We have experience arranging transport for cars, SUVs, trucks, and classic vehicles. Due to the heavy coastal rain and mountain snow common in Oregon, we offer specialized enclosed shipping alongside standard open transport to guarantee the safety of your vehicle. 
-
-## Oregon Vehicle Transport FAQs
-
-How do I prepare my vehicle for transit to/from OR? +
-
-Remove personal belongings and document existing damage with photos. Ensure your gas tank is about a quarter full, disable alarms, and ensure the vehicle is operational unless stated otherwise. 
-
-Is my vehicle insured transporting from Oregon? +
-
-Yes, your vehicle is insured during transport. Every carrier in our network is required to carry active cargo insurance to cover any damage that may occur in transit. 
-
-How far out should I schedule my pickup service in Oregon? +
-
-For most Oregon shipments, we recommend booking at least 1–2 weeks in advance. During peak summer and snowbird seasons, booking 2–4 weeks ahead helps lock in preferred dates. 
-
-How do I pay for my auto transport? +
-
-No payment is due at the time of booking. You provide a payment method to secure a carrier. The balance can be paid in full by card, or you can pay the remaining balance to the driver on delivery day using cash or a certified check. 
-
-Can I pack personal items inside my vehicle? +
-
-Your shipment generally includes up to 100 lbs of personal items stored in the trunk area or secured below the window line. Note that carriers are not responsible for personal items left inside the vehicle. 
-
-Do I need to be present at both pickup and delivery? +
-
-Yes, it is important that you or a trusted adult is present for pickup and delivery to inspect the vehicle and sign the Bill of Lading, which acts as a receipt of the vehicle's condition. 
-
-What's the difference between Open vs Enclosed Auto Transport? +
-
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
-
-### How Car Shipping Works in OR
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote for shipping to/from Oregon.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-### Transport your vehicle to or from any city around Eugene
-
-Neon Auto Transport can ship your car to or from Eugene or any surrounding area in Oregon. Take a look at some of the most popular locations and zip codes we serve.
-
-#### Eugene
-
-97001, 97021, 97029, 97010, 97023, 97021, 97049, 97009, 97033, 97017, 97022, 97025
-
-#### North Eugene
-
-97101, 97121, 97129, 97110, 97123, 97121, 97149, 97109, 97133, 97117, 97122, 97125
-
-#### South Eugene
-
-97201, 97221, 97229, 97210, 97223, 97221, 97249, 97209, 97233, 97217, 97222, 97225
-
-#### State & Regional Transport Hubs
-
-  * • Main State Hub: [Oregon Car Shipping Services](/oregon-car-shipping/)
-  * [Gresham Car Shipping](/routes/city/gresham-or/)
-  * [Portland Car Shipping](/routes/city/portland-or/)
-
-
-### Eugene Auto Shipping Corridors & Local Logistics
-
-Vehicles traveling to or from **Eugene** utilize primary commercial freight routes including **Interstate Commercial Corridors**. Our licensed carriers schedule regular door-to-door pickups across residential neighborhoods, dealership lots, and commercial hubs in the greater Eugene area.
-
-#### Nationwide Interstate Logistics Network
-
-Direct door-to-door car transport with 100% insured carriers and zero upfront deposit.
-
-Calculate Eugene Rate → 
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
-
-[ GET A FREE QUOTE ](/cost-calculator/) [ (571) 576-7711 ](tel:5715767711)
-
-[ Call Now ](tel:5715767711) [ Get Free Quote ](/cost-calculator/)
+Portland, OR, about 120 miles away. Seattle, WA (300 miles) and Boise, ID (410 miles) are next, so trucks serving those metros often pick up in Eugene on the same trip.
