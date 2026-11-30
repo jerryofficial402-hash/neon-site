@@ -502,8 +502,9 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Kya kiya:** `tools/city-data.mjs` + `tools/city-enrich.mjs` (204 shehar: coords, population, county, interstates, founded, rivers, capital/county seat) → `tools/city-gen.mjs` → 196 pages (~1,030 words). Similarity avg 0.33 (pehle ~0.78). QA: 0 errors. Texas page ki purani "annual safety inspection" line theek.
 **Baaqi:** Alaska/Hawaii ke 8 city pages (alag research).
 
-**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
-**Check (live ke baad):** GSC Pages (sitemap filter) — indexed 121 se upar; city pages ki impressions.
+**Status:** ✅ Live 30 Nov 2026 (commit da87cd7 / be4609b) · IndexNow 197 URLs ✅ · GSC: "Crawled – currently not indexed" validation shuru (182 pending), "Page with redirect" validation shuru (66 pending) · Texas indexing requested ✅
+**GSC 30 Nov (sitemap filter):** indexed **138** (26 Nov: 121) · not indexed 295
+**Check:** 7 Dec, 14 Dec, 28 Dec — indexed count, validation progress, Texas + city impressions
 
 ### 3q. `/texas-car-shipping/` — page #15, state page (research-based rewrite)
 
@@ -513,7 +514,9 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 
 **Kya badla:** ~1,950 words, saaf structure (H1 pehle). 11 interstate routes + 11 in-state routes (ek hi price model, city pages ke mutabiq), "into vs out of Texas" qeemat ka farq (unique, sourced), 2026 registration rules (DPS), 6 shehron ke cards (city pages ke links), mausam (hail/hurricane/heat/ice), military (Fort Cavazos, Fort Bliss, JBSA), open vs enclosed, company chunne ke 4 qadam, 7 FAQs, sources.
 
-**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+**Status:** ✅ Live 30 Nov 2026 (commit da87cd7 / be4609b) · IndexNow 197 URLs ✅ · GSC: "Crawled – currently not indexed" validation shuru (182 pending), "Page with redirect" validation shuru (66 pending) · Texas indexing requested ✅
+**GSC 30 Nov (sitemap filter):** indexed **138** (26 Nov: 121) · not indexed 295
+**Check:** 7 Dec, 14 Dec, 28 Dec — indexed count, validation progress, Texas + city impressions
 
 ## 7. Change log
 
@@ -543,6 +546,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 25 Nov 2026 | Homepage title/meta/H1/5 H2 tuning ("auto transport" pos 12.5 → page 1 target); live + index request + IndexNow | 1dce660 |
 | 25 Nov 2026 | Page #13 RoadRunner Auto Transport reviews (naya, 1,900 searches); neon-vs-roadrunner 301; compare hub par 9 comparisons; live + index request + IndexNow | 5a5f659 |
 | 26 Nov 2026 | Technical SEO audit + fixes (sitemap, canonicals, redirect links, orphans, image sizes, schema accuracy, $500k insurance, founded 2025, Sacramento 301) + CA→TX page; live, IndexNow 420, sitemap resubmit, live tests | 291bf50, 5f6a314 |
+| 30 Nov 2026 | 196 city pages unique (data-driven) + Texas state page rewrite; live, IndexNow 197, GSC validations started (182 + 66), Texas index request | be4609b, da87cd7 |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
