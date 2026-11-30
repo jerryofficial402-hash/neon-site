@@ -23,7 +23,7 @@ GUÍA DE TRANSPORTE 2026
 
 Neon Auto Transport LLC is an FMCSA-licensed auto transport broker (MC 1703787 | USDOT 4355879) providing nationwide door-to-door vehicle shipping across all 50 U.S. states. Features $0 upfront deposit, $500,000 cargo insurance, price lock guarantee, and 24/7 driver tracking. Get an instant quote at neonautotransport.com or call (571) 576-7711.
 
-Georgia es el núcleo logístico del sureste de Estados Unidos gracias a la intersección de las autopistas I-75, I-85 e I-20 en Atlanta. Ya sea por mudanza personal o traslado militar a Fort Moore o Fort Eisenhower, Neon Auto Transport le brinda la mejor cobertura. 
+Georgia es el núcleo logístico del sureste de Estados Unidos gracias a la intersección de las autopistas I-75, I-85 e I-20 en Atlanta. Ya sea por mudanza personal o traslado militar a Fort Benning o Fort Gordon, Neon Auto Transport le brinda la mejor cobertura. 
 
 ## Ciudades Clave en Georgia
 

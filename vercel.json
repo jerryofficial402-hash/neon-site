@@ -226,6 +226,21 @@
   ],
   "redirects": [
     {
+      "source": "/blog/military-car-shipping-pcs.html",
+      "destination": "/services/military-car-shipping/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/military-car-shipping-pcs/",
+      "destination": "/services/military-car-shipping/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/military-car-shipping-pcs",
+      "destination": "/services/military-car-shipping/",
+      "permanent": true
+    },
+    {
       "source": "/sacramento-ca-car-shipping.html",
       "destination": "/routes/city/sacramento-ca/",
       "permanent": true

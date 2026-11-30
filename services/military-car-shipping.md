@@ -1,194 +1,158 @@
 ---
-title: "Military Car Shipping | Auto Transport for Service Members | Neon"
+title: "Military Car Shipping for PCS Moves: Costs & Rules | Neon"
 url: https://neonautotransport.com/services/military-car-shipping/
-date: 2026-08-27
-modified: 2026-11-16
+modified: 2026-11-30
 author: "Neon Auto Transport"
-description: "Neon Auto Transport proudly offers discounted car shipping for active military, veterans, and their families. PCS moves covered. FMCSA approved, nationwide service."
-type: "state"
-company: "Neon Auto Transport LLC"
-mc_number: "1703787"
-usdot_number: "4355879"
-phone: "(571) 576-7711"
-email: "info@neonautotransport.com"
-headquarters: "2709 Neabsco Common Pl Suite 101, Woodbridge, VA 22191"
-policies: "$0 Upfront Deposit, $500,000 Cargo Insurance, Price Lock Guarantee, 24/7 Direct Driver Contact"
+description: "Will the military ship your car? CONUS vs overseas PCS rules, VPC tips and PCS car shipping costs from Northern Virginia. $0 upfront, $500,000 cargo insurance."
 ---
 
-FMCSA & US Dot Approved 
+# Military Car Shipping for PCS Moves
 
-# Military Car Shipping
+What the military pays for, what it doesn't, and how to ship your car door to door between duty stations — or to and from a Vehicle Processing Center for an overseas move. Based in Woodbridge, VA, minutes from Quantico and Fort Belvoir.
 
-##  Quick Answer 
+- FMCSA-licensed broker
+- $0 upfront deposit
+- $500,000 carrier cargo insurance
+- 5.0 on Google
 
-Military members can ship a personally owned vehicle for a PCS move either through the government program (one car, to or from approved processing centers) or privately with door-to-door service when they need a second car moved or a different timeline. Private shipping usually costs $400–$1,800 on an open carrier depending on distance. Neon Auto Transport (MC 1703787, USDOT 4355879) offers a military discount and $0 upfront deposit. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+## Quick Answer: Will the Military Ship Your Car?
 
-Neon Auto Transport provides professional, secure, and reliable Military Car Shipping. Designed specifically for active-duty military personnel and veterans, our logistics team ensures a smooth experience by focusing on stress-free PCS moves so you can focus on your new assignment. With exclusive military discounts, you can trust us to handle your vehicle with the utmost care.
+**For a PCS within the lower 48 states, no** — the government expects you to drive and pays a mileage and per diem allowance (MALT). If you ship the car at your own expense instead, you're typically still entitled to that allowance. **For an overseas PCS, including Alaska and Hawaii, yes** — the government generally ships one vehicle you own or lease through its contractor, International Auto Logistics (IAL), booked at PCSmyPOV.com and handled at a Vehicle Processing Center (VPC). Getting the car to or from the VPC, or shipping a second car, is up to you. A private shipment from Northern Virginia costs about $275–$475 to Fort Bragg and $1,225–$1,650 to Camp Pendleton on an open carrier. Get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
-[ Calculate Your Rate Instantly  ](/cost-calculator/)
+## What the Military Pays For on a PCS
 
-TIPS & TRICKS
+| Type of move | What the government covers | What you arrange |
+| --- | --- | --- |
+| CONUS (within the lower 48) | Mileage and per diem for driving (MALT). Usually still paid if you ship the car privately instead. | Driving or a private car shipment; a second vehicle |
+| OCONUS (overseas) | Shipping one POV you own or lease, VPC to VPC, through IAL | Getting the car to the departure VPC and from the arrival VPC; any second vehicle |
+| Alaska or Hawaii | Treated as OCONUS: generally one POV, through the VPC system | The truck leg to or from the VPC; a second vehicle (see [Hawaii](/services/hawaii-auto-transport/) and [Alaska](/services/alaska-auto-transport/) shipping) |
 
-## Does the Military Pay to Ship Your Car on a PCS Move?
+Your orders decide what you're entitled to. Confirm with your installation's personal property office before you book anything. Source: the Defense Department's Personal Property Activity (PPA.mil).
 
-It depends on where you're going. Ask your installation's transportation office (PPPO) to confirm what your orders cover, but in most cases:
+## Why Ship Instead of Drive on a CONUS PCS?
 
-- **PCS within the continental US (CONUS):** the military usually expects you to drive your car and reimburses mileage and per diem for the trip. It generally does not pay to ship a car between two US bases, so if you can't or don't want to drive it, you pay for shipping yourself. Many families drive one car and ship the second.
-- **PCS overseas (OCONUS):** the government ships one privately owned vehicle (POV) for authorized moves, but only from a Vehicle Processing Center (VPC). Getting the car to the VPC, or home from the VPC when you return, is up to you. We can truck it to or from the VPC for you.
-- **Moving to Alaska or Hawaii:** check your orders first. If your car isn't covered, we arrange the truck leg to the port and the ocean shipment. See [Hawaii](/services/hawaii-auto-transport/) and [Alaska](/services/alaska-auto-transport/) car shipping.
+Because the mileage allowance is usually paid either way, shipping can make sense when:
 
-## PCS Car Shipping Cost from Northern Virginia
+- **You have two cars** and one driver, or a spouse who can't take the second car cross-country.
+- **You're flying** to report on time, or you'd rather not spend 4–5 days on the road with kids or pets.
+- **Your report date is in summer**, the peak of PCS season, when a long drive eats into leave.
+- **You want to save miles** on a newer, leased or classic car.
 
-Our office is in Woodbridge, minutes from Marine Corps Base Quantico and Fort Belvoir. These are typical open-carrier prices for a standard car from Northern Virginia to common duty stations. The same ranges apply in the other direction.
+## PCS Car Shipping Costs from Northern Virginia
 
-| Northern Virginia to | Approx. road miles | Open carrier | Time on the truck |
+Our office is in Woodbridge, minutes from Marine Corps Base Quantico and Fort Belvoir. Estimated open-carrier prices for a sedan, in either direction:
+
+| Northern Virginia to | Distance | Open carrier | Transit |
 | --- | --- | --- | --- |
-| Fort Bragg, NC | 300 | $250–$500 | 1–2 days |
-| Fort Campbell, KY | 680 | $400–$800 | 2–3 days |
-| Fort Hood, TX | 1,380 | $600–$1,100 | 3–5 days |
-| Joint Base San Antonio, TX | 1,560 | $800–$1,300 | 4–7 days |
-| Fort Carson, CO | 1,700 | $800–$1,300 | 4–7 days |
-| Camp Pendleton, CA | 2,650 | $1,200–$1,800 | 7–10 days |
-| Joint Base Lewis-McChord, WA | 2,800 | $1,200–$1,800 | 7–10 days |
+| Naval Station Norfolk, VA | ~190 mi | $225 – $400 | 1–2 days |
+| Fort Bragg, NC | ~300 mi | $275 – $475 | 1–2 days |
+| Camp Lejeune, NC | ~330 mi | $300 – $500 | 2–3 days |
+| Fort Campbell, KY | ~680 mi | $450 – $750 | 2–3 days |
+| Fort Benning, GA | ~730 mi | $475 – $800 | 2–4 days |
+| Fort Hood, TX | ~1,380 mi | $900 – $1,250 | 3–5 days |
+| Joint Base San Antonio, TX | ~1,560 mi | $950 – $1,300 | 3–5 days |
+| Fort Carson, CO | ~1,700 mi | $1,000 – $1,375 | 4–7 days |
+| Fort Bliss, TX | ~1,950 mi | $1,050 – $1,450 | 4–7 days |
+| Camp Pendleton, CA | ~2,650 mi | $1,225 – $1,650 | 5–8 days |
+| Naval Base San Diego, CA | ~2,700 mi | $1,225 – $1,675 | 5–8 days |
+| Joint Base Lewis-McChord, WA | ~2,800 mi | $1,250 – $1,700 | 6–10 days |
 
-Summer is peak PCS season, so May through August prices sit at the top of these ranges. Your exact price depends on the addresses, the vehicle and your dates. [Get an instant quote](/cost-calculator/).
+May through August is peak PCS season, so summer quotes sit at the top of these ranges and trucks book up early. SUVs add about $100–$250 and pickup trucks $150–$350. Not shipping from Virginia? [Get a price for any two ZIP codes](/cost-calculator/).
 
-## Bases We Serve in Virginia, Maryland and DC
+## Overseas PCS: How the VPC Process Works
 
-We ship cars to and from every installation in the country. Close to our office we regularly handle moves from Marine Corps Base Quantico, Fort Belvoir, Joint Base Myer-Henderson Hall and the Pentagon area, Joint Base Andrews, Fort Meade, Fort Lee, Naval Station Norfolk and Joint Base Langley-Eustis.
+1. **Book a turn-in appointment** at the Vehicle Processing Center through PCSmyPOV.com. All turn-ins and pickups are by appointment.
+2. **Prepare the car:** clean inside and out, a quarter tank of fuel or less, working parking and service brakes, no significant fluid leaks, no windshield cracks that block the driver's view, and tires in good condition.
+3. **Bring the paperwork:** your orders with all amendments, proof of ownership, a government-issued ID, and a lienholder authorization letter if the car is leased or financed. A power of attorney or letter of authorization lets someone else turn the car in.
+4. **At pickup,** inspect the car carefully and note any new damage before you leave the VPC, and expect the battery may need a jump after a long voyage.
 
-**Base access:** most car haulers can't bring a large truck through the gate. The usual plan is to meet the driver at a lot near the main gate or at your off-base housing. Tell us your installation and we'll plan the meeting point before pickup day.
+**Where we come in:** if the VPC is far from your current base or your new home, we can truck the car to the departure VPC or from the arrival VPC once you're back stateside, so you don't have to drive it there yourself. Check the VPC's own cleaning and fuel rules before delivery day.
+
+## Bases Near Our Office
+
+We ship to and from installations across the country, and regularly handle moves from Marine Corps Base Quantico, Fort Belvoir, Joint Base Myer-Henderson Hall and the Pentagon area, Joint Base Andrews, Fort Meade, Fort Lee and Naval Station Norfolk.
+
+**Base access:** most car haulers can't bring a 75-foot truck through the gate. The usual plan is to meet the driver at a lot near the main gate or at your off-base housing; tell us your installation and we'll plan the meeting point before pickup day.
 
 ## PCS Car Shipping Checklist
 
-- **Book when your orders arrive.** Two to three weeks ahead is enough most of the year; give yourself more time in summer.
-- **Plan around your report date.** Ship the car early enough that it arrives when you do, or pick a delivery date after you've moved into housing.
+- **Book when your orders arrive.** Two to three weeks ahead works most of the year; give yourself 3–4 weeks for May–August report dates.
+- **Work back from your report date.** Ship early enough that the car arrives when you do, or pick a delivery date after you've moved into housing.
 - **Name someone to release or receive the car** if you'll already be gone. They need to be 18 or older and sign the inspection report.
 - **Keep registration and insurance active** during transport, and bring your ID and keys to pickup.
-- **Empty the car** of personal items, base decals you no longer need, and toll transponders, and leave about a quarter tank of fuel.
-- **Going overseas?** VPCs have their own rules for cleaning, fuel level and paperwork. Check them before we deliver the car to the VPC.
+- **Empty the car** of personal items, old base decals and toll transponders, and leave about a quarter tank of fuel.
+- **Keep your receipts and orders** — your finance office will ask for them when you file for travel allowances.
 
-## Tips & Tricks for Saving on Vehicle Shipping
+## Choosing a Car Shipper for a PCS
 
-### Pro Tip for Military Car Shipping
+- **Check the license** on the FMCSA SAFER website and ask which carrier will actually move your car.
+- **Get the total price in writing** and ask what happens if no carrier accepts it — summer quotes far below the ranges above usually go up later.
+- **Ask about deposits and cancellation.** Orders change; you shouldn't lose money if your report date moves before a carrier is assigned.
 
-Have your PCS orders ready, as some shipments may be partially reimbursable.
+Neon Auto Transport charges $0 upfront and nothing until a carrier is assigned, and every carrier we book carries $500,000 in cargo insurance. Comparing companies? See our [RoadRunner review](/roadrunner-auto-transport-reviews/), [Neon vs. Montway](/compare/neon-vs-montway/) and [Neon vs. Sherpa](/compare/neon-vs-sherpa/).
 
-### Flexible Pickup & Delivery
+## Get Your PCS Car Shipping Quote
 
-Choosing a five-day window for pickup and delivery can lower your shipping cost. Carriers can plan routes more easily with flexible dates, which means more options and better pricing for you.
-
-### Hub City Advantages
-
-For your auto transport needs, choose a location near major highways. Spots close to major interstates attract more carriers, giving you more options and more competitive rates on your shipment.
-
-### Open Trailers
-
-Open trailers cost less than enclosed trailers and work well for most standard vehicles. If your car doesn’t need extra protection from the elements, an open trailer is the smart, budget-friendly choice.
+See your price in a minute. $0 upfront and $500,000 carrier cargo insurance.
 
 ## Military Car Shipping FAQs
 
-Do you offer military discounts on car shipping? +
+### Will the military ship my car?
 
-Yes, we offer special military discounts of 5-15% for active duty service members, veterans, and their families. Simply provide your military ID or proof of service when booking to receive the discount on any shipping route. 
+For an overseas PCS, including Alaska and Hawaii, the government generally ships one vehicle you own or lease through its contractor. For a PCS within the lower 48 states, it expects you to drive and pays a mileage and per diem allowance instead.
 
-Can Neon Auto Transport ship my vehicle during a PCS move? +
+### Does the military ship cars for free?
 
-Absolutely. We handle PCS (Permanent Change of Station) moves regularly and understand the tight timelines involved. We offer priority scheduling, flexible pickup dates, and can coordinate with your base transportation office as needed. 
+Only on authorized overseas moves, and only one vehicle from VPC to VPC. Getting the car to and from the VPC, shipping a second car, or shipping within the continental U.S. is at your own expense.
 
-Will the military pay for my vehicle shipment? +
+### What company does the military use to ship cars?
 
-The military may reimburse one vehicle shipment during a PCS move if you meet certain eligibility requirements. Check with your transportation office about DITY (Do-It-Yourself) move reimbursement rates. We provide all documentation needed for claims. 
+International Auto Logistics (IAL) handles government POV shipments and storage, booked through PCSmyPOV.com.
 
-Can you pick up or deliver vehicles on military bases? +
+### Do I still get my mileage allowance if I ship my car?
 
-Yes, but base access requires advance coordination. The driver needs base clearance or we arrange pickup at the gate or a nearby off-base location. Contact us with your base name so we can plan the logistics accordingly. 
+Typically yes. On a CONUS PCS, the mileage and per diem allowance (MALT) is usually still paid if you ship the car privately instead of driving. Confirm with your personal property or finance office.
 
-How far in advance should I book military car shipping? +
+### How much does military car shipping cost?
 
-For PCS moves, book at least 2-3 weeks before your report date. During peak PCS season (May-September), booking 4 weeks ahead is recommended. Expedited service is available if your move date is approaching quickly. 
+From Northern Virginia, about $275–$475 to Fort Bragg, $900–$1,250 to Fort Hood and $1,225–$1,650 to Camp Pendleton for a sedan on an open carrier. Summer PCS season pushes prices toward the top of these ranges.
 
-## Factors that Affect Military Car Shipping Costs
+### How far in advance should I book a PCS car shipment?
 
-### Distance
+Two to three weeks most of the year, and three to four weeks for May–August report dates, when military moves peak.
 
-The farther your car travels, the more you’ll pay. However, longer trips often cost less per mile than shorter ones.
+### Can someone else release or receive my car?
 
-### Route
+Yes. Name an adult (18 or older) who will sign the inspection report at pickup or delivery. For a VPC turn-in, bring a power of attorney or letter of authorization.
 
-Shipping along major highways is cheaper and faster. Rural or off-the-beaten-path routes cost more due to limited carrier access.
+## Related Services and Guides
 
-### Season
+### Military states
 
-Summer and snowbird season drive prices up. Shipping during slower months, like fall or early spring, can save you money.
+- [Virginia car shipping](/virginia-car-shipping/)
+- [North Carolina car shipping](/north-carolina-car-shipping/)
+- [Texas car shipping](/texas-car-shipping/)
+- [California car shipping](/california-car-shipping/)
+- [Washington car shipping](/washington-car-shipping/)
 
-### Vehicle Type
+### Services
 
-Larger vehicles like SUVs and trucks take up more space and use more fuel. Expect to pay more than you would for a standard sedan.
+- [Hawaii auto transport](/services/hawaii-auto-transport/)
+- [Alaska auto transport](/services/alaska-auto-transport/)
+- [Enclosed auto transport](/services/enclosed-auto-transport/)
+- [Door-to-door car shipping](/services/door-to-door-car-shipping/)
 
-### Traffic Patterns
+### Guides
 
-Busy travel weeks, like Thanksgiving, can slow down delivery times. Booking during lighter traffic windows helps keep costs and delays down.
+- [Car shipping cost guide](/car-shipping-cost/)
+- [Transit times](/car-shipping-transit-times/)
+- [Car shipping insurance](/insurance/)
+- [Car shipping in Woodbridge, VA](/car-shipping-woodbridge-va/)
 
-### Carrier Availability
+## Sources
 
-During peak season, carriers fill up fast. You may wait longer for pickup, so book early to lock in your preferred dates.
+- [PPA.mil: Shipping Your Vehicle (POV)](https://www.ppa.mil/Your-Move/OCONUS-Moves/Shipping-Your-Vehicle-POV/) — CONUS driving and MALT, OCONUS POV shipment, VPC turn-in and pickup rules
+- [PCSmyPOV.com](https://www.pcsmypov.com/) — VPC locations and appointments
+- [Military OneSource: About PCSmyPOV](https://www.militaryonesource.mil/resources/external/pcsmypov/) — International Auto Logistics (IAL)
 
-### Open vs Enclosed
-
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
-
-### Population Density
-
-Shipping to or from a busy city can cost more. Dense urban areas have more traffic and tighter access for large carriers.
-
-### How Military Car Shipping Works
-
-1
-
-#### Get an Instant Quote
-
-Use our calculator to get a transparent rate with zero hidden fees.
-
-2
-
-#### Carrier Assignment
-
-A fully vetted, licensed carrier is assigned and will pick up your vehicle typically within 1–5 business days.
-
-3
-
-#### Safe Delivery
-
-Your car arrives at its destination safely. Inspect the vehicle, sign the Bill of Lading, and you're good to go.
-
-[Start your quote →](/cost-calculator/)
-
-### Lock in your price today
-
-Talk to an auto transport expert now or get an instant quote online.
-
-[ (571) 576-7711 ](tel:5715767711)
-
-[ Back to All US Locations ](/locations/)
-
-## What Our Customers Say
-
-Authentic 5.0-star reviews from verified customers on Google Maps.
-
-[ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
-
-
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
-
-[Shazil Ali](/author/shazil-ali/)
-
-Fact Checked & Reviewed
-
-Director of Operations | Neon Auto Transport
-
-Shazil Ali serves as Director of Operations at Neon Auto Transport, overseeing vehicle shipping operations, carrier coordination, dispatch management, logistics workflows, and customer transportation solutions nationwide. He reviews transportation guides, route pages, service content, and educational resources to ensure accuracy, transparency, and alignment with current auto transport industry standards.
-
-Last Updated: June 2026
-
-[ LinkedIn Profile ](https://www.linkedin.com/in/shazil-ali/)
+Entitlements depend on your orders; confirm with your installation's personal property office. Prices are Neon Auto Transport's 2026 estimates. Checked November 2026.

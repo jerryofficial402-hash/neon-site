@@ -125,7 +125,7 @@ Georgia consistently ranks among the busiest Southeastern states for inbound and
 
   * ✓
 
-**Military relocations:** Fort Moore (Columbus), Fort Eisenhower (Augusta), Robins Air Force Base (Warner Robins), and Fort Stewart (near Savannah) generate steady PCS-driven shipping demand statewide. 
+**Military relocations:** Fort Benning (Columbus), Fort Gordon (Augusta), Robins Air Force Base (Warner Robins), and Fort Stewart (near Savannah) generate steady PCS-driven shipping demand statewide. 
 
   * ✓
 
@@ -182,7 +182,7 @@ Local Shipping Note | Coastal I-95 access makes Savannah an efficient stop on No
   
 ### 3\. Augusta — East Georgia's Riverside Military & Medical Hub
 
-Augusta blends a large medical/university economy with Fort Eisenhower's steady PCS-driven shipping demand, with transit from New York typically running 2–4 days. Its position near the South Carolina border makes it a natural stop for East Coast carrier routes.
+Augusta blends a large medical/university economy with Fort Gordon's steady PCS-driven shipping demand, with transit from New York typically running 2–4 days. Its position near the South Carolina border makes it a natural stop for East Coast carrier routes.
 
 Major Routes | I-20, US-1, US-25  
 ---|---  
@@ -190,9 +190,9 @@ Avg. Transit from NY | 2–4 days
 Avg. Transit from LA | 6–8 days  
 Local Shipping Note | The Masters Tournament each April also creates a short but real seasonal spike in enclosed/luxury vehicle shipping demand.  
   
-### 4\. Columbus — West Georgia's Fort Moore Gateway
+### 4\. Columbus — West Georgia's Fort Benning Gateway
 
-Columbus is one of the highest-volume PCS shipping markets in Georgia, with transit from New York typically running 3–5 days. It sits on the Alabama border and is home to Fort Moore (formerly Fort Benning), one of the Army's largest training installations.
+Columbus is one of the highest-volume PCS shipping markets in Georgia, with transit from New York typically running 3–5 days. It sits on the Alabama border and is home to Fort Benning, one of the Army's largest training installations.
 
 Major Routes | I-185, US-27, US-80  
 ---|---  
@@ -264,7 +264,7 @@ MILITARY PCS MOVES
 
 ### Shipping a vehicle for a PCS move in Georgia?
 
-Fort Moore, Fort Eisenhower, Robins AFB, Marine Corps Logistics Base Albany, and Fort Stewart all fall within this guide's coverage area. Tell your coordinator your report date and we'll build pickup timing around it.
+Fort Benning, Fort Gordon, Robins AFB, Marine Corps Logistics Base Albany, and Fort Stewart all fall within this guide's coverage area. Tell your coordinator your report date and we'll build pickup timing around it.
 
 [ Get a military relocation quote → ](/cost-calculator/)
 
@@ -452,7 +452,7 @@ Atlanta typically has the shortest pickup windows and most competitive per-mile 
 
 Does Neon Auto Transport handle military PCS moves in Georgia? +
 
-Yes — pickup and delivery windows are coordinated around PCS orders for service members near Fort Moore, Fort Eisenhower, Robins Air Force Base, Marine Corps Logistics Base Albany, and Fort Stewart. 
+Yes — pickup and delivery windows are coordinated around PCS orders for service members near Fort Benning, Fort Gordon, Robins Air Force Base, Marine Corps Logistics Base Albany, and Fort Stewart. 
 
 What documents do I need for car shipping? +
 
@@ -494,7 +494,7 @@ Neon Auto Transport connects you with licensed, insured, and vetted carriers on 
 
   * [Atlanta Metro →](/routes/city/atlanta-ga/)
   * [Augusta Region →](/routes/city/augusta-ga/)
-  * [Columbus / Fort Moore →](/routes/city/columbus-ga/)
+  * [Columbus / Fort Benning →](/routes/city/columbus-ga/)
   * [Macon Crossroads →](/routes/city/macon-ga/)
   * [Florida Shipping Guide →](/florida-car-shipping/)
 

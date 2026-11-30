@@ -114,7 +114,7 @@ Gulf Coast pickups follow the same hurricane-season rhythm as Houston. Corpus Ch
 
 ## Military Car Shipping in Texas
 
-Texas is home to some of the largest military installations in the country, including Fort Cavazos (formerly Fort Hood) near Killeen, Fort Bliss in El Paso and Joint Base San Antonio. If you have PCS orders, book 3–4 weeks ahead for May–August report dates and keep a copy of your orders handy for the carrier. See [military car shipping](/services/military-car-shipping/).
+Texas is home to some of the largest military installations in the country, including Fort Hood near Killeen, Fort Bliss in El Paso and Joint Base San Antonio. If you have PCS orders, book 3–4 weeks ahead for May–August report dates and keep a copy of your orders handy for the carrier. See [military car shipping](/services/military-car-shipping/).
 
 ## Open vs. Enclosed Transport in Texas
 

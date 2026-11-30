@@ -557,6 +557,18 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Status:** ✅ Live 30 Nov 2026 (commit c302b63) · Google "Request indexing" ✅ · IndexNow ✅
 **Check:** 14 Dec 2026 (+14 din), 28 Dec 2026 (+28 din)
 
+### 3s. `/services/military-car-shipping/` — page #17, service page (research-based rewrite) + blog merge
+
+**Kyun:** position 33 (4 Oct) → 64 (Nov); "military car shipping" par blog/military-car-shipping-pcs (303 words) se takraav. Meta mein bina confirm "discounted car shipping" claim. Purani qeematein model se alag; generic template sections.
+
+**Research (30 Nov):** SERP: PCSmyPOV, Reddit, Military OneSource, Move.org (best military shippers + discounts: AmeriFreight $35, Montway $50, Sherpa $100), Baier, Montway, Sherpa, PPA.mil. PAA: will the military ship your car / what company / free? Official facts PPA.mil: CONUS = drive + MALT (shipping khud karne par bhi aam tor par milta hai), OCONUS incl. AK/HI = 1 POV via IAL (PCSmyPOV), VPC turn-in rules.
+
+**Kya badla:** ~1,600 words: entitlements table (CONUS/OCONUS/AK-HI), ship vs drive, Northern Virginia → 12 bases (model prices), VPC process, local bases + gate access, checklist, company chunne ke tips, 7 FAQs, sources. Blog post 301 → service page (blog index, sitemap, llms se hataya). Meta/schema se discount claim hataya.
+**Saath mein:** 2025 base name restore (army.mil): Fort Cavazos→Fort Hood, Fort Moore→Fort Benning, Fort Eisenhower→Fort Gordon — Texas, Georgia, Alabama, es/Georgia (52 jagah). Texas page par maine "Fort Cavazos" likha tha — ghalat tha, theek kiya.
+**Owner se poochna:** kya Neon military discount deta hai? (competitors $35–$100 dete hain)
+
+**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |

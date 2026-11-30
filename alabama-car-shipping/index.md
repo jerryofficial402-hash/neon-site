@@ -107,7 +107,7 @@ From new hires relocating to Alabama’s booming auto manufacturing corridor to 
 ## Why People Ship Cars To and From Alabama
 
   * **Automotive manufacturing jobs** — Mercedes-Benz (Vance), Hyundai (Montgomery), Honda (Lincoln), and their supplier networks draw steady relocation traffic
-  * **Military moves** — Redstone Arsenal (Huntsville), Maxwell-Gunter AFB (Montgomery), and Fort Novosel (Enterprise/Dothan area) generate consistent PCS-driven shipping
+  * **Military moves** — Redstone Arsenal (Huntsville), Maxwell-Gunter AFB (Montgomery), and Fort Rucker (Enterprise/Dothan area) generate consistent PCS-driven shipping
   * **College students** — University of Alabama, Auburn University, and UAB (Birmingham) bring vehicles in and out each semester
   * **Corporate and tech relocation** — Huntsville’s aerospace and tech sector continues to draw new residents
   * **Retirees and second-home owners** relocating to or from the Gulf Coast around Mobile and Baldwin County
@@ -183,7 +183,7 @@ Mobile| Gulf Coast hub; Airbus manufacturing and port-driven relocation
 Huntsville| Aerospace/tech growth and Redstone Arsenal drive frequent corporate and military shipping  
 Tuscaloosa| University of Alabama drives seasonal student vehicle shipping spikes  
 Hoover| Fast-growing Birmingham suburb with rising residential relocation demand  
-Dothan| Near Fort Novosel; steady military-driven transport demand  
+Dothan| Near Fort Rucker; steady military-driven transport demand  
 Auburn| Auburn University generates seasonal student move traffic each fall and spring  
 Decatur| Manufacturing corridor along the Tennessee River, strong I-65 carrier access  
 Florence| Northwest Alabama hub with growing residential relocation activity  
@@ -211,7 +211,7 @@ Neon Auto Transport operates as a licensed brokerage (USDOT 4355879, MC 1703787)
 
 ## Special Vehicle Shipping to Alabama
 
-  * **Military vehicle shipping Alabama** — PCS moves to/from Redstone Arsenal, Maxwell-Gunter AFB, and Fort Novosel
+  * **Military vehicle shipping Alabama** — PCS moves to/from Redstone Arsenal, Maxwell-Gunter AFB, and Fort Rucker
   * **Dealership vehicle transport Alabama** — bulk and single-unit transport for auto dealers
   * **Classic and luxury car shipping Alabama** — enclosed transport recommended for high-value vehicles
   * **Manufacturing/corporate relocation shipping** — common for employees moving for jobs at Mercedes-Benz, Hyundai, or Honda plants
