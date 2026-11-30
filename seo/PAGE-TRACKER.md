@@ -518,6 +518,16 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **GSC 30 Nov (sitemap filter):** indexed **138** (26 Nov: 121) · not indexed 295
 **Check:** 7 Dec, 14 Dec, 28 Dec — indexed count, validation progress, Texas + city impressions
 
+### 3r. `/florida-car-shipping/` — page #16, state page (research-based rewrite)
+
+**Kyun:** GSC: "Crawled – currently not indexed" (aakhri crawl 18 Aug). 90 din: 2 impressions. Purane page par FL→TX $750–1,025 aur $1,150–1,650 dono, "$100,000+ cargo insurance", enclosed "40–70%", "city pages coming soon" (ab maujood), towing filler.
+
+**Research (30 Nov):** SERP: Montway, Onyx, Vanta (3,700 words: weather by month, military/university, registration), Crestline, Cars.com best-in-Florida, MoveAuto, Reddit, RunBuggy. PAA: "How much does it cost to ship a car to Florida?", "How can I ship my car from Florida?". Onyx: NY→FL $1,064–1,703 vs FL→NY $659–1,055.
+
+**Kya badla:** ~2,000 words + video testimonials. 11 routes (ek price model, route pages ke mutabiq), snowbird season table (south/north × 3 mausam), Florida ke andar 8 routes (Keys, Panhandle), registration (10 din, VIN verification, PIP, no inspection, license 30 din), 6 shehron ke cards (city pages linked), hurricane season, drive vs Auto Train vs ship, military + college, open vs enclosed, 4 qadam, 7 FAQs, sources.
+
+**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |
