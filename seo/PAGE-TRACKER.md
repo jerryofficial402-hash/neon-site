@@ -430,6 +430,21 @@ Pages (7 din): `/california-car-shipping/` 927 → 3,126 impr, **pos 72.8 → 27
 
 **Indexing:** 406 indexed. Not indexed 208K — zyada tar purane domain/spam URLs (`/products/…`, `/detail/…`, gambling) jo July se **410 Gone** dete hain (`api/gone.js`; Aug 25 tak bug ki wajah se 17K "5xx"). Google dheere dheere hata dega — kuch nahi karna. Asli pages bhi "Crawled – currently not indexed" mein (Vermont, Iowa, Alaska, Oregon state pages) — content/authority ka masla.
 
+## 4c. GSC snapshot — 30 Nov 2026 (data till 28 Nov)
+
+| | Last 28 days | Previous 28 | Change |
+|---|---|---|---|
+| Clicks | 36 | 33 | +9% |
+| Impressions | 20.4K | 12K | **+70%** |
+| Avg position | 37.8 | 47.3 | **9.5 better** |
+| Last 7 days clicks | 14 | 10 | +40% |
+| Indexed (sitemap) | 138 | 121 (26 Nov) | +17 |
+
+**Keywords up (28d):** car shipping 41 → 17.7 · car shipping quotes 70 → 38.9 · car transport quote 85 → 45 · car shipping estimate 96 → 28.8 · how to ship a car 78 → 42 · car shipping rates 71 → 38 · car shipping cost 51.6 → 40.8 · auto transport 900 impr, pos 12.5 · brand "neon auto transport" homepage pos 1–1.6 daily (theek).
+**Pages up:** homepage impr 1,089 → 2,590; California 4,251 → 8,061 impr, pos 59.7 → 37, 3 clicks; car-shipping-quote pos 57 → 42; Virginia 58 → 41; Delaware 38 → 28; Mississippi, Indiana, Connecticut, DC state pages naye impressions.
+**Neeche aaye (dekhna hai):** military car shipping 42.7 → 69.8, snowbird car shipping 40.6 → 57.6, open auto transport 41 → 62, transit-times page 16.4 → 38.3. Wajah check karni hai (naye pages se takraav / Google update / schema change).
+**Abhi bohat jaldi:** 25–30 Nov ke kaam (MI→CA, cost report, RoadRunner, homepage, city pages, Texas, Florida) — data sirf 28 Nov tak.
+
 ## 5. Girne wale pages (watch list) — 28 din vs pichle 28 din
 
 (22 Sep–19 Oct vs 20 Oct–16 Nov. Poori site: 38 → 29 clicks, 13.8K → 12.2K impressions.)
