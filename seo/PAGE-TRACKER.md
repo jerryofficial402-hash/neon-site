@@ -445,6 +445,19 @@ Pages (7 din): `/california-car-shipping/` 927 → 3,126 impr, **pos 72.8 → 27
 **Neeche aaye (dekhna hai):** military car shipping 42.7 → 69.8, snowbird car shipping 40.6 → 57.6, open auto transport 41 → 62, transit-times page 16.4 → 38.3. Wajah check karni hai (naye pages se takraav / Google update / schema change).
 **Abhi bohat jaldi:** 25–30 Nov ke kaam (MI→CA, cost report, RoadRunner, homepage, city pages, Texas, Florida) — data sirf 28 Nov tak.
 
+### 4d. Girte pages ki tafteesh — 30 Nov 2026
+
+**Google official (status.search.google.com):** September 2026 spam update 24 Sep–8 Oct · **November 2026 core update 10–24 Nov** · **December 2026 core update announced 24 Nov (December mein aayega)**. October 2026 mein volatility thi, confirmed update nahi.
+
+| Page | Achha waqt | Girna shuru | Ab (week 22 Nov) | Wajah |
+|---|---|---|---|---|
+| /car-shipping-transit-times/ | pos ~10–15 (Sep) | 18–25 Oct → 51 | **28.9 (wapas aa raha)** | 19 Nov rewrite ke baad recovery |
+| /services/military-car-shipping/ | pos 33 (4 Oct) | mid-Oct → 61 | 64 | Oct volatility + **blog/military-car-shipping-pcs se takraav** (dono "military car shipping" par) |
+| /services/snow-bird-car-shipping/ | pos 25–32 (Sep) | 18 Oct → 64 | 62.5 | Oct volatility + snowbird season mein competitors ka naya content; takraav nahi |
+| /services/open-auto-transport/ | pos 31–39 (Oct) | 15 Nov → 62 → 72 | 72.4 | November core update ke dauran |
+
+**Natija:** girawat hamare November ke kaam se pehle shuru hui (mid-Oct) aur Google ke update/volatility ke sath. Jis page ko humne research ke sath dobara likha (transit times) wo wapas aa raha hai. Ye teen service pages purane template ke hain — inhein bhi research ke sath likhna. Military: blog aur service page mein se ek ko main banana (blog → service ko link, alag keyword).
+
 ## 5. Girne wale pages (watch list) — 28 din vs pichle 28 din
 
 (22 Sep–19 Oct vs 20 Oct–16 Nov. Poori site: 38 → 29 clicks, 13.8K → 12.2K impressions.)
