@@ -567,7 +567,8 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Saath mein:** 2025 base name restore (army.mil): Fort Cavazos→Fort Hood, Fort Moore→Fort Benning, Fort Eisenhower→Fort Gordon — Texas, Georgia, Alabama, es/Georgia (52 jagah). Texas page par maine "Fort Cavazos" likha tha — ghalat tha, theek kiya.
 **Owner se poochna:** kya Neon military discount deta hai? (competitors $35–$100 dete hain)
 
-**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+**Status:** ✅ Live 30 Nov 2026 (commit 3e201eb) · Google "Request indexing" ✅ (pehle: "on Google, but has issues" — purana Product schema) · IndexNow ✅ · blog URL 301 ✅
+**Check:** 14 Dec 2026, 28 Dec 2026 — "military car shipping" position (pehle 64)
 
 ## 7. Change log
 
@@ -599,6 +600,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 26 Nov 2026 | Technical SEO audit + fixes (sitemap, canonicals, redirect links, orphans, image sizes, schema accuracy, $500k insurance, founded 2025, Sacramento 301) + CA→TX page; live, IndexNow 420, sitemap resubmit, live tests | 291bf50, 5f6a314 |
 | 30 Nov 2026 | 196 city pages unique (data-driven) + Texas state page rewrite; live, IndexNow 197, GSC validations started (182 + 66), Texas index request | be4609b, da87cd7 |
 | 30 Nov 2026 | Florida state page rewrite (snowbird table, registration, cities, hurricane, Auto Train, video reviews kept); live + index request + IndexNow | c302b63 |
+| 30 Nov 2026 | Military service page rewrite (PPA.mil facts) + blog 301 merge; Army base names restored (Fort Hood/Benning/Gordon) site-wide; live + index request + IndexNow | 3e201eb |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
