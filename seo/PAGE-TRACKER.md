@@ -526,7 +526,8 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 
 **Kya badla:** ~2,000 words + video testimonials. 11 routes (ek price model, route pages ke mutabiq), snowbird season table (south/north × 3 mausam), Florida ke andar 8 routes (Keys, Panhandle), registration (10 din, VIN verification, PIP, no inspection, license 30 din), 6 shehron ke cards (city pages linked), hurricane season, drive vs Auto Train vs ship, military + college, open vs enclosed, 4 qadam, 7 FAQs, sources.
 
-**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+**Status:** ✅ Live 30 Nov 2026 (commit c302b63) · Google "Request indexing" ✅ · IndexNow ✅
+**Check:** 14 Dec 2026 (+14 din), 28 Dec 2026 (+28 din)
 
 ## 7. Change log
 
@@ -557,6 +558,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 25 Nov 2026 | Page #13 RoadRunner Auto Transport reviews (naya, 1,900 searches); neon-vs-roadrunner 301; compare hub par 9 comparisons; live + index request + IndexNow | 5a5f659 |
 | 26 Nov 2026 | Technical SEO audit + fixes (sitemap, canonicals, redirect links, orphans, image sizes, schema accuracy, $500k insurance, founded 2025, Sacramento 301) + CA→TX page; live, IndexNow 420, sitemap resubmit, live tests | 291bf50, 5f6a314 |
 | 30 Nov 2026 | 196 city pages unique (data-driven) + Texas state page rewrite; live, IndexNow 197, GSC validations started (182 + 66), Texas index request | be4609b, da87cd7 |
+| 30 Nov 2026 | Florida state page rewrite (snowbird table, registration, cities, hurricane, Auto Train, video reviews kept); live + index request + IndexNow | c302b63 |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
