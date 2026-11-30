@@ -505,6 +505,16 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Status:** ⏳ Local commit — "Haan, live karo" ka intezar
 **Check (live ke baad):** GSC Pages (sitemap filter) — indexed 121 se upar; city pages ki impressions.
 
+### 3q. `/texas-car-shipping/` — page #15, state page (research-based rewrite)
+
+**Kyun:** GSC: "Crawled – currently not indexed" (aakhri crawl 31 Aug). 90 din: 0 impressions. Purane page par ek hi route ki 3 alag qeematein (Houston→LA $800–1,000 / $950–1,300 / $1,050–1,450), "Fort Hood" (2023 se Fort Cavazos), H2 H1 se pehle, FAQ section bina FAQs ke.
+
+**Research (30 Nov):** OpenSEO credits khatam → Google SERP/PAA se cluster. Top 10: Montway, Onyx, New World (Houston), TransportVibe ($400–1,425), MoveCars, Rivalane, Acertus, Forbes "best in Texas". PAA: "How much does it cost to ship a car to Texas?", "How can I ship my car from Texas?". Onyx inbound vs outbound qeematein (CA→TX $944–1,511 vs TX→CA $712–1,139).
+
+**Kya badla:** ~1,950 words, saaf structure (H1 pehle). 11 interstate routes + 11 in-state routes (ek hi price model, city pages ke mutabiq), "into vs out of Texas" qeemat ka farq (unique, sourced), 2026 registration rules (DPS), 6 shehron ke cards (city pages ke links), mausam (hail/hurricane/heat/ice), military (Fort Cavazos, Fort Bliss, JBSA), open vs enclosed, company chunne ke 4 qadam, 7 FAQs, sources.
+
+**Status:** ⏳ Local commit — "Haan, live karo" ka intezar
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |
