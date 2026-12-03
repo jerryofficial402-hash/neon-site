@@ -124,8 +124,10 @@ Index request: **19 Nov 2026**. Pehla check: **3 Dec 2026**. Faisla: **17 Dec 20
 | Check | Clicks | Impressions | Position | Hawaii→CA searches | Note |
 |---|---|---|---|---|---|
 | Baseline (90 din) | 3 | 8,990 | 58.5 | 451 impr, pos ~58 | |
-| 3 Dec | | | | | |
+| 3 Dec (12 din baad vs 12 din pehle) | 0 → 3 | 3.15K → 6.49K | 42 → 29.4 | pos ~18–35 → ~13–17 | Nov core update bhi isi dauran (10–24 Nov) |
 | 17 Dec | | | | | |
+
+**3 Dec ki tafseel (7–18 Nov vs 20 Nov–1 Dec):** "california car shipping" 47.6 → 41.2 (abhi bhi kamzor) · "los angeles car shipping" 50.5 → 12.3 · "bay area car shipping" 21.7 → 11.5 · Fresno 14.5, San Francisco 11.8 · route queries 11–18 par (TX→CA 11.3, LA→CA 11.4, NJ→CA 15.5, NV→CA 16.2, NC→CA 17.6) · Ahrefs (Dec): "vehicle shipping california" pos 10 (GSC 22). **Masla:** generic "car shipping cost" 1,109 impr (pos 32.6) aur "how much does it cost to ship a car" 498 isi page par aa rahe hain — /car-shipping-cost/ se takraav. City aur route queries bhi yahin aa rahi hain halan ke un ke apne pages maujood hain (routes/city/los-angeles-ca, north-carolina-to-california, louisiana-to-california, hawaii-to-california) — wo pages kamzor hain.
 
 ### 3c. `/florida-to-california-car-shipping/` — page #3, audit ka pehla thin page (detail)
 
@@ -569,6 +571,27 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 
 **Status:** ✅ Live 30 Nov 2026 (commit 3e201eb) · Google "Request indexing" ✅ (pehle: "on Google, but has issues" — purana Product schema) · IndexNow ✅ · blog URL 301 ✅
 **Check:** 14 Dec 2026, 28 Dec 2026 — "military car shipping" position (pehle 64)
+
+### 3t. `/routes/city/los-angeles-ca/` — page #18, city page (haath se bana, city-gen.mjs ki list mein nahi)
+
+**Kyun:** 3 Dec California check: LA queries California page par aa rahi hain ("los angeles car shipping" pos 12.3, "car shipping los angeles", "ship car to los angeles", "vehicle shipping los angeles"), apne LA page par nahi. Owner ka faisla (3 Dec): pehle LA page.
+
+**Baseline (3 Dec):** **90 din 0 impressions** · URL Inspection: **"URL is not on Google — Page with redirect"**, aakhri crawl **21 Jul 2026** (us waqt redirect tha, ab 200), referring page "None detected" (halan ke 188 pages link karte hain). Yani asal masla index ka hai.
+
+**Kya badla (3 Dec):**
+- Qeematein California / route pages ke mutabiq: LA→NY $1,250–1,700 / 6–10 din (pehle $1,325–1,750 / 7–10), LA→Texas $950–1,300 / 3–6 (pehle $975–1,400), LA→Seattle $700–1,100 / 3–6, LA→Florida $1,200–1,650, LA→Phoenix $300–550, LA→Las Vegas $250–450 / 1–2 din; hero, "at a glance", cost FAQ bhi
+- Naya section **Shipping a Car to Los Angeles**: 7 inbound routes (NYC, Miami/Orlando, Detroit, Houston/Dallas, Seattle, Phoenix, Las Vegas → LA) route pages ke links ke saath + **After Your Car Arrives in LA** (20 din registration, VIN verification, smog — 1975 se purani gasoline / electric exempt, 7,500-mile rule, 75 ft truck delivery spot)
+- Naya section **Short Trips Around Southern California**: LA ↔ San Diego, Fresno, Las Vegas, Phoenix, Bay Area, Sacramento (California page ki qeematein) + Long Beach link
+- **Smog FAQ theek** ("4 saal se nayi exempt" hataya — doosri state se aane wali car par lagu nahi)
+- Bina saboot claims naram: "same-day pickup", "port handles major share of nation's imports", "regularly handle production vehicles"
+- 2 nayi FAQs (LA mein registration kitne din, LA aana sasta ya jana) — page + schema
+- Title "Los Angeles Car Shipping: Cost, Routes & Times | Neon"; nayi description; "Last updated: December 2026"; .md copies; sitemap lastmod 2026-12-03
+- URL, quote form, design: koi badlav nahi
+
+**Status:** ⏳ Local preview check ✅ (27 internal links OK, mobile overflow nahi, console errors nahi) · **Deploy: owner ki ijazat ka intezar** · phir Request indexing + IndexNow
+**Check:** deploy ke 14 aur 28 din baad — impressions (pehle 0), "los angeles car shipping" kis page par aur kis position par
+
+**Saath mein mila (baad ka kaam):** do NYC→LA pages ek doosre se takra rahe hain — `/routes/city/new-york-city-ny-to-los-angeles-ca/` (48 impr, pos 37.9) aur `/california-car-shipping/new-york-city-ny-to-los-angeles/` (46 impr, pos 42.5), aur `/new-york-to-california-car-shipping/` bhi. City-pair template pages ke titles toote hue hain ("Car Shipping from New York City, NY to | Neon").
 
 ## 7. Change log
 
