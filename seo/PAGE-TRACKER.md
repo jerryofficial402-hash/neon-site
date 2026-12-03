@@ -588,8 +588,8 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 - Title "Los Angeles Car Shipping: Cost, Routes & Times | Neon"; nayi description; "Last updated: December 2026"; .md copies; sitemap lastmod 2026-12-03
 - URL, quote form, design: koi badlav nahi
 
-**Status:** ⏳ Local preview check ✅ (27 internal links OK, mobile overflow nahi, console errors nahi) · **Deploy: owner ki ijazat ka intezar** · phir Request indexing + IndexNow
-**Check:** deploy ke 14 aur 28 din baad — impressions (pehle 0), "los angeles car shipping" kis page par aur kis position par
+**Status:** ✅ Live 3 Dec 2026 (commit cd09c22, owner ki ijazat se) · Local preview check ✅ (27 internal links OK, mobile overflow nahi, console errors nahi) · Google "Request indexing" ✅ 3 Dec · IndexNow (Bing) ✅ 3 Dec
+**Check:** **17 Dec 2026** aur **31 Dec 2026** — impressions (pehle 0), "los angeles car shipping" kis page par aur kis position par
 
 **Saath mein mila (baad ka kaam):** do NYC→LA pages ek doosre se takra rahe hain — `/routes/city/new-york-city-ny-to-los-angeles-ca/` (48 impr, pos 37.9) aur `/california-car-shipping/new-york-city-ny-to-los-angeles/` (46 impr, pos 42.5), aur `/new-york-to-california-car-shipping/` bhi. City-pair template pages ke titles toote hue hain ("Car Shipping from New York City, NY to | Neon").
 
@@ -624,6 +624,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 30 Nov 2026 | 196 city pages unique (data-driven) + Texas state page rewrite; live, IndexNow 197, GSC validations started (182 + 66), Texas index request | be4609b, da87cd7 |
 | 30 Nov 2026 | Florida state page rewrite (snowbird table, registration, cities, hurricane, Auto Train, video reviews kept); live + index request + IndexNow | c302b63 |
 | 30 Nov 2026 | Military service page rewrite (PPA.mil facts) + blog 301 merge; Army base names restored (Fort Hood/Benning/Gordon) site-wide; live + index request + IndexNow | 3e201eb |
+| 3 Dec 2026 | California page pehla check (pos 42 → 29.4, impr dugne); Page #18 Los Angeles city page: qeematein aligned, "Shipping a Car to LA" + DMV steps, SoCal short trips, smog FAQ theek, 2 FAQs, naya title (page July se index nahi tha); live + index request + IndexNow | cd09c22 |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
