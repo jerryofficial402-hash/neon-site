@@ -17,7 +17,7 @@ Ship a car to, from or within Texas — Houston, Dallas–Fort Worth, Austin, Sa
 
 ## Quick Answer: How Much Does It Cost to Ship a Car to Texas?
 
-Shipping a sedan on an open carrier costs about **$250–$450 between Texas cities** (Houston to Dallas is ~240 miles), **$525–$975** to nearby regions such as Colorado, Georgia or Florida, and **$950–$1,325** to California or the Northeast. Enclosed transport costs about 1.4–1.5 times as much. Transit is 1–2 days in-state and 3–6 days to either coast. If you're moving to Texas, register the car with your county tax office within 30 days; Texas no longer requires a safety inspection, but the big metro counties still require an emissions test. Get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+Shipping a sedan on an open carrier costs about **$250–$450 between Texas cities** (Houston to Dallas is ~240 miles), **$525–$975** to nearby regions such as Colorado, Georgia or Florida, and **$950–$1,325** to California or the Northeast. Enclosed transport costs about 1.4–1.6 times as much (40–60% more). Transit is 1–2 days in-state and 3–6 days to either coast. If you're moving to Texas, register the car with your county tax office within 30 days; Texas no longer requires a safety inspection, but the big metro counties still require an emissions test. Get an exact quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
 ## Texas Car Shipping Costs by Route
 
@@ -25,17 +25,17 @@ Estimated prices for one running sedan on an open carrier with a flexible pickup
 
 | Route | Distance | Open carrier | Enclosed | Transit |
 | --- | --- | --- | --- | --- |
-| [Los Angeles ↔ Houston](/california-to-texas-car-shipping/) | ~1,550 mi | $950 – $1,300 | $1,400 – $1,850 | 3–6 days |
-| [Dallas ↔ Los Angeles](/texas-to-california-car-shipping/) | ~1,440 mi | $900 – $1,275 | $1,300 – $1,850 | 3–5 days |
-| [Dallas ↔ New York City](/texas-to-new-york-car-shipping/) | ~1,550 mi | $950 – $1,300 | $1,375 – $1,875 | 4–6 days |
-| Houston ↔ Washington, DC | ~1,410 mi | $900 – $1,250 | $1,300 – $1,825 | 3–5 days |
-| [Dallas ↔ Miami](/texas-to-florida-car-shipping/) | ~1,310 mi | $850 – $1,200 | $1,225 – $1,750 | 3–5 days |
-| [Orlando ↔ Houston](/florida-to-texas-car-shipping/) | ~965 mi | $625 – $975 | $900 – $1,425 | 2–4 days |
-| Phoenix ↔ Dallas | ~1,065 mi | $700 – $1,050 | $1,025 – $1,525 | 3–4 days |
-| [Chicago ↔ Dallas](/routes/city/chicago-il-to-dallas-tx/) | ~925 mi | $600 – $950 | $875 – $1,375 | 2–4 days |
-| Denver ↔ Dallas | ~790 mi | $525 – $850 | $750 – $1,225 | 2–3 days |
-| Atlanta ↔ Houston | ~790 mi | $525 – $850 | $750 – $1,225 | 2–3 days |
-| Seattle ↔ Dallas | ~2,100 mi | $1,100 – $1,500 | $1,600 – $2,175 | 4–7 days |
+| [Los Angeles ↔ Houston](/california-to-texas-car-shipping/) | ~1,550 mi | $950 – $1,300 | $1,350 – $2,100 | 3–6 days |
+| [Dallas ↔ Los Angeles](/texas-to-california-car-shipping/) | ~1,440 mi | $900 – $1,275 | $1,250 – $2,050 | 3–5 days |
+| [Dallas ↔ New York City](/texas-to-new-york-car-shipping/) | ~1,550 mi | $950 – $1,300 | $1,350 – $2,100 | 4–6 days |
+| Houston ↔ Washington, DC | ~1,410 mi | $900 – $1,250 | $1,250 – $2,000 | 3–5 days |
+| [Dallas ↔ Miami](/texas-to-florida-car-shipping/) | ~1,310 mi | $850 – $1,200 | $1,200 – $1,900 | 3–5 days |
+| [Orlando ↔ Houston](/florida-to-texas-car-shipping/) | ~965 mi | $625 – $975 | $900 – $1,550 | 2–4 days |
+| Phoenix ↔ Dallas | ~1,065 mi | $700 – $1,050 | $1,000 – $1,700 | 3–4 days |
+| [Chicago ↔ Dallas](/routes/city/chicago-il-to-dallas-tx/) | ~925 mi | $600 – $950 | $850 – $1,500 | 2–4 days |
+| Denver ↔ Dallas | ~790 mi | $525 – $850 | $750 – $1,350 | 2–3 days |
+| Atlanta ↔ Houston | ~790 mi | $525 – $850 | $750 – $1,350 | 2–3 days |
+| Seattle ↔ Dallas | ~2,100 mi | $1,100 – $1,500 | $1,550 – $2,400 | 4–7 days |
 
 SUVs add about $100–$250, full-size pickups (very common in Texas) $150–$350, and a car that doesn't run $100–$200 for winch loading. See [how car shipping cost is calculated](/car-shipping-cost/) or our [2026 cost report](/car-shipping-cost-report/).
 
@@ -122,9 +122,9 @@ Texas is home to some of the largest military installations in the country, incl
 
 How most cars, pickups and SUVs move in and out of Texas. More trucks, faster pickup and the lowest price.
 
-### Enclosed carrier · ~1.4–1.5× the price
+### Enclosed carrier · ~1.4–1.6× the price
 
-Covered trailers keep out hail, dust and road debris, which matters on the long I-10 and I-20 stretches through West Texas. Best for classic, exotic and new cars.
+Covered trailers keep out hail, dust and road debris, which matters on the long I-10 and I-20 stretches through West Texas. Best for classic, exotic and new cars. See [enclosed car shipping cost](/enclosed-car-shipping-cost/) and [classic car shipping](/services/classic-car-shipping/).
 
 ## How to Choose a Texas Car Shipping Company
 
@@ -143,7 +143,7 @@ See your price in a minute. $0 upfront and $500,000 carrier cargo insurance.
 
 ### How much does it cost to ship a car to Texas?
 
-About $950–$1,325 from California or the Northeast, $525–$975 from nearby regions such as Colorado, Georgia or Florida, and $250–$450 between Texas cities, for a sedan on an open carrier. Enclosed transport costs about 1.4–1.5 times as much.
+About $950–$1,325 from California or the Northeast, $525–$975 from nearby regions such as Colorado, Georgia or Florida, and $250–$450 between Texas cities, for a sedan on an open carrier. Enclosed transport costs about 1.4–1.6 times as much (40–60% more).
 
 ### How can I ship my car from Texas?
 

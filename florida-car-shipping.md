@@ -25,17 +25,17 @@ Estimated prices for one running sedan, either direction, outside the snowbird p
 
 | Route | Distance | Open carrier | Enclosed | Transit |
 | --- | --- | --- | --- | --- |
-| [New York City ↔ Miami](/new-york-to-florida-car-shipping/) | ~1,280 mi | $850 – $1,150 | $1,250 – $1,700 | 3–5 days |
-| [Boston ↔ Orlando](/massachusetts-to-florida-car-shipping/) | ~1,320 mi | $850 – $1,200 | $1,225 – $1,750 | 3–5 days |
-| [Philadelphia ↔ Orlando](/routes/city/philadelphia-pa-to-orlando-fl/) | ~1,000 mi | $650 – $1,000 | $950 – $1,450 | 2–4 days |
-| [Washington, DC ↔ Jacksonville](/routes/city/washington-dc-to-miami-fl/) | ~760 mi | $500 – $825 | $725 – $1,200 | 2–3 days |
-| [Atlanta ↔ Miami](/routes/city/atlanta-ga-to-miami-fl/) | ~660 mi | $450 – $750 | $650 – $1,100 | 2–3 days |
-| [Chicago ↔ Tampa](/illinois-to-florida-car-shipping/) | ~1,160 mi | $750 – $1,100 | $1,100 – $1,600 | 3–5 days |
-| [Detroit ↔ Orlando](/michigan-to-florida-car-shipping/) | ~1,150 mi | $750 – $1,100 | $1,100 – $1,600 | 3–5 days |
-| [Minneapolis ↔ Fort Myers](/minnesota-to-florida-car-shipping/) | ~1,650 mi | $975 – $1,350 | $1,425 – $1,950 | 4–6 days |
-| [Houston ↔ Orlando](/texas-to-florida-car-shipping/) | ~965 mi | $625 – $975 | $900 – $1,425 | 2–4 days |
-| Denver ↔ Orlando | ~1,850 mi | $1,025 – $1,425 | $1,475 – $2,075 | 4–7 days |
-| [Miami ↔ Los Angeles](/florida-to-california-car-shipping/) | ~2,730 mi | $1,200 – $1,650 | $1,750 – $2,300 | 6–10 days |
+| [New York City ↔ Miami](/new-york-to-florida-car-shipping/) | ~1,280 mi | $850 – $1,150 | $1,200 – $1,850 | 3–5 days |
+| [Boston ↔ Orlando](/massachusetts-to-florida-car-shipping/) | ~1,320 mi | $850 – $1,200 | $1,200 – $1,900 | 3–5 days |
+| [Philadelphia ↔ Orlando](/routes/city/philadelphia-pa-to-orlando-fl/) | ~1,000 mi | $650 – $1,000 | $900 – $1,600 | 2–4 days |
+| [Washington, DC ↔ Jacksonville](/routes/city/washington-dc-to-miami-fl/) | ~760 mi | $500 – $825 | $700 – $1,300 | 2–3 days |
+| [Atlanta ↔ Miami](/routes/city/atlanta-ga-to-miami-fl/) | ~660 mi | $450 – $750 | $650 – $1,200 | 2–3 days |
+| [Chicago ↔ Tampa](/illinois-to-florida-car-shipping/) | ~1,160 mi | $750 – $1,100 | $1,050 – $1,750 | 3–5 days |
+| [Detroit ↔ Orlando](/michigan-to-florida-car-shipping/) | ~1,150 mi | $750 – $1,100 | $1,050 – $1,750 | 3–5 days |
+| [Minneapolis ↔ Fort Myers](/minnesota-to-florida-car-shipping/) | ~1,650 mi | $975 – $1,350 | $1,350 – $2,150 | 4–6 days |
+| [Houston ↔ Orlando](/texas-to-florida-car-shipping/) | ~965 mi | $625 – $975 | $900 – $1,550 | 2–4 days |
+| Denver ↔ Orlando | ~1,850 mi | $1,025 – $1,425 | $1,450 – $2,300 | 4–7 days |
+| [Miami ↔ Los Angeles](/florida-to-california-car-shipping/) | ~2,730 mi | $1,200 – $1,650 | $1,700 – $2,650 | 6–10 days |
 
 SUVs add about $100–$250, pickup trucks $150–$350, and a car that doesn't run $100–$200. See [how car shipping cost is calculated](/car-shipping-cost/) or our [2026 cost report](/car-shipping-cost-report/).
 
@@ -47,7 +47,7 @@ No other state's car shipping prices swing with the calendar like Florida's. Hun
 | --- | --- | --- |
 | October – January | $1,050 – $1,450 (peak) | $800 – $1,000 (cheapest) |
 | March – May | $750 – $1,000 (cheapest) | $1,000 – $1,450 (peak) |
-| June – September | $850 – $1,150 | $850 – $1,150 |
+| June – September | $850 – $1,150 | $1,200 – $1,850 |
 
 Other brokers' published prices show the same pattern: one lists New York to Florida at $1,064–$1,703 and Florida to New York at $659–$1,055 (Onyx Auto Transport, November 2026).
 
@@ -133,9 +133,9 @@ Florida has major military installations across the state, including Naval Air S
 
 How most snowbird, relocation and dealer cars move. Florida's heavy truck traffic means fast pickup and the lowest price.
 
-### Enclosed carrier · ~1.4–1.5× the price
+### Enclosed carrier · ~1.4–1.6× the price
 
-Protection from sun, salt air, rain and road debris for classic, exotic and luxury cars. Most available around Miami, Palm Beach and Naples.
+Protection from sun, salt air, rain and road debris for classic, exotic and luxury cars. Most available around Miami, Palm Beach and Naples. See [enclosed car shipping cost](/enclosed-car-shipping-cost/) and [classic car shipping](/services/classic-car-shipping/).
 
 ## How to Choose a Florida Car Shipping Company
 

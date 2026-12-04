@@ -692,6 +692,18 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Status:** ✅ Live 4 Dec 2026 (commit 94c6f4e, owner ki ijazat se) · live check ✅ (200, .md 200, services hub link, sitemap, llms.txt) · Google: "URL is unknown to Google" → "Request indexing" ✅ · IndexNow ✅ (5 URLs)
 **Check:** **18 Dec** aur **1 Jan** — index hua? classic queries kis page par / position (pehle 36.7 avg)
 
+### 3aa. Enclosed on state pages — NY, TX, FL (enclosed Stage 2, teesra) — California 17 Dec ke baad
+
+**Kyun:** GSC "enclosed + state" (90d): NY ~30 impr @38, TX ~15 @13–24, FL 7 @25. Teeno pages par enclosed section pehle se tha, lekin kamzor/ghalat. **California page 17 Dec faisle tak nahi chhua** (3b measurement).
+
+**Kya badla (4 Dec):**
+- **New York:** enclosed paragraph "NYC enclosed $1,300–1,900 to West Coast, $900–1,300 to Florida" (open ke barabar — ghalat) → "40–60% more than open: ~$1,200–1,850 to Florida, $1,350–2,150 to Texas, $1,750–2,700 to California" (page ki apni open table × 1.4–1.6); "Insurance up to $500,000 per vehicle" → "$500,000 cargo insurance required of every carrier we book" (html + index.md); links enclosed cost + classic
+- **Texas / Florida:** "1.4–1.5×" → "1.4–1.6× (40–60% more)" (quick answer, card, FAQ + JSON-LD); route table enclosed column dobara (open low ×1.4 – high ×1.6, $50 round) — 11 + 11 rows, e.g. LA↔Houston $1,350–2,100 (cost/pillar/classic se match), NYC↔Miami $1,200–1,850; enclosed card par enclosed cost + classic links; .md copies
+- **Bug fix (July se):** `</script>ipt>` → stray "ipt>" text page ke top par dikhta tha — texas-car-shipping aur california-car-shipping-cities se hataya
+**Local check ✅:** JSON-LD valid (3 pages), 77/68/60 links OK, purane numbers 0, naye links 3/3.
+**Status:** ⏳ deploy owner ki ijazat ka intezar
+**Baqi:** California page enclosed section — 17 Dec ke baad (3b faisla ke saath).
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |

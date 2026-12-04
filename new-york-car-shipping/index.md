@@ -35,7 +35,7 @@ Shipping a car in or out of New York means dealing with a market unlike almost a
 
   * **Transparent, upfront pricing** — the quote you receive is the price you pay, with no hidden fees added later.
 
-  * **Insurance up to $500,000** per vehicle on both open and enclosed transport.
+  * **$500,000 cargo insurance** required of every carrier we book, open or enclosed.
 
   * **5.0/5 rating** based on verified Google customer reviews.
 
