@@ -678,8 +678,8 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Links in:** pillar cost note, `/car-shipping-cost/` enclosed bullet, `/compare/open-vs-enclosed/` table note (anchor "enclosed car shipping cost") + .md copies; sitemap.xml, sitemap.md, llms.txt (compare page bhi llms.txt mein add).
 **Saath mein:** pillar per-mile "rising past $1.50 under 500 mi" → "$1.00 or more" (500 mi par $0.70 se shuru hota hai).
 **Local check ✅:** 1 H1, schema Article/Breadcrumb/FAQ (6 = 6), 51 links OK, inbound 3/3, console clean, mobile no overflow.
-**Status:** ⏳ deploy owner ki ijazat ka intezar
-**Check:** deploy ke 14 aur 28 din baad — index hua? enclosed cost queries kis page par / position (pehle 55–75)
+**Status:** ✅ Live 4 Dec 2026 (commit c42b00a, owner ki ijazat se) · live check ✅ (200, no-slash 308 → /, .md 200, sitemap + llms.txt + pillar link) · Google: pehle "URL is unknown to Google" → "Request indexing" ✅ · IndexNow ✅ (4 URLs)
+**Check:** **18 Dec** aur **1 Jan** — index hua? enclosed cost queries kis page par / position (pehle 55–75)
 
 ## 7. Change log
 
@@ -716,6 +716,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 4 Dec 2026 | Cost page AI Quick Answer + 2 FAQs; enclosed premium 40–60% site-wide (160 files, open savings 30–40%); cost page enclosed columns ×1.4–1.6; llms-full + luxury prices; terminal-to-terminal 301; `seo/ENCLOSED-STRATEGY-2026-12.md`; live + index request (4 pages) + IndexNow (50) | 85b807f |
 | 4 Dec 2026 | Page #19 enclosed pillar: title/H1 "Enclosed Car Transport", Quick Answer, cost + route tables (40–60%), insurance facts, unverified claims out, 2 FAQs, enclosed-default quote form (calculator.js ?transport=), homepage anchor; live + index request (2) + IndexNow | 26a365d |
 | 4 Dec 2026 | Page #20 open vs enclosed: decision guide ~1,360 words, own Article/Breadcrumb/FAQ schema (copied About-page schema + og removed), cost-difference table, 3 examples, 6 FAQs; live + index request + IndexNow | c3fcb0a |
+| 4 Dec 2026 | Page #21 NEW /enclosed-car-shipping-cost/ (~1,240 words, per mile, factors, routes, 6 FAQs, Article/Breadcrumb/FAQ); links from pillar, cost, compare; sitemaps + llms.txt; live + index request + IndexNow | c42b00a |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
