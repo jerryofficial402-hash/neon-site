@@ -665,8 +665,9 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 - .md copies (html-to-md + H1/Quick Answer/front matter); sitemap lastmod 2026-12-04
 
 **Local check ✅:** 1 H1, schema Article/Breadcrumb/FAQ (6 = 6 visible), 47 links OK, console clean, no overflow.
-**Status:** ⏳ deploy owner ki ijazat ka intezar
-**Check:** deploy ke 14 aur 28 din baad — impr (pehle 66/90d), "enclosed vs open" queries, Generative AI report mein yeh page
+**Status:** ✅ Live 4 Dec 2026 (commit c3fcb0a, owner ki ijazat se) · live check ✅ (AboutPage 0, Article 1, og "About" 0, naya content) · Google "Request indexing" ✅ · IndexNow ✅
+**Stage 1 (enclosed strategy) mukammal:** 40–60% site-wide, pillar, compare. Agla: Stage 2 — enclosed cost page, classic car page, state pages par enclosed sections.
+**Check:** **18 Dec** aur **1 Jan** — impr (pehle 66/90d), "enclosed vs open" queries, Generative AI report mein yeh page
 
 ## 7. Change log
 
@@ -702,6 +703,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 3 Dec 2026 | California page pehla check (pos 42 → 29.4, impr dugne); Page #18 Los Angeles city page: qeematein aligned, "Shipping a Car to LA" + DMV steps, SoCal short trips, smog FAQ theek, 2 FAQs, naya title (page July se index nahi tha); live + index request + IndexNow | cd09c22 |
 | 4 Dec 2026 | Cost page AI Quick Answer + 2 FAQs; enclosed premium 40–60% site-wide (160 files, open savings 30–40%); cost page enclosed columns ×1.4–1.6; llms-full + luxury prices; terminal-to-terminal 301; `seo/ENCLOSED-STRATEGY-2026-12.md`; live + index request (4 pages) + IndexNow (50) | 85b807f |
 | 4 Dec 2026 | Page #19 enclosed pillar: title/H1 "Enclosed Car Transport", Quick Answer, cost + route tables (40–60%), insurance facts, unverified claims out, 2 FAQs, enclosed-default quote form (calculator.js ?transport=), homepage anchor; live + index request (2) + IndexNow | 26a365d |
+| 4 Dec 2026 | Page #20 open vs enclosed: decision guide ~1,360 words, own Article/Breadcrumb/FAQ schema (copied About-page schema + og removed), cost-difference table, 3 examples, 6 FAQs; live + index request + IndexNow | c3fcb0a |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
