@@ -701,7 +701,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 - **Texas / Florida:** "1.4–1.5×" → "1.4–1.6× (40–60% more)" (quick answer, card, FAQ + JSON-LD); route table enclosed column dobara (open low ×1.4 – high ×1.6, $50 round) — 11 + 11 rows, e.g. LA↔Houston $1,350–2,100 (cost/pillar/classic se match), NYC↔Miami $1,200–1,850; enclosed card par enclosed cost + classic links; .md copies
 - **Bug fix (July se):** `</script>ipt>` → stray "ipt>" text page ke top par dikhta tha — texas-car-shipping aur california-car-shipping-cities se hataya
 **Local check ✅:** JSON-LD valid (3 pages), 77/68/60 links OK, purane numbers 0, naye links 3/3.
-**Status:** ⏳ deploy owner ki ijazat ka intezar
+**Status:** ✅ Live 4 Dec 2026 (commit 7832e2f, owner ki ijazat se) · live check ✅ (NY naya paragraph, TX 1.4–1.6, FL classic link, "ipt>" 0) · Google "Request indexing" ✅ NY, ✅ TX, ❌ **FL — "Quota Exceeded" (aaj 11 requests); 5 Dec ko karna** · IndexNow ✅ (4 URLs) · sitemap lastmod 2026-12-04
 **Baqi:** California page enclosed section — 17 Dec ke baad (3b faisla ke saath).
 
 ## 7. Change log
@@ -741,6 +741,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 4 Dec 2026 | Page #20 open vs enclosed: decision guide ~1,360 words, own Article/Breadcrumb/FAQ schema (copied About-page schema + og removed), cost-difference table, 3 examples, 6 FAQs; live + index request + IndexNow | c3fcb0a |
 | 4 Dec 2026 | Page #21 NEW /enclosed-car-shipping-cost/ (~1,240 words, per mile, factors, routes, 6 FAQs, Article/Breadcrumb/FAQ); links from pillar, cost, compare; sitemaps + llms.txt; live + index request + IndexNow | c42b00a |
 | 4 Dec 2026 | Page #22 NEW /services/classic-car-shipping/ (~1,280 words, cost + extras, insurance, prep, auctions, salt belt, 6 FAQs, Service/Breadcrumb/FAQ); links from enclosed, enclosed cost, services hub, luxury; sitemaps + llms.txt; live + index request + IndexNow | 94c6f4e |
+| 4 Dec 2026 | Enclosed on NY/TX/FL: NY enclosed prices + insurance wording fixed, TX/FL 1.4–1.6× + route-table enclosed columns, cost/classic links; stray "ipt>" removed (TX, CA cities); live + index request NY, TX (FL quota → 5 Dec) + IndexNow | 7832e2f |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
