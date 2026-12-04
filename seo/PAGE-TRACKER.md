@@ -603,7 +603,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 - 3 mahine top pages (impr): homepage 290 (8 clicks) · California 117 · **terminal-to-terminal 72** · cost 58 · cost-calculator 54 · transit-times 54 · blog "best auto transport company" 39 · military 39 · contact 37 · Delaware 33 · reviews 29 (3 clicks, CTR 10%).
 - Site ki taraf se theek: robots.txt sab AI bots allow (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended); llms.txt live; `//` aur `.html` wale purane URLs 308 se sahi page par jate hain.
 
-**Kya badla (3 Dec, deploy pending):**
+**Kya badla (3 Dec, live 4 Dec — commit 85b807f):**
 - `/car-shipping-cost/`: **Quick Answer answer-first** (under 500 mi $250–500 · 1,000–1,500 mi $600–1,100 · coast to coast $1,200–1,800 · per-mile · enclosed 30–50% · SUV/pickup/inop · season) — pehle "$500–$2,000 average" jo usi page ki table se takrata tha; enclosed premium ek jaisa **30–50%** (pehle 40–50%, 30–60% aur "$0.64–2.20/mi" teen alag); LA→NY 2,790 mi $1,250–1,700; LA→Houston 3–6 din; cheapest-months FAQ season table ke mutabiq (Jan–Feb); 2 nayi FAQs ("1,000 miles", "per mile") page + schema; visible "Last updated: December 2026" + dateModified; answer-first meta description; .md copies; sitemap lastmod
 - `vercel.json`: `/services/terminal-to-terminal-shipping/` (AI ne cite kiya, 404 tha) → 301 `/services/terminal-to-terminal-car-shipping/`
 
@@ -618,12 +618,15 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 
 **Owner ka faisla (4 Dec):** enclosed premium site par **40–60%** (market: Montway ~40%, Easy Car Shipping 40–60%, Navi 40–70%, Nexus ×1.56). Calculator (`js/calculator.js`) pehle se ×1.4–1.6.
 
-**Kya badla (4 Dec, deploy pending):**
+**Kya badla (4 Dec, live — commit 85b807f):**
 - ~265 jumle, 160 files: "enclosed 30–50% / 30–60% / 30–40% more" → **40–60%**; "open saves 30–60% / 40–60% less" → **30–40%** (40–60% ka sahi ulta). 512 city template pages ka FAQ ("typically costs 30-40% more") bhi. Expedited "20–40%" aur soft-side "+20–35%" nahi chhere. Texas "inbound 30–45% more" (enclosed nahi) nahi chhera.
 - `/car-shipping-cost/` dono tables ka enclosed column = open low ×1.4 – open high ×1.6 ($50 round): coast to coast $1,700–2,900 (pehle 2,500), 1,000–1,500 mi $850–1,750 waghera; FAQ + "1,000 miles" FAQ; .md copies
 - `/services/luxury-car-shipping/`: coast-to-coast enclosed $1,700–2,900
 - `llms-full.txt`: cost section cost page ke mutabiq (purani NY→Miami $650–1,200 waghera theek; enclosed tiers naye)
 - JSON-LD har badli hui page par valid (local check)
+
+**Status:** ✅ Live 4 Dec 2026 (commit 85b807f, owner ki ijazat se) — saath mein 3u ka cost page AI kaam + terminal-to-terminal 301 bhi live (308 → sahi page). Live check ✅ (cost Quick Answer, compare 40–60%, Fresno city page, llms-full, redirect). Google "Request indexing" ✅: /car-shipping-cost/, /compare/open-vs-enclosed/, /services/enclosed-auto-transport/, /services/luxury-car-shipping/. IndexNow ✅ 50 URLs.
+**Check:** 18 Dec aur 1 Jan — GSC "enclosed" queries (baseline 1,377 impr / pos 35.4 / 90 din; "enclosed car transport" 401 @ 17.2 homepage se) + Generative AI report (baseline 250 impr / 28 din)
 
 **Abhi baqi (pillar kaam mein):** `/services/enclosed-auto-transport/` ki apni table (row-wise "~40%…~55% more", open prices cost page se mukhtalif, "Under 500 miles: VA to FL") — Stage 1 pillar rework mein theek hogi. Route/state pages ke enclosed dollar columns zyada tar ×1.4 par hain (40–60% ki neeche wali had ke andar) — har page ke kaam ke waqt dekhna.
 
@@ -659,6 +662,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 30 Nov 2026 | Florida state page rewrite (snowbird table, registration, cities, hurricane, Auto Train, video reviews kept); live + index request + IndexNow | c302b63 |
 | 30 Nov 2026 | Military service page rewrite (PPA.mil facts) + blog 301 merge; Army base names restored (Fort Hood/Benning/Gordon) site-wide; live + index request + IndexNow | 3e201eb |
 | 3 Dec 2026 | California page pehla check (pos 42 → 29.4, impr dugne); Page #18 Los Angeles city page: qeematein aligned, "Shipping a Car to LA" + DMV steps, SoCal short trips, smog FAQ theek, 2 FAQs, naya title (page July se index nahi tha); live + index request + IndexNow | cd09c22 |
+| 4 Dec 2026 | Cost page AI Quick Answer + 2 FAQs; enclosed premium 40–60% site-wide (160 files, open savings 30–40%); cost page enclosed columns ×1.4–1.6; llms-full + luxury prices; terminal-to-terminal 301; `seo/ENCLOSED-STRATEGY-2026-12.md`; live + index request (4 pages) + IndexNow (50) | 85b807f |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
