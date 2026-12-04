@@ -29,6 +29,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Pre-select open/enclosed from links like the enclosed service page (?transport=enclosed)
+    const transportParam = urlParams.get('transport');
+    const transportSelect = document.getElementById('transportType');
+    if (transportSelect && [...transportSelect.options].some(o => o.value === transportParam)) {
+        transportSelect.value = transportParam;
+    }
+
     // Pre-fill ZIPs from the mini quote card on other pages (?from=22191&to=75001); the lookup runs as if typed
     [['from', 'pickupZip'], ['to', 'deliveryZip']].forEach(([param, id]) => {
         const zip = (urlParams.get(param) || '').replace(/\D/g, '').slice(0, 5);

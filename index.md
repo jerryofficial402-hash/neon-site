@@ -163,7 +163,7 @@ Neon Auto Transport LLC is a licensed auto transport broker operating under MC #
 
 +
 
-[Open Auto Transport](/services/open-auto-transport/) is the most popular and economical option for everyday cars, trucks, and SUVs. [Enclosed Car Shipping](/services/enclosed-auto-transport/) offers covered protection from weather and highway debris for classic, luxury, exotic, or collector vehicles. 
+[Open Auto Transport](/services/open-auto-transport/) is the most popular and economical option for everyday cars, trucks, and SUVs. [Enclosed car transport](/services/enclosed-auto-transport/) offers covered protection from weather and highway debris for classic, luxury, exotic, or collector vehicles. 
 
 ### Will the carrier pick up from my exact address?
 

@@ -630,6 +630,27 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 
 **Abhi baqi (pillar kaam mein):** `/services/enclosed-auto-transport/` ki apni table (row-wise "~40%…~55% more", open prices cost page se mukhtalif, "Under 500 miles: VA to FL") — Stage 1 pillar rework mein theek hogi. Route/state pages ke enclosed dollar columns zyada tar ×1.4 par hain (40–60% ki neeche wali had ke andar) — har page ke kaam ke waqt dekhna.
 
+### 3w. `/services/enclosed-auto-transport/` — page #19, enclosed PILLAR (Stage 1 of enclosed strategy)
+
+**Kyun:** "enclosed car transport" pos 17.2 (401 impr) homepage se aa raha tha; enclosed page core searches par nahi tha. SERP: "enclosed car/auto transport" aur "enclosed car shipping" ek hi intent → ek page.
+**Baseline (90 din, 4 Dec):** **0 clicks / 155 impr / pos 30.6** — top queries "sealed vehicle transport" 13 @65, "enclosed car movers" 9 @78, "enclosed car transport florida" 7 @25; core terms is page par nahi.
+
+**Kya badla (4 Dec):**
+- Title "Enclosed Car Transport: Cost, Trailers & Quotes | Neon"; H1 "Enclosed Car Transport: Covered Auto Shipping"; nayi description (40–60%, $350–800, $1,700–2,900); breadcrumb + schema "Enclosed Car Transport" (breadcrumb URL `.html` → `/`); Service schema alternateName (enclosed auto transport / car shipping / covered car transport)
+- Quick Answer answer-first (40–60%, distance prices, transit, broker vs carrier) + "Last updated: December 2026"
+- Cost table cost page ke mutabiq (6 tiers, open + enclosed, "40–60% more"); **"Under 500 miles: VA to FL" ghalti hataayi**; per-mile ($0.60–1.00 coast, $1.50+ short)
+- "Near Me — Cost by City" (LA→Phoenix $1,100–1,900 jaisi ghaltiyan) → **"Near Me: Popular Routes & Prices"** — 7 routes cost page ke open/enclosed ke saath, route pages ke links
+- Insurance section sahi: liability FMCSA-required, cargo federally required nahi → Neon ki shart $500K; cargo policy load par shared (enclosed par kam cars); "dedicated per vehicle" aur "$250K–500K+" contradiction hataya; /insurance/ link
+- Bina saboot claims hataye: "10,000+ carrier network", "most competitors charge $200–500 deposits", "roughly 10% of fleet", "minimum FMCSA-required coverage plus cargo"; image alt/caption "Neon enclosed carrier" → generic (Neon broker hai)
+- Comparison table: short trip $350–800 vs $250–500; per mile theek; FAQs (cost, worth-it $500–1,100 farq, deposit, non-running $150–300) + **2 nayi FAQs** ("Is open or enclosed cheaper?", "Does Neon own the enclosed trucks?") — page + schema = 10
+- **Quote form enclosed par:** mini form `transport=enclosed`, hero + CTA links `?transport=enclosed`; `js/calculator.js` ab `?transport=` padhta hai (version `?v=20261204` 12 pages par)
+- Homepage: services paragraph ka anchor "Enclosed Car Shipping" → "Enclosed car transport" (protected page, ek chhoti tabdeeli) + index.md
+- .md copies `tools/html-to-md.mjs` se dobara + H1/Quick Answer/front matter; sitemap lastmod 2026-12-04; dates "December 2026"
+
+**Local check ✅:** 1 H1, 10 FAQ (page = schema), 56 links OK, JSON-LD valid, console clean, no overflow; form → `/cost-calculator/?from=22191&to=33101&transport=enclosed` → Carrier Method "enclosed".
+**Status:** ⏳ deploy owner ki ijazat ka intezar
+**Check:** deploy ke 14 aur 28 din baad — "enclosed car transport" kis page par / position (pehle homepage 17.2); page impr (pehle 155/90d)
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |
