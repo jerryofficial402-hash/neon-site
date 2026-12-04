@@ -52,7 +52,7 @@ Enclosed transport usually costs 40–60% more than open on the same route, beca
 | 2,000–2,500 miles | Chicago to LA, Denver to Miami | $1,000 – $1,500 | $1,400 – $2,400 | +$400 – $900 |
 | 2,500+ miles | LA to NYC, Miami to Seattle | $1,200 – $1,800 | $1,700 – $2,900 | +$500 – $1,100 |
 
-Estimates for a standard running car, matching our [car shipping cost guide](/car-shipping-cost/). Single-car and hard-sided enclosed trailers cost more; season and route also move the price.
+Estimates for a standard running car, matching our [car shipping cost guide](/car-shipping-cost/). Single-car and hard-sided enclosed trailers cost more; season and route also move the price. More detail: [enclosed car shipping cost](/enclosed-car-shipping-cost/).
 
 **Worked example:** New York City to Miami (~1,280 miles) runs about $850–$1,150 on an open carrier and $1,200–$1,850 enclosed — roughly $350–$700 more for full cover.
 

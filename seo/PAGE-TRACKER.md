@@ -669,6 +669,18 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Stage 1 (enclosed strategy) mukammal:** 40–60% site-wide, pillar, compare. Agla: Stage 2 — enclosed cost page, classic car page, state pages par enclosed sections.
 **Check:** **18 Dec** aur **1 Jan** — impr (pehle 66/90d), "enclosed vs open" queries, Generative AI report mein yeh page
 
+### 3y. `/enclosed-car-shipping-cost/` — page #21, NAYA page (enclosed Stage 2, pehla)
+
+**Kyun:** enclosed cost queries (GSC 90d, 4 Dec) ~170 impr par pos 55–75: "enclosed car shipping cost" 40 @67.9, "enclosed auto transport cost" 32 @63, "enclosed car shipping rates" 27 @54.7, "enclosed car transport cost" 27 @73.9, "… cost per mile" 8 @56.6. SERP (4 Dec) mein dedicated cost articles (Passport, move.org, transportvibe) + calculators → alag page (pillar ka short cost table isko link karta hai).
+**Baseline:** naya page, 0.
+
+**Kya hai (4 Dec):** ~1,240 words — Quick Answer; cost by distance (enclosed + open + transit, cost page ke mutabiq, enclosed = open ×1.4–1.6); per mile (<500 mi $1.00+, 1,000–1,500 $0.70–1.40, coast $0.60–1.00); 6 price factors (trailer type, size/clearance, running, route, season, dates); 7 routes table (route pages links); "why quotes differ" (trailer, dates, below-market prices, deposits); lower-cost tips; 6 FAQs (PAA wording); CTA `?transport=enclosed`. Schema Article (datePublished 2026-12-04) + BreadcrumbList (Home › Enclosed Car Transport › Cost) + FAQPage. Title "Enclosed Car Shipping Cost (2026): Per Mile & Routes | Neon" (59).
+**Links in:** pillar cost note, `/car-shipping-cost/` enclosed bullet, `/compare/open-vs-enclosed/` table note (anchor "enclosed car shipping cost") + .md copies; sitemap.xml, sitemap.md, llms.txt (compare page bhi llms.txt mein add).
+**Saath mein:** pillar per-mile "rising past $1.50 under 500 mi" → "$1.00 or more" (500 mi par $0.70 se shuru hota hai).
+**Local check ✅:** 1 H1, schema Article/Breadcrumb/FAQ (6 = 6), 51 links OK, inbound 3/3, console clean, mobile no overflow.
+**Status:** ⏳ deploy owner ki ijazat ka intezar
+**Check:** deploy ke 14 aur 28 din baad — index hua? enclosed cost queries kis page par / position (pehle 55–75)
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |

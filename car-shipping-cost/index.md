@@ -45,7 +45,7 @@ Distance Tier | Open Transport | Enclosed Transport | Estimated Transit Time
 Auto transport rates operate on a sliding per-mile scale. Shorter routes have higher per-mile costs due to fixed driver overhead (fuel, toll fees, loading time), whereas long-distance interstate routes offer significantly lower rates per mile.
 
 * **Open Auto Transport:** $0.50 to $1.00 per mile. Standard multi-car carriers carrying 7 to 10 vehicles.
-* **Enclosed Auto Transport:** usually 40% to 60% more than open transport on the same route, for weather and road-debris protection.
+* **Enclosed Auto Transport:** usually 40% to 60% more than open transport on the same route, for weather and road-debris protection. See [enclosed car shipping cost](/enclosed-car-shipping-cost/).
 * **Expedited Priority Pickup:** 20% to 40% premium over standard rates for guaranteed 24–48 hour pickup dispatch.
 * **Motorcycle Shipping:** $300 to $800 flat rate depending on distance and crate/tie-down setup.
 

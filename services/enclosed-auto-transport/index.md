@@ -48,9 +48,9 @@ For a 1,000–1,500-mile trip such as New York to Miami, enclosed transport typi
 | 2,000–2,500 miles | Chicago to LA, Denver to Miami | $1,400 – $2,400 | $1,000 – $1,500 | 40–60% more |
 | 2,500+ miles (coast to coast) | LA to NYC, Miami to Seattle | $1,700 – $2,900 | $1,200 – $1,800 | 40–60% more |
 
-Estimates for a standard running car on a multi-car enclosed trailer, matching the open prices in our [car shipping cost guide](/car-shipping-cost/). Single-car, hard-sided or lift-gate-only trailers cost more. Get an exact quote for your vehicle and route.
+Estimates for a standard running car on a multi-car enclosed trailer, matching the open prices in our [car shipping cost guide](/car-shipping-cost/). Single-car, hard-sided or lift-gate-only trailers cost more. Get an exact quote for your vehicle and route. Full breakdown: [enclosed car shipping cost](/enclosed-car-shipping-cost/).
 
-- **Cost per mile:** about $0.60–$1.00 per mile coast to coast, rising past $1.50 per mile on trips under 500 miles. Longer routes cost less per mile because loading, unloading and the pickup trip take the same time on any route.
+- **Cost per mile:** about $0.60–$1.00 per mile coast to coast, rising to $1.00 per mile or more on trips under 500 miles. Longer routes cost less per mile because loading, unloading and the pickup trip take the same time on any route.
 
 ### What drives the premium over open transport:
 
