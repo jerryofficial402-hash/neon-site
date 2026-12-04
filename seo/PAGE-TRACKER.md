@@ -651,6 +651,23 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Status:** ✅ Live 4 Dec 2026 (commit 26a365d, owner ki ijazat se) · live check ✅ (title, enclosed form, calculator.js v=20261204 with transportParam, homepage anchor) · Google "Request indexing" ✅ enclosed page + homepage · IndexNow ✅ (3 URLs)
 **Check:** **18 Dec** aur **1 Jan** — "enclosed car transport" kis page par / position (pehle homepage 17.2); page impr (pehle 155/90d)
 
+### 3x. `/compare/open-vs-enclosed/` — page #20, enclosed cluster (Stage 1, aakhri)
+
+**Kyun:** SERP "enclosed vs open car transport" informational (Reddit, Passport, Move.org, forums) + AI Overview; page 434 words; schema aur og/twitter **About page se copy** (AboutPage + Organization with AggregateRating 5.0/47, Offers, GovernmentOrganization, breadcrumb "About") — Google ko About page lagta.
+**Baseline (90 din, 4 Dec):** 0 clicks / **66 impr / pos 11.1** — "open transport" 10 @15.7, "how much cheaper is open transport compared to enclosed?" 6 @10.2.
+
+**Kya badla (4 Dec):**
+- Title "Open vs Enclosed Car Transport: Cost & Which to Choose | Neon"; H1 "Open vs Enclosed Car Transport: Cost, Risk & Which to Choose"; nayi description; og/twitter sahi (pehle "About Neon")
+- **Schema:** About-page wale 2 blocks hataye → ek `@graph`: Article (dateModified 2026-12-04, author/publisher Organization), BreadcrumbList (Home › Services › Open vs Enclosed), FAQPage (6 visible FAQs). AggregateRating/Offer/GovernmentOrganization ab nahi
+- Quick Answer answer-first + "Last updated: December 2026"
+- Naya content (~1,360 words): at-a-glance table (9 rows), cost-by-distance table with "you pay extra" (cost page ke mutabiq) + NYC→Miami worked example, open trailer ke asal khatre (grime, rock chips, salt, drips, ramp scrapes — bina mubalgha), decision checklist, 3 examples (CR-V NY→FL open; '67 Mustang Chicago→Miami January enclosed; 911 GT3 LA→Houston lift gate), top-deck / soft / hard / single-car options, 6 FAQs (PAA wording), CTA open + enclosed calculator
+- Hataye: "90% of carriers are open", "up to $500,000 per vehicle", "VA to FL under 500 miles", purani price table
+- .md copies (html-to-md + H1/Quick Answer/front matter); sitemap lastmod 2026-12-04
+
+**Local check ✅:** 1 H1, schema Article/Breadcrumb/FAQ (6 = 6 visible), 47 links OK, console clean, no overflow.
+**Status:** ⏳ deploy owner ki ijazat ka intezar
+**Check:** deploy ke 14 aur 28 din baad — impr (pehle 66/90d), "enclosed vs open" queries, Generative AI report mein yeh page
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |
