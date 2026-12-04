@@ -689,8 +689,8 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Kya hai (4 Dec):** ~1,280 words — Quick Answer; best way (enclosed door-to-door, soft straps, lift gate; open top-deck for sturdy drivers); cost table (enclosed + open + transit, enclosed cost page ke mutabiq) + classic extras (non-runner $150–300, hard-sided/single-car, large classics, rural/fixed dates); insurance in transit (carrier $500K shared, per-vehicle limit, agreed-value collector policy, BOL); prep checklist (photos, leaks, fuel/battery, loose parts, convertible tops, clearance, paperwork); auctions/shows/restoration shops (Scottsdale + Kissimmee January, Monterey Car Week August; release forms; paint cure); winter salt belt; 6 FAQs (PAA wording); CTA `?transport=enclosed`. Schema Service (alternateName classic/collector/antique/vintage) + BreadcrumbList + FAQPage. Title "Classic Car Shipping: Enclosed Transport & Cost | Neon".
 **Links in:** pillar "Always ship enclosed" classic bullet, enclosed cost page classic FAQ, services hub card (protected — ek chhota link), luxury page "classic cars" + .md copies; sitemap.xml, sitemap.md, llms.txt.
 **Local check ✅:** 1 H1, schema Service/Breadcrumb/FAQ (6 = 6), 48 links OK, inbound 4/4, console clean, mobile no overflow.
-**Status:** ⏳ deploy owner ki ijazat ka intezar
-**Check:** deploy ke 14 aur 28 din baad — index hua? classic queries kis page par / position (pehle 36.7 avg)
+**Status:** ✅ Live 4 Dec 2026 (commit 94c6f4e, owner ki ijazat se) · live check ✅ (200, .md 200, services hub link, sitemap, llms.txt) · Google: "URL is unknown to Google" → "Request indexing" ✅ · IndexNow ✅ (5 URLs)
+**Check:** **18 Dec** aur **1 Jan** — index hua? classic queries kis page par / position (pehle 36.7 avg)
 
 ## 7. Change log
 
@@ -728,6 +728,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 4 Dec 2026 | Page #19 enclosed pillar: title/H1 "Enclosed Car Transport", Quick Answer, cost + route tables (40–60%), insurance facts, unverified claims out, 2 FAQs, enclosed-default quote form (calculator.js ?transport=), homepage anchor; live + index request (2) + IndexNow | 26a365d |
 | 4 Dec 2026 | Page #20 open vs enclosed: decision guide ~1,360 words, own Article/Breadcrumb/FAQ schema (copied About-page schema + og removed), cost-difference table, 3 examples, 6 FAQs; live + index request + IndexNow | c3fcb0a |
 | 4 Dec 2026 | Page #21 NEW /enclosed-car-shipping-cost/ (~1,240 words, per mile, factors, routes, 6 FAQs, Article/Breadcrumb/FAQ); links from pillar, cost, compare; sitemaps + llms.txt; live + index request + IndexNow | c42b00a |
+| 4 Dec 2026 | Page #22 NEW /services/classic-car-shipping/ (~1,280 words, cost + extras, insurance, prep, auctions, salt belt, 6 FAQs, Service/Breadcrumb/FAQ); links from enclosed, enclosed cost, services hub, luxury; sitemaps + llms.txt; live + index request + IndexNow | 94c6f4e |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
