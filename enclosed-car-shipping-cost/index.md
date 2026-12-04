@@ -129,7 +129,7 @@ An enclosed trailer carries about 2–6 cars instead of up to 8–10, fewer carr
 
 ### How much does it cost to transport a luxury or classic car?
 
-On an enclosed trailer, the same as the ranges above for a standard-size car — about $850–$1,750 for 1,000–1,500 miles. Low clearance, a non-running classic, or a request for a hard-sided or single-car trailer adds to the price.
+On an enclosed trailer, the same as the ranges above for a standard-size car — about $850–$1,750 for 1,000–1,500 miles. Low clearance, a non-running classic, or a request for a hard-sided or single-car trailer adds to the price. See [classic car shipping](/services/classic-car-shipping/).
 
 ### Do I pay a deposit for enclosed shipping with Neon?
 

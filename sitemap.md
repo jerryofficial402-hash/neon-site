@@ -24,6 +24,7 @@
 - [Military Car Shipping](https://neonautotransport.com/services/military-car-shipping/) — PCS vehicle relocation for military
 - [Car Dealer & Fleet Shipping](https://neonautotransport.com/services/car-dealer-shipping/) — Dealership and fleet transport
 - [Classic & Luxury Transport](https://neonautotransport.com/services/luxury-car-shipping/) — Classic, luxury, and exotic vehicle shipping
+- [Classic Car Shipping](https://neonautotransport.com/services/classic-car-shipping/) — Enclosed transport for classic and collector cars: cost, insurance, preparation, auctions
 
 ## Pricing & Comparisons
 - [Best Car Shipping Companies](https://neonautotransport.com/best-car-shipping-companies/) — Compare top auto transport providers by price, services, and trust signals

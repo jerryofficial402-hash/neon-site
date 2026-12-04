@@ -95,6 +95,8 @@ Plan transport for classic, luxury, exotic, collector, and specialty vehicles. E
 
 [Explore Classic & Luxury Transport →](/services/luxury-car-shipping/)
 
+Shipping a classic? See [classic car shipping](/services/classic-car-shipping/).
+
 🏢
 
 ### Dealer & Fleet Vehicle Transport

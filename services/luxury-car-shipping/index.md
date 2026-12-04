@@ -75,7 +75,7 @@ During peak season, carriers fill up fast. You may wait longer for pickup, so bo
 
 ### Open vs Enclosed
 
-Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or classic cars.
+Open trailers are the most affordable option. Enclosed trailers offer extra protection but cost more — ideal for luxury or [classic cars](/services/classic-car-shipping/).
 
 ### Population Density
 

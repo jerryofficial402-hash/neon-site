@@ -103,7 +103,7 @@ For owners of exotic cars with low ground clearance, a lift gate is mandatory. I
 ### Always ship enclosed:
 
 - Exotic and supercar brands — see our specialized [luxury car shipping services](/services/luxury-car-shipping/) for Ferrari, Lamborghini, Bugatti, McLaren, Porsche 911 GT3/RS, and Koenigsegg
-- Classic and vintage vehicles — pre-1980 American muscle, European classics, original unrestored vehicles
+- Classic and vintage vehicles — pre-1980 American muscle, European classics, original unrestored vehicles (see [classic car shipping](/services/classic-car-shipping/))
 - Recently restored show cars — any vehicle where paint or mechanical originality is critical
 - Low-clearance vehicles — ground clearance under 4 inches requires lift gate equipped enclosed carrier
 - Vehicles valued over $100,000 — insurance peace of mind alone justifies the premium

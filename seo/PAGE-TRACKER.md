@@ -681,6 +681,17 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Status:** ✅ Live 4 Dec 2026 (commit c42b00a, owner ki ijazat se) · live check ✅ (200, no-slash 308 → /, .md 200, sitemap + llms.txt + pillar link) · Google: pehle "URL is unknown to Google" → "Request indexing" ✅ · IndexNow ✅ (4 URLs)
 **Check:** **18 Dec** aur **1 Jan** — index hua? enclosed cost queries kis page par / position (pehle 55–75)
 
+### 3z. `/services/classic-car-shipping/` — page #22, NAYA page (enclosed Stage 2, doosra)
+
+**Kyun:** Neon ka koi classic page nahi tha. GSC 90d (4 Dec): "classic" queries 59 impr @36.7 — "enclosed classic car transport" 14 @24.4, "classic car shipping" 12 @55, "classic car transport" 4 @25.8, "interstate classic car transport" 4 @20.2. SERP "classic car shipping" (4 Dec): hemmings, reddit r/classiccars, US News best classic, uShip classic, Passport classic cost, Reliable Carriers, Forbes Advisor, Gateway Classic Cars, Montway classic + AI Overview; PAA: cost, best way, "how many years to be classic".
+**Baseline:** naya page, 0.
+
+**Kya hai (4 Dec):** ~1,280 words — Quick Answer; best way (enclosed door-to-door, soft straps, lift gate; open top-deck for sturdy drivers); cost table (enclosed + open + transit, enclosed cost page ke mutabiq) + classic extras (non-runner $150–300, hard-sided/single-car, large classics, rural/fixed dates); insurance in transit (carrier $500K shared, per-vehicle limit, agreed-value collector policy, BOL); prep checklist (photos, leaks, fuel/battery, loose parts, convertible tops, clearance, paperwork); auctions/shows/restoration shops (Scottsdale + Kissimmee January, Monterey Car Week August; release forms; paint cure); winter salt belt; 6 FAQs (PAA wording); CTA `?transport=enclosed`. Schema Service (alternateName classic/collector/antique/vintage) + BreadcrumbList + FAQPage. Title "Classic Car Shipping: Enclosed Transport & Cost | Neon".
+**Links in:** pillar "Always ship enclosed" classic bullet, enclosed cost page classic FAQ, services hub card (protected — ek chhota link), luxury page "classic cars" + .md copies; sitemap.xml, sitemap.md, llms.txt.
+**Local check ✅:** 1 H1, schema Service/Breadcrumb/FAQ (6 = 6), 48 links OK, inbound 4/4, console clean, mobile no overflow.
+**Status:** ⏳ deploy owner ki ijazat ka intezar
+**Check:** deploy ke 14 aur 28 din baad — index hua? classic queries kis page par / position (pehle 36.7 avg)
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |
