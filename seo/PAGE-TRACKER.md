@@ -648,8 +648,8 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 - .md copies `tools/html-to-md.mjs` se dobara + H1/Quick Answer/front matter; sitemap lastmod 2026-12-04; dates "December 2026"
 
 **Local check ✅:** 1 H1, 10 FAQ (page = schema), 56 links OK, JSON-LD valid, console clean, no overflow; form → `/cost-calculator/?from=22191&to=33101&transport=enclosed` → Carrier Method "enclosed".
-**Status:** ⏳ deploy owner ki ijazat ka intezar
-**Check:** deploy ke 14 aur 28 din baad — "enclosed car transport" kis page par / position (pehle homepage 17.2); page impr (pehle 155/90d)
+**Status:** ✅ Live 4 Dec 2026 (commit 26a365d, owner ki ijazat se) · live check ✅ (title, enclosed form, calculator.js v=20261204 with transportParam, homepage anchor) · Google "Request indexing" ✅ enclosed page + homepage · IndexNow ✅ (3 URLs)
+**Check:** **18 Dec** aur **1 Jan** — "enclosed car transport" kis page par / position (pehle homepage 17.2); page impr (pehle 155/90d)
 
 ## 7. Change log
 
@@ -684,6 +684,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 30 Nov 2026 | Military service page rewrite (PPA.mil facts) + blog 301 merge; Army base names restored (Fort Hood/Benning/Gordon) site-wide; live + index request + IndexNow | 3e201eb |
 | 3 Dec 2026 | California page pehla check (pos 42 → 29.4, impr dugne); Page #18 Los Angeles city page: qeematein aligned, "Shipping a Car to LA" + DMV steps, SoCal short trips, smog FAQ theek, 2 FAQs, naya title (page July se index nahi tha); live + index request + IndexNow | cd09c22 |
 | 4 Dec 2026 | Cost page AI Quick Answer + 2 FAQs; enclosed premium 40–60% site-wide (160 files, open savings 30–40%); cost page enclosed columns ×1.4–1.6; llms-full + luxury prices; terminal-to-terminal 301; `seo/ENCLOSED-STRATEGY-2026-12.md`; live + index request (4 pages) + IndexNow (50) | 85b807f |
+| 4 Dec 2026 | Page #19 enclosed pillar: title/H1 "Enclosed Car Transport", Quick Answer, cost + route tables (40–60%), insurance facts, unverified claims out, 2 FAQs, enclosed-default quote form (calculator.js ?transport=), homepage anchor; live + index request (2) + IndexNow | 26a365d |
 
 Data files: `seo/data/` (Search Console exports). Har check par nayi file add hogi.
 Yeh poora `seo/` folder sirf hamare liye hai — `.vercelignore` ki wajah se website par public nahi hota.
