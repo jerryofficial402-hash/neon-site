@@ -77,7 +77,7 @@ Use our [Car Shipping Cost Calculator](/cost-calculator/) for a planning estimat
 
 ## Interstate Car Shipping Prices and Times by Distance
 
-Typical open-carrier prices for a standard sedan, door to door. Enclosed transport costs roughly 30–60% more.
+Typical open-carrier prices for a standard sedan, door to door. Enclosed transport costs roughly 40–60% more.
 
 | Distance | Example move | Open carrier | Time on the truck |
 | --- | --- | --- | --- |

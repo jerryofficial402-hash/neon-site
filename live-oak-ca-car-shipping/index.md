@@ -138,7 +138,7 @@ Don't see your city? [View all California car shipping locations →](/locations
 
 ### How much does it cost to ship a car from Live Oak, CA?
 
-Most car shipping quotes in 2026 fall between $0.50–$1.20 per mile for open transport, with typical shipments averaging $700–$1,200 depending on distance, vehicle size, and season. Enclosed transport runs roughly 30–50% higher. Get an exact quote for your Live Oak route using our free calculator. 
+Most car shipping quotes in 2026 fall between $0.50–$1.20 per mile for open transport, with typical shipments averaging $700–$1,200 depending on distance, vehicle size, and season. Enclosed transport runs roughly 40–60% higher. Get an exact quote for your Live Oak route using our free calculator. 
 
 ### How long does it take to ship a car from Live Oak?
 

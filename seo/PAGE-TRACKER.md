@@ -593,6 +593,40 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 
 **Saath mein mila (baad ka kaam):** do NYC→LA pages ek doosre se takra rahe hain — `/routes/city/new-york-city-ny-to-los-angeles-ca/` (48 impr, pos 37.9) aur `/california-car-shipping/new-york-city-ny-to-los-angeles/` (46 impr, pos 42.5), aur `/new-york-to-california-car-shipping/` bhi. City-pair template pages ke titles toote hue hain ("Car Shipping from New York City, NY to | Neon").
 
+### 3u. AI visibility — Google "Generative AI" report (AI Overviews / AI Mode) — shuru 3 Dec 2026
+
+**Report:** Search Console → Performance → **Generative AI** (Beta): `search-console/performance/search-analytics/ai?resource_id=…` — sirf pages, countries, devices, days (queries nahi dikhata).
+
+**Baseline (3 Dec):**
+- 3 mahine: **23 clicks / 1,100 impressions / CTR 2.1%** (poori site ka aam CTR ~0.2% — AI se aane wale 10x zyada click karte hain). 106 pages AI jawabon mein aaye.
+- 28 din vs pichle 28: **6 → 8 clicks se kam; 360 → 250 impressions (−30%)**, jab ke aam search +83%. Sab se bari girawat: `/car-shipping-cost/` 43 → 8, `/delaware-car-shipping/` 22 → 5.
+- 3 mahine top pages (impr): homepage 290 (8 clicks) · California 117 · **terminal-to-terminal 72** · cost 58 · cost-calculator 54 · transit-times 54 · blog "best auto transport company" 39 · military 39 · contact 37 · Delaware 33 · reviews 29 (3 clicks, CTR 10%).
+- Site ki taraf se theek: robots.txt sab AI bots allow (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended); llms.txt live; `//` aur `.html` wale purane URLs 308 se sahi page par jate hain.
+
+**Kya badla (3 Dec, deploy pending):**
+- `/car-shipping-cost/`: **Quick Answer answer-first** (under 500 mi $250–500 · 1,000–1,500 mi $600–1,100 · coast to coast $1,200–1,800 · per-mile · enclosed 30–50% · SUV/pickup/inop · season) — pehle "$500–$2,000 average" jo usi page ki table se takrata tha; enclosed premium ek jaisa **30–50%** (pehle 40–50%, 30–60% aur "$0.64–2.20/mi" teen alag); LA→NY 2,790 mi $1,250–1,700; LA→Houston 3–6 din; cheapest-months FAQ season table ke mutabiq (Jan–Feb); 2 nayi FAQs ("1,000 miles", "per mile") page + schema; visible "Last updated: December 2026" + dateModified; answer-first meta description; .md copies; sitemap lastmod
+- `vercel.json`: `/services/terminal-to-terminal-shipping/` (AI ne cite kiya, 404 tha) → 301 `/services/terminal-to-terminal-car-shipping/`
+
+**Check:** 17 Dec aur 31 Dec — Generative AI report: total impressions (baseline 250/28 din), `/car-shipping-cost/` (baseline 8/28 din)
+
+**Agle AI qadam (ek ek kar ke):** (1) transit-times, Delaware aur cost-calculator ke Quick Answers usi tarah answer-first; (2) homepage Quick Answer (protected — chhoti tabdeeli); (3) bahar ke zikr: reviews/listings (AI apne jawab ke liye doosri sites par bhi bharosa karta hai).
+
+### 3v. Enclosed strategy (4 Dec 2026) + site-wide enclosed premium 40–60%
+
+**Research:** `seo/ENCLOSED-STRATEGY-2026-12.md` — GSC enclosed queries (90d), 12 live SERPs, 557 autocomplete strings, competitor pages, clusters, architecture, 30/60/90 roadmap. Volume/KD nahi (OpenSEO 3 credits) — Appendix A list tayyar.
+**Bari baat:** "enclosed car transport" pos **17.2** (401 impr) — lekin **homepage** se (393), enclosed page se nahi (49 impr, pos 43.6).
+
+**Owner ka faisla (4 Dec):** enclosed premium site par **40–60%** (market: Montway ~40%, Easy Car Shipping 40–60%, Navi 40–70%, Nexus ×1.56). Calculator (`js/calculator.js`) pehle se ×1.4–1.6.
+
+**Kya badla (4 Dec, deploy pending):**
+- ~265 jumle, 160 files: "enclosed 30–50% / 30–60% / 30–40% more" → **40–60%**; "open saves 30–60% / 40–60% less" → **30–40%** (40–60% ka sahi ulta). 512 city template pages ka FAQ ("typically costs 30-40% more") bhi. Expedited "20–40%" aur soft-side "+20–35%" nahi chhere. Texas "inbound 30–45% more" (enclosed nahi) nahi chhera.
+- `/car-shipping-cost/` dono tables ka enclosed column = open low ×1.4 – open high ×1.6 ($50 round): coast to coast $1,700–2,900 (pehle 2,500), 1,000–1,500 mi $850–1,750 waghera; FAQ + "1,000 miles" FAQ; .md copies
+- `/services/luxury-car-shipping/`: coast-to-coast enclosed $1,700–2,900
+- `llms-full.txt`: cost section cost page ke mutabiq (purani NY→Miami $650–1,200 waghera theek; enclosed tiers naye)
+- JSON-LD har badli hui page par valid (local check)
+
+**Abhi baqi (pillar kaam mein):** `/services/enclosed-auto-transport/` ki apni table (row-wise "~40%…~55% more", open prices cost page se mukhtalif, "Under 500 miles: VA to FL") — Stage 1 pillar rework mein theek hogi. Route/state pages ke enclosed dollar columns zyada tar ×1.4 par hain (40–60% ki neeche wali had ke andar) — har page ke kaam ke waqt dekhna.
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |

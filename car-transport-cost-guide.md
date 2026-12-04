@@ -41,7 +41,7 @@ Open transport means your vehicle rides on a double-decker trailer alongside sev
 
 ### 2\. Enclosed Transport (More Expensive, More Protection)
 
-[Enclosed transport](/services/enclosed-auto-transport/) uses a fully covered trailer, shielding the vehicle from weather and debris. It typically costs 30–60% more than open transport because enclosed trailers carry fewer vehicles per trip and require more specialized equipment. 
+[Enclosed transport](/services/enclosed-auto-transport/) uses a fully covered trailer, shielding the vehicle from weather and debris. It typically costs 40–60% more than open transport because enclosed trailers carry fewer vehicles per trip and require more specialized equipment. 
 
 This is the right call for classic cars, exotics, and any vehicle where cosmetic condition on arrival matters more than saving money. 
 
@@ -65,7 +65,7 @@ If your route is anywhere else in the country, including Florida-to-Michigan, tr
 
 Shipping a standard sedan from [Florida](/florida-car-shipping/) to Michigan — a major interstate corridor of roughly 1,300–1,400 miles — typically costs between **$900 and $1,600** on open transport, with delivery completed in 3 to 6 days. 
 
-Enclosed transport on the same route runs higher, reflecting the 30–60% enclosed premium described above. Because this route falls entirely outside the Amtrak Auto Train corridor, truck-based transport is the only shipping method available for it — driving it yourself remains the only non-shipping alternative for this distance. 
+Enclosed transport on the same route runs higher, reflecting the 40–60% enclosed premium described above. Because this route falls entirely outside the Amtrak Auto Train corridor, truck-based transport is the only shipping method available for it — driving it yourself remains the only non-shipping alternative for this distance. 
 
 #### Florida to Michigan Shipping Summary
 

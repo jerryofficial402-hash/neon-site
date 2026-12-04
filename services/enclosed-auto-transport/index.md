@@ -21,7 +21,7 @@ Premium Enclosed Carrier Service
 
 ##  Quick Answer 
 
-Enclosed auto transport costs $1.00–$2.50 per mile — roughly $900–$1,200 for under 500 miles and $2,000–$2,800 coast-to-coast, a 30–60% premium over open transport. Neon Auto Transport is an FMCSA-licensed broker (MC #1703787) arranging soft-sided, hard-sided, and single-car enclosed trailers with lift gates for low-clearance vehicles, $0 upfront deposit, and up to $500,000 cargo insurance. Call (571) 576-7711 for an enclosed quote.
+Enclosed auto transport costs $1.00–$2.50 per mile — roughly $900–$1,200 for under 500 miles and $2,000–$2,800 coast-to-coast, a 40–60% premium over open transport. Neon Auto Transport is an FMCSA-licensed broker (MC #1703787) arranging soft-sided, hard-sided, and single-car enclosed trailers with lift gates for low-clearance vehicles, $0 upfront deposit, and up to $500,000 cargo insurance. Call (571) 576-7711 for an enclosed quote.
 
 The gold standard for shipping high-value, classic, exotic, and low-clearance vehicles across the United States. Sealed trailers shield your investment from weather, road debris, dust, and salt spray with $500,000 active insurance. 
 
@@ -62,7 +62,7 @@ Under 500 miles| VA to FL, NY to OH| $900 – $1,200| $550 – $750| ~40% more
 
 ### What drives the premium over open transport:
 
-Enclosed transport typically costs 30–60% more than open shipping due to three structural reasons: fewer carriers in the fleet, lower vehicle capacity per trailer (2–6 vehicles vs. 8–10), and higher insurance requirements per shipment.
+Enclosed transport typically costs 40–60% more than open shipping due to three structural reasons: fewer carriers in the fleet, lower vehicle capacity per trailer (2–6 vehicles vs. 8–10), and higher insurance requirements per shipment.
 
 ## Types of Enclosed Auto Transport Trailers
 
@@ -239,7 +239,7 @@ Enclosed auto transport ships your vehicle inside a fully covered trailer, prote
 
 ### How much does enclosed auto transport cost?
 
-Enclosed auto transport costs between $900 and $2,800 depending on the distance, vehicle size, and route. Short regional routes under 500 miles typically cost $900–$1,200. Cross-country shipments over 2,000 miles average $2,000–$2,800. Enclosed transport costs 30–60% more than open transport due to limited carrier availability and higher per-vehicle insurance requirements.
+Enclosed auto transport costs between $900 and $2,800 depending on the distance, vehicle size, and route. Short regional routes under 500 miles typically cost $900–$1,200. Cross-country shipments over 2,000 miles average $2,000–$2,800. Enclosed transport costs 40–60% more than open transport due to limited carrier availability and higher per-vehicle insurance requirements.
 
 ### Is enclosed auto transport worth it?
 

@@ -57,13 +57,13 @@ Open transport is the industry standard and most economical vehicle shipping met
 ### B. Enclosed Auto Transport Rates
 Enclosed transport uses fully covered, hard-sided or soft-sided enclosed trailers with hydraulic lift gates. Recommended for classic cars, exotic supercars, luxury sports vehicles, and high-value antique restorations.
 
-- **Average Per-Mile Cost:** $0.64 to $2.20 per mile (30% to 40% premium over open transport)
-- **Short Distance (0–500 miles):** $350 – $700 | Transit: 1–2 days
-- **Medium Distance (500–1,000 miles):** $550 – $1,100 | Transit: 2–3 days
-- **Regional Distance (1,000–1,500 miles):** $850 – $1,550 | Transit: 3–5 days
-- **Long Distance (1,500–2,000 miles):** $1,100 – $1,800 | Transit: 4–7 days
-- **Cross-Country (2,000–2,500 miles):** $1,400 – $2,100 | Transit: 5–9 days
-- **Coast-to-Coast (2,500–3,000+ miles):** $1,700 – $2,500 | Transit: 7–10 days
+- **Typical premium:** usually 40% to 60% more than open transport on the same route
+- **Short Distance (0–500 miles):** $350 – $800 | Transit: 1–2 days
+- **Medium Distance (500–1,000 miles):** $550 – $1,300 | Transit: 2–3 days
+- **Regional Distance (1,000–1,500 miles):** $850 – $1,750 | Transit: 3–5 days
+- **Long Distance (1,500–2,000 miles):** $1,100 – $2,100 | Transit: 4–7 days
+- **Cross-Country (2,000–2,500 miles):** $1,400 – $2,400 | Transit: 5–9 days
+- **Coast-to-Coast (2,500–3,000+ miles):** $1,700 – $2,900 | Transit: 7–10 days
 
 ### C. Specialized Transport Pricing
 - **Motorcycle Shipping:** $300 – $800 (Palletized or specialized enclosed motorcycle transport)
@@ -132,13 +132,13 @@ Enclosed transport uses fully covered, hard-sided or soft-sided enclosed trailer
 
 ## 8. High-Volume Transport Corridors & Pricing Data
 
-- **New York, NY to Miami, FL:** ~1,090 miles | Open: $650–$1,200 | Enclosed: $950–$1,600 | Transit: 3–5 Days
-- **Los Angeles, CA to Houston, TX:** ~1,370 miles | Open: $700–$1,300 | Enclosed: $1,050–$1,750 | Transit: 3–5 Days
-- **Los Angeles, CA to New York, NY:** ~2,790 miles | Open: $1,200–$1,800 | Enclosed: $1,700–$2,500 | Transit: 7–10 Days
-- **Chicago, IL to Miami, FL:** ~1,380 miles | Open: $700–$1,250 | Enclosed: $1,000–$1,700 | Transit: 3–5 Days
-- **Chicago, IL to Dallas, TX:** ~920 miles | Open: $550–$950 | Enclosed: $800–$1,350 | Transit: 2–4 Days
-- **Seattle, WA to San Francisco, CA:** ~810 miles | Open: $500–$900 | Enclosed: $750–$1,250 | Transit: 2–3 Days
-- **Atlanta, GA to Miami, FL:** ~660 miles | Open: $400–$750 | Enclosed: $600–$1,100 | Transit: 2–3 Days
+- **New York, NY to Miami, FL:** ~1,280 miles | Open: $850–$1,150 | Enclosed: $1,200–$1,850 | Transit: 3–5 Days
+- **Los Angeles, CA to Houston, TX:** ~1,550 miles | Open: $950–$1,300 | Enclosed: $1,350–$2,100 | Transit: 3–6 Days
+- **Los Angeles, CA to New York, NY:** ~2,790 miles | Open: $1,250–$1,700 | Enclosed: $1,750–$2,700 | Transit: 6–10 Days
+- **Chicago, IL to Miami, FL:** ~1,380 miles | Open: $700–$1,200 | Enclosed: $1,000–$1,900 | Transit: 3–5 Days
+- **Chicago, IL to Dallas, TX:** ~920 miles | Open: $550–$950 | Enclosed: $750–$1,500 | Transit: 2–4 Days
+- **Seattle, WA to San Francisco, CA:** ~810 miles | Open: $500–$900 | Enclosed: $700–$1,450 | Transit: 2–3 Days
+- **Atlanta, GA to Miami, FL:** ~660 miles | Open: $400–$750 | Enclosed: $550–$1,200 | Transit: 2–3 Days
 
 ---
 

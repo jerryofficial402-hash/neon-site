@@ -28,6 +28,6 @@ The majority of vehicles are shipped via Open Transport, but Enclosed offers pre
 Comparison | Open Auto Transport | Enclosed Auto Transport  
 ---|---|---  
 Protection | Exposed to weather and road debris. Safe, but dirty upon arrival. | 100% protected from weather, dust, and rocks.  
-Cost | Most affordable. Industry standard. | 30% to 50% more expensive than open transport.  
+Cost | Most affordable. Industry standard. | 40% to 60% more expensive than open transport.  
 Speed & Availability | High availability. 90% of all carriers are open. Fast dispatch. | Lower availability. May take longer to schedule a pickup.  
 Best For | Daily drivers, used cars, standard SUVs and sedans. | Classic cars, exotics, luxury vehicles, high-value cars.

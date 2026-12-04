@@ -60,7 +60,7 @@ Many of our Los Angeles shipments come the other way: people moving to LA for wo
 | [Phoenix → Los Angeles](https://neonautotransport.com/arizona-to-california-car-shipping/) | ~375 mi | $300 – $550 | 1 to 2 days |
 | [Las Vegas → Los Angeles](https://neonautotransport.com/nevada-to-california-car-shipping/) | ~270 mi | $250 – $450 | 1 to 2 days |
 
-Open-carrier estimates for a standard running sedan. SUVs and pickups cost more; enclosed transport adds 30–50%.
+Open-carrier estimates for a standard running sedan. SUVs and pickups cost more; enclosed transport adds 40–60%.
 
 ### After Your Car Arrives in Los Angeles
 - **Register within 20 days.** New California residents must register an out-of-state vehicle with the California DMV within 20 days of becoming a resident. Los Angeles DMV offices are busy, so book an appointment online before your car arrives.
@@ -117,7 +117,7 @@ Neon Auto Transport runs regular carrier routes through every part of the LA met
 ## What Determines Your Los Angeles Car Shipping Cost
 1. **Total Distance** — the primary driver; short LA-to-Southern-California routes can carry a higher per-mile rate due to minimum trip charges.
 2. **Vehicle Size & Weight** — trucks, SUVs, and modified vehicles take up more trailer space and weight capacity than sedans.
-3. **Open vs. Enclosed Carrier** — open is standard; enclosed adds roughly 30–50% and is common for LA's classic, luxury, and production-vehicle shipments.
+3. **Open vs. Enclosed Carrier** — open is standard; enclosed adds roughly 40–60% and is common for LA's classic, luxury, and production-vehicle shipments.
 4. **Pickup Schedule Flexibility** — a standard 3–5 business day flexible window gets the lowest carrier rates.
 5. **Seasonality** — summer and holidays peak in demand; late fall and early spring are typically the most competitive.
 6. **Neighborhood Access** — flat, wide-street areas (Downtown, the Valley, South Bay) match carriers faster than hillside or dense residential streets.
@@ -137,7 +137,7 @@ Neon Auto Transport runs regular carrier routes through every part of the LA met
 ## Frequently Asked Questions About Los Angeles Car Shipping
 
 ### How much does it cost to ship a car to or from Los Angeles?
-For a standard sedan on an open carrier, Los Angeles car shipping usually costs $250–$550 for short trips (San Diego, San Francisco, Las Vegas, Phoenix), $700–$1,100 to the Pacific Northwest, $950–$1,300 to Texas and $1,200–$1,700 to Florida or the East Coast. SUVs and pickups cost more, and enclosed transport adds 30–50%.
+For a standard sedan on an open carrier, Los Angeles car shipping usually costs $250–$550 for short trips (San Diego, San Francisco, Las Vegas, Phoenix), $700–$1,100 to the Pacific Northwest, $950–$1,300 to Texas and $1,200–$1,700 to Florida or the East Coast. SUVs and pickups cost more, and enclosed transport adds 40–60%.
 
 ### How long does it take to ship a car from Los Angeles?
 Regional routes under 400 miles (Las Vegas, Phoenix, San Diego) often move in 1–2 days thanks to LA's high carrier density. Mid-distance routes (1,000–1,500 miles) take 3–6 days, and cross-country routes to the East Coast typically take 6–10 days.
@@ -155,7 +155,7 @@ Often, yes, but narrow or steep streets sometimes require the carrier to meet at
 Not before shipping. But most cars coming from another state need a California smog certificate before the DMV will register them. Gasoline cars from model year 1975 or older and fully electric cars are exempt. The newer-car smog exemptions you may have heard about apply to cars already registered in California, not to cars arriving from another state.
 
 ### What's the difference between open and enclosed transport for Los Angeles shipments?
-Open transport is the standard, most affordable option. Enclosed transport costs roughly 30–50% more and is commonly used in LA for classic, luxury, exotic, and production vehicles.
+Open transport is the standard, most affordable option. Enclosed transport costs roughly 40–60% more and is commonly used in LA for classic, luxury, exotic, and production vehicles.
 
 ### Does Neon Auto Transport ship vehicles for film and TV production in Los Angeles?
 Yes. We can arrange transport for production and specialty vehicles, including [enclosed auto transport](https://neonautotransport.com/services/enclosed-auto-transport/) for high-value or classic picture cars.

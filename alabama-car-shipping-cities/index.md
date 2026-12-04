@@ -121,7 +121,7 @@ Every legitimate auto transport quote is built from the same core inputs, in eve
 
   * **Distance** — the single biggest factor; per-mile rates drop as total mileage increases.
   * **Vehicle size and weight** — a full-size truck or SUV costs more to ship than a compact sedan.
-  * **Transport type** — [open carrier](/services/open-auto-transport/) (standard, most affordable) vs. [enclosed carrier](/services/enclosed-auto-transport/) (30–60% more, recommended for [classic, luxury, or exotic vehicles](/services/luxury-car-shipping/)).
+  * **Transport type** — [open carrier](/services/open-auto-transport/) (standard, most affordable) vs. [enclosed carrier](/services/enclosed-auto-transport/) (40–60% more, recommended for [classic, luxury, or exotic vehicles](/services/luxury-car-shipping/)).
   * **Pickup/delivery flexibility** — a flexible date range typically costs less than a hard, fixed date.
   * **Season** — summer, university move-in/out windows, and PCS season all raise demand and can push pricing up slightly.
   * **Route density** — direct interstate corridors cost less per mile than rural or off-corridor addresses.
@@ -135,7 +135,7 @@ Birmingham sits at the junction of three major interstates — I-20, I-59, and I
 
 ### Estimated Birmingham shipping costs
 
-Rates are illustrative estimates based on published open-carrier industry ranges, not locked quotes. Enclosed transport adds roughly 30–60% on top of these figures.
+Rates are illustrative estimates based on published open-carrier industry ranges, not locked quotes. Enclosed transport adds roughly 40–60% on top of these figures.
 
 Destination | Approx. Distance | Estimated Price (Open) | Estimated Transit  
 ---|---|---|---  
@@ -282,7 +282,7 @@ Birmingham and Tuscaloosa tend to have the most competitive per-mile pricing tha
 
 ### What’s the difference between open and enclosed car transport?
 
-Open transport uses a multi-car carrier — it’s the most common and affordable option, though the vehicle is exposed to weather. Enclosed transport uses a covered trailer for extra protection and typically costs 30–60% more, recommended for classic, luxury, or exotic vehicles.
+Open transport uses a multi-car carrier — it’s the most common and affordable option, though the vehicle is exposed to weather. Enclosed transport uses a covered trailer for extra protection and typically costs 40–60% more, recommended for classic, luxury, or exotic vehicles.
 
 ### Do I need to be present for pickup and delivery?
 

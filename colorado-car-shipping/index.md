@@ -124,7 +124,7 @@ Short (under 500 miles, e.g., Denver to Salt Lake City) | $400–$700 | 1–3 da
 Medium (500–1,500 miles, e.g., Denver to Dallas) | $700–$1,200 | 3–6 days  
 Long (1,500+ miles, e.g., Denver to Miami) | $1,000–$1,800 | 5–9 days  
   
-These ranges reflect open-carrier transport for a standard sedan; enclosed transport typically runs 30–50% higher.
+These ranges reflect open-carrier transport for a standard sedan; enclosed transport typically runs 40–60% higher.
 
 ### What Affects Your Price
 

@@ -21,7 +21,7 @@ FMCSA Registered • USDOT #4355879 • MC #1703787
 
 ##  Quick Answer 
 
-Neon Auto Transport is an FMCSA-licensed car shipping broker (MC 1703787 | USDOT 4355879) providing door-to-door vehicle shipping across all 50 U.S. states, including Alaska and Hawaii. Open transport averages $0.50–$1.00 per mile. Enclosed transport costs 30–40% more. $0 upfront deposit, $500,000 cargo insurance coverage, price lock guarantee, and 24/7 direct driver tracking. Get an instant quote at neonautotransport.com or call (571) 576-7711.
+Neon Auto Transport is an FMCSA-licensed car shipping broker (MC 1703787 | USDOT 4355879) providing door-to-door vehicle shipping across all 50 U.S. states, including Alaska and Hawaii. Open transport averages $0.50–$1.00 per mile. Enclosed transport costs 40–60% more. $0 upfront deposit, $500,000 cargo insurance coverage, price lock guarantee, and 24/7 direct driver tracking. Get an instant quote at neonautotransport.com or call (571) 576-7711.
 
 Arrange door-to-door auto transport for your car, SUV, truck, motorcycle, or specialty vehicle anywhere in the United States. Compare open and enclosed shipping options, use our cost calculator for an estimated rate, or request a free car shipping quote. 
 

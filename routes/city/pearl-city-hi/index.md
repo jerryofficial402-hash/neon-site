@@ -141,7 +141,7 @@ Yes, it is important that you or a trusted adult is present for pickup and deliv
 
 What's the difference between Open vs Enclosed Auto Transport? +
 
-Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 30-40% more. 
+Open transport is the most affordable and common method, where your car rides on an open-air carrier. Enclosed transport shields your vehicle from weather and road debris in a covered trailer, ideal for luxury or classic cars, but typically costs 40-60% more. 
 
 ### How Car Shipping Works in HI
 

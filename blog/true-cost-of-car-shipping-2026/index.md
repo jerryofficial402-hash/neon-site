@@ -21,7 +21,7 @@ Cost Guide
 
 ##  Quick Answer 
 
-In 2026, shipping a car typically costs $250–$500 for under 500 miles, $600–$1,100 for 1,000–1,500 miles and $1,200–$1,800 coast to coast on an open carrier; enclosed costs about 30–60% more. The real total also depends on deposits, cancellation terms and whether the quote is locked, so compare those, not just the headline price. Neon Auto Transport (MC 1703787, USDOT 4355879) charges no upfront deposit. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
+In 2026, shipping a car typically costs $250–$500 for under 500 miles, $600–$1,100 for 1,000–1,500 miles and $1,200–$1,800 coast to coast on an open carrier; enclosed costs about 40–60% more. The real total also depends on deposits, cancellation terms and whether the quote is locked, so compare those, not just the headline price. Neon Auto Transport (MC 1703787, USDOT 4355879) charges no upfront deposit. Get an instant quote at neonautotransport.com/cost-calculator/ or call (571) 576-7711.
 
 Real pricing data, hidden fee breakdowns, and a direct competitor comparison to help you understand the true cost of auto transport.
 
@@ -40,7 +40,7 @@ Understanding average market rates and how shipping rates are calculated is the 
 Car shipping costs are primarily calculated per mile, but the cost per mile drops as the distance increases. Short-distance transport has a higher rate per mile due to the overhead of pickup and delivery.
 
   * **Open Auto Transport:** Typically averages **$0.50 to $1.00 per mile**. Coast-to-coast transport (e.g., California to New York) ranges from **$700 to $1,500**.
-  * **Enclosed Auto Transport:** Costs about **30% to 40% more** than open transport. Coast-to-coast rates range from **$1,000 to $2,200** depending on the route and season.
+  * **Enclosed Auto Transport:** Costs about **40% to 60% more** than open transport. Coast-to-coast rates range from **$1,000 to $2,200** depending on the route and season.
 
 
 ## 5 Factors That Impact Your Quote

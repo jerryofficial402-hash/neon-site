@@ -47,7 +47,7 @@ If you want to secure the lowest possible rate for shipping a vehicle, these fiv
 
 1
 
-**Choose Open Transport Over Enclosed:** Open transport is the industry-standard, most affordable method for daily drivers, saving 30–60% compared to enclosed trailers. 
+**Choose Open Transport Over Enclosed:** Open transport is the industry-standard, most affordable method for daily drivers, saving 30–40% compared to enclosed trailers. 
 
 2
 

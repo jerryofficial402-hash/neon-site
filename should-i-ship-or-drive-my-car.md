@@ -71,7 +71,7 @@ It is a harder case to make for short in-state moves or low-value vehicles where
 
 ✓
 
-**Choose Open Transport:** Save 30–60% compared to enclosed shipping for daily vehicles. 
+**Choose Open Transport:** Save 30–40% compared to enclosed shipping for daily vehicles. 
 
 ✓
 

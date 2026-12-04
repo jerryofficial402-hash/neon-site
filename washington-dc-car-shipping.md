@@ -195,7 +195,7 @@ Factor | How It Affects Price
 ---|---  
 Distance | Longer routes cost more in total but less per mile  
 Vehicle size/weight | Larger vehicles take up more trailer space, raising cost  
-Open vs. enclosed | Enclosed transport typically costs 30–60% more  
+Open vs. enclosed | Enclosed transport typically costs 40–60% more  
 Season | Summer (PCS/student season) and snowbird months (Oct–Nov, Mar–Apr) raise demand and price  
 Route popularity | High-traffic corridors (I-95, I-40, I-10) are cheaper than remote routes  
 Fuel prices | Diesel cost fluctuations affect carrier rates directly  
@@ -354,7 +354,7 @@ Choosing between open and enclosed auto transport in Washington, D.C. depends on
 
 Feature | Open Transport | Enclosed Transport  
 ---|---|---  
-Cost| Lower| 30–60% higher  
+Cost| Lower| 40–60% higher  
 Weather Exposure| Exposed to elements| Fully protected  
 Best For| Daily drivers, SUVs, standard sedans| Luxury, exotic, classic, and low-clearance vehicles  
 Availability| Widely available, faster matching| Fewer carriers, may take longer to book  

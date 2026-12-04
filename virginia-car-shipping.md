@@ -227,7 +227,7 @@ Richmond-to-Roanoke via I-81 — the Shenandoah Valley corridor, a common route 
 
 **Open transport** is the standard, most economical option and what the large majority of Virginia shipments use — daily drivers, SUVs, and trucks all ship safely this way. 
 
-**Enclosed transport** is worth the added cost (typically 30–50% above open rates) for classic cars, exotics, and any vehicle you want fully shielded from road debris and weather — particularly relevant for longer cross-country routes. 
+**Enclosed transport** is worth the added cost (typically 40–60% above open rates) for classic cars, exotics, and any vehicle you want fully shielded from road debris and weather — particularly relevant for longer cross-country routes. 
 
 [Open Auto Transport →](/services/open-auto-transport/) [Enclosed Transport →](/services/enclosed-auto-transport/)
 
@@ -297,7 +297,7 @@ Yes. Every carrier in our network carries active, verified cargo insurance, and 
 
 What's the difference between open and enclosed transport for Virginia shipments? +
 
-Open transport is the standard, most affordable option for daily drivers, SUVs, and trucks. Enclosed transport, which costs roughly 30–50% more, is recommended for classic, luxury, or exotic vehicles that need protection from road debris and weather. 
+Open transport is the standard, most affordable option for daily drivers, SUVs, and trucks. Enclosed transport, which costs roughly 40–60% more, is recommended for classic, luxury, or exotic vehicles that need protection from road debris and weather. 
 
 When is the best time to book a Virginia shipment to avoid delays? +
 

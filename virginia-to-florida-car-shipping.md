@@ -43,7 +43,7 @@ Calculate exact door-to-door rates from VA to FL
 
 Quick Answer • Route & Delivery Snapshot
 
-Getting a car delivered from Virginia to Florida typically costs **$650 to $1,150** on open transport (roughly $1.00–$1.40 per mile, consistent across most East Coast routes), with enclosed transport running **30–50% higher**. Distance runs **600–950 miles** depending on your exact cities — Norfolk to Jacksonville is a shorter ~550-mile trip, while Northern Virginia to Miami runs closer to 950 miles. Transit takes **2–4 days** after pickup. Yes — a car can absolutely be shipped or delivered from another state, whether you're relocating, buying a car sight-unseen, or sending a vehicle to family; it's a routine, federally-regulated service. 
+Getting a car delivered from Virginia to Florida typically costs **$650 to $1,150** on open transport (roughly $1.00–$1.40 per mile, consistent across most East Coast routes), with enclosed transport running **40–60% higher**. Distance runs **600–950 miles** depending on your exact cities — Norfolk to Jacksonville is a shorter ~550-mile trip, while Northern Virginia to Miami runs closer to 950 miles. Transit takes **2–4 days** after pickup. Yes — a car can absolutely be shipped or delivered from another state, whether you're relocating, buying a car sight-unseen, or sending a vehicle to family; it's a routine, federally-regulated service. 
 
 ## Two Different Reasons People Land on This Page
 
@@ -85,7 +85,7 @@ Woodbridge, VA → Tampa, FL | ~850 mi | $850 – $1,190 | 2–4 days
 Northern VA (DC Metro) → Miami, FL | ~950 mi | $950 – $1,330 | 2–4 days  
 Virginia Beach, VA → Fort Lauderdale, FL | ~900 mi | $900 – $1,260 | 2–4 days  
   
-*Enclosed transport: add roughly 30–50% to these ranges. Get an exact quote for your specific ZIP codes and dates with our instant calculator above.
+*Enclosed transport: add roughly 40–60% to these ranges. Get an exact quote for your specific ZIP codes and dates with our instant calculator above.
 
 ## Can a Car Be Shipped or Delivered From Another State?
 

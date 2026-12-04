@@ -79,7 +79,7 @@ Prices and transit times are estimates and vary by season, vehicle type, and car
   * **Distance** — the primary driver of your New York car shipping cost, though short in-state hops (NYC to Albany or Buffalo) often carry higher per-mile rates than long East Coast hauls.
   * **Pickup/delivery location** — a Manhattan or dense-borough address usually means meeting your driver at a nearby staging point rather than your exact curb; a New Jersey, Long Island, or upstate address is more likely to get true door-to-door service.
   * **Vehicle size and weight** — SUVs and trucks cost more than sedans to ship on either open or enclosed transport.
-  * **Open vs. enclosed transport** — open car carrier service is the New York standard, most affordable option; enclosed auto transport typically runs 30–50% more and is worth it for luxury, classic, or exotic vehicles, especially given road salt and winter grime.
+  * **Open vs. enclosed transport** — open car carrier service is the New York standard, most affordable option; enclosed auto transport typically runs 40–60% more and is worth it for luxury, classic, or exotic vehicles, especially given road salt and winter grime.
   * **Season** — winter weather statewide and summer relocation season (May–September, tied to lease turnover and corporate moves) both affect carrier availability and New York shipping rates.
   * **Pickup flexibility** — a flexible multi-day window is typically cheaper than a fixed hard date, and it's one of the easiest ways to lower your New York car shipping quote.
 
@@ -127,7 +127,7 @@ Save $100–$300 by dropping off and picking up at a secure regional terminal in
 ### Shipping Methods & Options in New York
 
   * **Open car carrier** — the standard, most affordable option for the overwhelming majority of everyday sedans, SUVs, and trucks. This is what most NYC car shipping providers run as their default service.
-  * **Enclosed auto transport** — a fully covered trailer, typically 30–50% more, and the right call for luxury or classic car shipping in New York — worth it given road salt, winter grime, and the general wear of city driving.
+  * **Enclosed auto transport** — a fully covered trailer, typically 40–60% more, and the right call for luxury or classic car shipping in New York — worth it given road salt, winter grime, and the general wear of city driving.
   * **Door-to-door car shipping** — the default where the street and truck size allow it; in Manhattan and the densest parts of the outer boroughs, expect to meet your driver at a nearby staging point instead.
   * **New York car shipping terminals** — used when a true door-to-door pickup isn't physically possible. Terminals and staging areas are typically located in northern New Jersey, Long Island, and outer-borough commercial zones with truck access.
   * **Expedited car shipping** — available for tighter timelines at a premium over standard scheduling, useful for last-minute corporate relocations or lease-deadline moves.
@@ -274,7 +274,7 @@ The New York-to-Florida corridor typically runs $650–$900 on an open carrier a
 
 ### What's the difference between open and enclosed car transport in New York?
 
-Open car carrier service is the standard, most affordable option and what the vast majority of vehicles ship on. Enclosed auto transport costs roughly 30–50% more and is the better choice for luxury or classic vehicles, given the added protection from road salt and winter grime.
+Open car carrier service is the standard, most affordable option and what the vast majority of vehicles ship on. Enclosed auto transport costs roughly 40–60% more and is the better choice for luxury or classic vehicles, given the added protection from road salt and winter grime.
 
 ### Do I need to be present for pickup and delivery in New York?
 

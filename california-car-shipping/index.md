@@ -91,7 +91,7 @@ About half of our California shipments are inbound — people relocating to the 
 | [Virginia → California](/virginia-to-california-car-shipping/) | 2,730 mi | $1,200 – $1,650 | 6 to 10 days | [Get Quote](/cost-calculator/) |
 | [Arizona → California](/arizona-to-california-car-shipping/) | 421 mi | $300 – $550 | 1 to 2 days | [Get Quote](/cost-calculator/) |
 
-Inbound prices can run a little below outbound on the same lane when more carriers are looking for California-bound loads. Enclosed transport adds 30–50%.
+Inbound prices can run a little below outbound on the same lane when more carriers are looking for California-bound loads. Enclosed transport adds 40–60%.
 
 ## Shipping a Car from Hawaii to California
 
@@ -172,7 +172,7 @@ Heavy trucks, SUVs, and modified vans occupy more trailer space and weight capac
 
 ### Open vs. Enclosed Carrier
 
-Open carrier is standard and cost-effective; enclosed adds 30–50% for maximum protection against coastal salt air and road debris.
+Open carrier is standard and cost-effective; enclosed adds 40–60% for maximum protection against coastal salt air and road debris.
 
 ### Pickup Schedule Flexibility
 
@@ -199,7 +199,7 @@ California is big enough that an in-state move can be a long trip — San Diego 
 | San Diego ↔ Sacramento | ~500 mi | $300–$550 | 1–2 days |
 | San Diego ↔ Redding | ~660 mi | $400–$800 | 2–3 days |
 
-Open-carrier estimates for a standard sedan. SUVs and pickups cost more; enclosed transport adds 30–50%. Get an exact price for your ZIP codes with the [cost calculator](/cost-calculator/).
+Open-carrier estimates for a standard sedan. SUVs and pickups cost more; enclosed transport adds 40–60%. Get an exact price for your ZIP codes with the [cost calculator](/cost-calculator/).
 
 ## Our Northern California Office in Live Oak
 
@@ -294,7 +294,7 @@ Not before shipping — but you’ll need one before registering the vehicle wit
 
 ### What’s the difference between open and enclosed car transport in California?
 
-Open transport uses a multi-car carrier and is the standard, most affordable California car shipping option. Enclosed transport uses a covered trailer, costs roughly 30–50% more, and is recommended for classic, luxury, or exotic vehicles.
+Open transport uses a multi-car carrier and is the standard, most affordable California car shipping option. Enclosed transport uses a covered trailer, costs roughly 40–60% more, and is recommended for classic, luxury, or exotic vehicles.
 
 ### Do I need to be present for pickup and delivery in California?
 

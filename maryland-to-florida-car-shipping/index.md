@@ -74,7 +74,7 @@ Silver Spring, MD → Miami, FL | ~1,050 mi | $850 – $1,180 | 2–4 days
 Frederick, MD → Fort Myers, FL | ~1,020 mi | $830 – $1,150 | 2–4 days  
 Columbia, MD → Fort Lauderdale, FL | ~1,030 mi | $840 – $1,160 | 2–4 days  
   
-*Enclosed transport: add roughly 30–50% to these ranges for classic, luxury, or exotic vehicles. Panhandle deliveries (west of Tallahassee) can add a day compared to Jacksonville or Miami drop-offs. Get an exact quote for your specific ZIP codes and dates with our instant calculator above.
+*Enclosed transport: add roughly 40–60% to these ranges for classic, luxury, or exotic vehicles. Panhandle deliveries (west of Tallahassee) can add a day compared to Jacksonville or Miami drop-offs. Get an exact quote for your specific ZIP codes and dates with our instant calculator above.
 
 ## How to Ship a Car to Florida
 
@@ -97,7 +97,7 @@ Open transport is the standard, most economical choice for this corridor and wha
 
 ### Enclosed Transport (Enclosed)
 
-Enclosed transport is worth the added 30–50% cost for classic cars, exotics, or any vehicle you want fully shielded from road debris and weather over a 900+ mile haul. Fewer enclosed carriers run this specific lane, so book slightly further ahead. 
+Enclosed transport is worth the added 40–60% cost for classic cars, exotics, or any vehicle you want fully shielded from road debris and weather over a 900+ mile haul. Fewer enclosed carriers run this specific lane, so book slightly further ahead. 
 
 [Learn About Enclosed Transport →](/services/enclosed-auto-transport/)
 
@@ -115,7 +115,7 @@ Miami, Orlando, Tampa, Jacksonville, Fort Lauderdale, West Palm Beach, Tallahass
 
 ### How much does it cost to ship a car from Maryland to Florida?
 
-Most shipments cost $700 to $1,150 on open transport, depending on your exact route, vehicle size, and season. Enclosed transport for classic or luxury vehicles typically runs 30–50% higher.
+Most shipments cost $700 to $1,150 on open transport, depending on your exact route, vehicle size, and season. Enclosed transport for classic or luxury vehicles typically runs 40–60% higher.
 
 ### How much to ship a car from Florida to Maryland?
 

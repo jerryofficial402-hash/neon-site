@@ -42,7 +42,7 @@ Carrier availability, pricing, pickup timing, and insurance details are confirme
 | Service | Typical Cost | Transit / Timing | Best For |
 |---|---|---|---|
 | [Open Auto Transport](/services/open-auto-transport/) | $0.50 – $1.00/mile | 1–10 days by distance | Standard cars, SUVs, trucks |
-| [Enclosed Car Shipping](/services/enclosed-auto-transport/) | 30–50% above open rates | Same corridors as open | Classic, luxury, exotic, collector vehicles |
+| [Enclosed Car Shipping](/services/enclosed-auto-transport/) | 40–60% above open rates | Same corridors as open | Classic, luxury, exotic, collector vehicles |
 | [Door-to-Door Car Shipping](/services/door-to-door-car-shipping/) | Included standard | Per route distance | Convenience — pickup at your address |
 | [Expedited Auto Transport](/services/expedited-auto-transport/) | 20–40% premium | 24–48 hr dispatch | Time-sensitive moves |
 | [Motorcycle Shipping](/services/motorcycle-shipping/) | $300 – $800 flat | By distance | Bikes, ATVs, powersports |

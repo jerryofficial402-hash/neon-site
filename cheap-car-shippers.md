@@ -24,7 +24,7 @@ The cheapest car shippers in 2026 are licensed brokers and carriers that optimiz
 4. **$0 Upfront Deposit Model:** Zero financial risk until your driver is confirmed.
 
 ## Cheapest Ways to Ship a Car
-1. Choose Open Transport (save 30%–50% vs enclosed)
+1. Choose Open Transport (save 30%–40% vs enclosed)
 2. Be Flexible With Dates
 3. Use Terminal-to-Terminal When Feasible
 4. Ship in Off-Peak Seasons (fall/spring)

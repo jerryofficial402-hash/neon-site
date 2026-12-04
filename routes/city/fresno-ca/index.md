@@ -90,7 +90,7 @@ Neon Auto Transport runs regular routes through Fresno and the surrounding Centr
 ## What Determines Your Fresno Car Shipping Cost
 - **📏 Total Distance:** The farther your car travels, the more you'll pay overall — though longer trips often cost less per mile than short in-state hops due to minimum trip charges.
 - **🚙 Vehicle Size & Weight:** SUVs, trucks, and modified vans take up more trailer space and weight capacity than a standard sedan, which affects pricing.
-- **🚛 Open vs. Enclosed Carrier:** Open carrier is standard and cost-effective; enclosed adds roughly 30–50% for maximum protection, recommended for luxury or classic vehicles.
+- **🚛 Open vs. Enclosed Carrier:** Open carrier is standard and cost-effective; enclosed adds roughly 40–60% for maximum protection, recommended for luxury or classic vehicles.
 - **📅 Pickup Schedule Flexibility:** A standard 3 to 5 business day flexible pickup window gives carriers more routing options and typically yields the lowest rates.
 - **☀️ Seasonality:** Summer and snowbird season drive Central Valley demand up; late fall and early spring tend to offer more competitive pricing.
 - **🌐 Highway Corridor Access:** Pickup or delivery near CA-99, CA-41, or I-5 matches carriers faster than more remote foothill addresses.
@@ -139,7 +139,7 @@ Yes, for most long-distance moves. Driving cross-country involves fuel costs, ho
 Not before shipping — but you'll need one before registering the vehicle with the California DMV once it arrives, unless your vehicle is exempt (model year 1975 or older, electric, or under four model years old).
 
 ### What's the difference between open and enclosed transport in Fresno?
-Open transport uses a multi-car carrier and is the standard, most affordable option. Enclosed transport uses a covered trailer, costs roughly 30–50% more, and is recommended for classic, luxury, or exotic vehicles.
+Open transport uses a multi-car carrier and is the standard, most affordable option. Enclosed transport uses a covered trailer, costs roughly 40–60% more, and is recommended for classic, luxury, or exotic vehicles.
 
 ### Do I need to be present for pickup and delivery in Fresno?
 Yes — you or an authorized representative needs to be present at both pickup and delivery to inspect the vehicle and sign the Bill of Lading.

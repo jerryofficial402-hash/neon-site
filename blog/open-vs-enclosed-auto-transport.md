@@ -4,7 +4,7 @@ url: https://neonautotransport.com/compare/open-vs-enclosed/
 date: 2026-08-27
 modified: 2026-08-27
 author: "Neon Auto Transport"
-description: "Open vs enclosed car transport: compare costs, protection, and use cases. Open averages $1,200–$1,800 coast to coast; enclosed 30–40% more. Expert."
+description: "Open vs enclosed car transport: compare costs, protection, and use cases. Open averages $1,200–$1,800 coast to coast; enclosed 40–60% more. Expert."
 type: "service"
 company: "Neon Auto Transport LLC"
 mc_number: "1703787"
@@ -108,7 +108,7 @@ Yes. Open transport is the standard method used by dealerships nationwide. Vehic
 
 ### How much more does enclosed transport cost?
 
-Enclosed transport typically costs 30-40% more than open transport. For a coast-to-coast shipment, that's roughly $300-$700 extra.
+Enclosed transport typically costs 40-60% more than open transport. For a coast-to-coast shipment, that's roughly $300-$700 extra.
 
 ### Should I choose enclosed transport for a standard sedan?
 
