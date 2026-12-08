@@ -13,7 +13,7 @@ What the military pays for, what it doesn't, and how to ship your car door to do
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Will the Military Ship Your Car?
 

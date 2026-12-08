@@ -22,7 +22,7 @@ Ship a car from Houston, Dallas–Fort Worth, San Antonio, Austin or El Paso to 
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Shipping a Car from Texas to California
 

@@ -649,7 +649,7 @@ Direct interstate transport routes connecting Washington D.C. nationwide
 Authentic 5.0-star reviews from verified customers on Google Maps.
 
 
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
+[ ★★★★★ 4.9 / 5 Rating based on 50 verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
 
 [Shazil Ali](/author/shazil-ali/)
 

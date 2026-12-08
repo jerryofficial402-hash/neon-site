@@ -22,7 +22,7 @@ FMCSA & US Dot Approved
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer
 

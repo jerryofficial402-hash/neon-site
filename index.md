@@ -29,7 +29,7 @@ Licensed auto transport broker: MC #1703787 • USDOT #4355879
 
 [Get a Free Car Shipping Quote →](/car-shipping-quote/) [Calculate Car Shipping Cost →](/cost-calculator/)
 
-[ ★★★★★ 5.0 / 5 on Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
+[ ★★★★★ 4.9 / 5 on Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
 
 Nationwide Service • Open & Enclosed Options • Door-to-Door Delivery
 

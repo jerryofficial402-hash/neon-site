@@ -13,7 +13,7 @@ Door-to-door car shipping for Tampa, FL: about $200–$350 to Orlando and $1,200
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Tampa, FL
 

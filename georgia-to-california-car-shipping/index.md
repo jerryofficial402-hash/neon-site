@@ -216,7 +216,7 @@ Our nationwide carrier network means faster pickup windows and more route option
 
 ★★★★★
 
-5.0 out of 5 on Google from 47 customer reviews
+4.9 out of 5 on Google from 50 customer reviews
 
 ##  Georgia to California Car Shipping FAQs 
 

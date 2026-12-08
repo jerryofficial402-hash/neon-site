@@ -24,7 +24,7 @@ Montway is one of the largest car shipping brokers in the U.S. Neon Auto Transpo
 
 ## Quick Answer: Neon vs Montway
 
-Both companies are licensed brokers that book independent carriers, and both charge nothing until a carrier is assigned. **Montway** has been in business since 2006, holds an A+ BBB rating as an accredited business, and offers a 30-day TruePrice Guarantee; on Trustpilot it averages 3.2 out of 5 from more than 2,100 reviews. **Neon Auto Transport** was founded in 2025, has a 5.0 Google rating from 47 reviews, and gives every customer a small team that handles the shipment from quote to delivery. Choose Montway for scale and track record; choose Neon for a personal, hands-on experience.
+Both companies are licensed brokers that book independent carriers, and both charge nothing until a carrier is assigned. **Montway** has been in business since 2006, holds an A+ BBB rating as an accredited business, and offers a 30-day TruePrice Guarantee; on Trustpilot it averages 3.2 out of 5 from more than 2,100 reviews. **Neon Auto Transport** was founded in 2025, has a 4.9 Google rating from 50 reviews, and gives every customer a small team that handles the shipment from quote to delivery. Choose Montway for scale and track record; choose Neon for a personal, hands-on experience.
 
 ## Neon vs Montway at a Glance
 
@@ -38,7 +38,7 @@ Both companies are licensed brokers that book independent carriers, and both cha
 | Carrier insurance | Every carrier must carry $500,000 cargo insurance | Carriers carry cargo insurance |
 | Driver contact | Driver's direct number after dispatch | Carrier contact info after dispatch |
 | BBB | A-, not accredited | A+, accredited since 2007 |
-| Customer reviews | 5.0 on Google (47 reviews) | 3.2 on Trustpilot (2,132 reviews); 893 BBB reviews |
+| Customer reviews | 4.9 on Google (50 reviews) | 3.2 on Trustpilot (2,132 reviews); 893 BBB reviews |
 
 Montway figures are from Montway's website, its BBB profile and Trustpilot as of November 2026. Ratings change over time, so check the sources below before you decide.
 

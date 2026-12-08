@@ -22,7 +22,7 @@ Ship a car from Miami, Orlando, Tampa, Jacksonville or anywhere in Florida to Lo
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Florida to California Car Shipping
 

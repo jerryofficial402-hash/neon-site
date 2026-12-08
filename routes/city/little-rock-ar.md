@@ -13,7 +13,7 @@ Door-to-door car shipping for Little Rock, AR: about $225–$400 to Memphis and 
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Little Rock, AR
 

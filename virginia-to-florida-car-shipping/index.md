@@ -166,7 +166,7 @@ Yes. Every carrier in our network carries active cargo insurance, and Neon Auto 
 
 ## Verified Customer Reviews
 
-Rated 5.0/5 Stars based on Verified Google Reviews
+Rated 4.9/5 based on 50 Google Reviews
 
 [View Google Reviews →](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
 

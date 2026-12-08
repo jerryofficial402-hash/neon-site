@@ -704,6 +704,24 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 **Status:** ✅ Live 4 Dec 2026 (commit 7832e2f, owner ki ijazat se) · live check ✅ (NY naya paragraph, TX 1.4–1.6, FL classic link, "ipt>" 0) · Google "Request indexing" ✅ NY, ✅ TX, ❌ **FL — "Quota Exceeded" (aaj 11 requests); 5 Dec ko karna** · IndexNow ✅ (4 URLs) · sitemap lastmod 2026-12-04
 **Baqi:** California page enclosed section — 17 Dec ke baad (3b faisla ke saath).
 
+### 3ab. Phase 2 — Batch 1 (8 Dec 2026) — after Phase 0/1 audit (`seo/PHASE-0-1-REPORT-2026-12-08.md`)
+
+**Before (GSC, US, last 3 months to ~6 Dec):** site 59 clicks / 50,015 impr / CTR 0.1% / pos 39.1 · 28d 14 / 28.2K / pos 34 · 7d 3 / 9.81K / pos 30.6. Broken-title pages (US 90d): NYC→LA city-pair 88 impr @34.5, DC→Miami 10 @18.9, Philadelphia→Orlando 5 @34.4, San Diego→Seattle 2 @46, others 0; `/colorado-car-shipping-cities/` 266 @32.3. City queries ranking via old `.html` URLs (not the new city URLs): birmingham 46 @18.9, lexington 33 @18.8, toledo 32 @18.8, yonkers 31 @17.6, chesapeake 30 @13.6, fort wayne 30 @15.3, jackson ms 26 @13.4, wilmington de 47 @18.4.
+
+**Test leads (8 Dec, live, before changes):**
+- "Neon Test Lead 1" (email @example.com) → Web3Forms email ✅; CRM **intentionally skipped** by `api/leads.js` FAKE_EMAIL filter (example.com/test domains) — not a bug. Use a real-domain test address.
+- "Neon Test Lead 2" (neonautotransport+testlead2@gmail.com, 5555550100, 22191→33101 2020 Toyota Camry) → CRM ✅ (leads row 4e2bb003…, source "Quote Calculator", notes with estimate $600–$1,300 + lead origin) + Web3Forms ✅.
+- Note: calculator formula shows $600–1,300 for 1,085 mi; cost page open 1,000–1,500 mi = $600–1,100 → align later.
+
+**Kya badla (8 Dec, deploy pending):**
+- **Rating accuracy (rule 7):** GBP now 4.9 ★ / 50 reviews → every "5.0 on Google", "5.0 / 5…", "5.0 / 5.0 Rating based on verified Google Reviews", "5.0 Google rating from 47 reviews", "46/47 reviews" → **4.9 / 50** (≈1,400 phrases, html + .md + txt); schema `aggregateRating` (20 blocks) → ratingValue 4.9, reviewCount 50. Individual review stars ("5 out of 5 stars") and "Authentic 5.0-star reviews…" (about the shown reviews) left as is.
+- **Mobile header call button:** CSS only (`css/theme.min.css`): ≤1040px the existing header phone link shows as a 42×42 phone-icon button (text kept for screen readers); theme CSS version `?v=20261123` → `?v=20261208` on 675 pages.
+- **Broken titles:** 20 city-pair pages "Car Shipping from X to | Neon Auto Transport" → "Car Shipping from X to Y | Neon"; `/colorado-car-shipping-cities/` → "Colorado Car Shipping: Denver, Colorado Springs & Top Cities | Neon"; template text "for Ship Your CarFrom" / button "Get Ship Your CarFrom X to Y Quote" → "from" / "Get Your X to Y Quote" (60 files incl. .md).
+- **City page titles:** NOT changed — they are already "Car Shipping {City}, ST: Cost to Ship a Car & Routes | Neon"; the issue is indexing (old `.html` URLs hold the rankings; new URLs "crawled – not indexed"). Action instead: request indexing after deploy.
+**Local check ✅:** mobile header call visible 42×42, no overflow; rating 4.9 on home/reviews/Virginia/city pages; aggregateRating 4.9/50; titles fixed; JSON-LD valid.
+**After deploy (plan):** Test Lead 3 (CRM + email) · GSC "Validate fix" 5xx + 404 · Request indexing: Florida (pending since 4 Dec) + Birmingham, Chesapeake, Fort Wayne, Yonkers, Toledo, Lexington, Jackson MS, Wilmington DE city pages (≈10/day limit) · IndexNow.
+**Not in this batch (owner decision / later):** NAP "Suite 101" (site) vs "Unit 101" (GBP); California cost-query cannibalization (after 17 Dec); homepage WebGL TBT; route pages with demand (MS→TX, DE→TX, TX→VA, Hawaii→CA).
+
 ## 7. Change log
 
 | Tareekh | Kya hua | Commit |

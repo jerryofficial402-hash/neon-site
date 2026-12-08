@@ -147,7 +147,7 @@ You or an authorized adult (18+) needs to be present to sign the Bill of Lading 
 
 ## Verified Customer Reviews
 
-Rated 5.0/5 Stars based on Verified Google Reviews
+Rated 4.9/5 based on 50 Google Reviews
 
 [View Google Reviews →](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
 

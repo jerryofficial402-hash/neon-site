@@ -315,7 +315,7 @@ Authentic 5.0-star reviews from verified customers on Google Maps.
 [ Semih Akay ★★★★★ "Thank you for responding always on time. Friendly service and will be working in future again." Google review ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6) [ Mike Hainsworth ★★★★★ "They were all over it. Great price. On time. Wouldn't want to use anybody else. Mike." Google review ](https://maps.app.goo.gl/Pvcguq4mwYxWEsqs7) [ Viola Willoughby ★★★★★ "The pickup driver and the transport driver were both respectful. Vehicle was delivered as promised. Definitely recommend this company." Google review ](https://maps.app.goo.gl/CNxD6E86hxsjz1Pz9)
 
 
-[ ★★★★★ 5.0 / 5.0 Rating based on verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
+[ ★★★★★ 4.9 / 5 Rating based on 50 verified Google Reviews ](https://maps.app.goo.gl/8sytHbRV3BsnPBUD6)
 
 [Shazil Ali](/author/shazil-ali/)
 

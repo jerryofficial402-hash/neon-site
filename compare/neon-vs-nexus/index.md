@@ -24,7 +24,7 @@ Nexus Auto Transport is an established broker near Chicago with thousands of onl
 
 ## Quick Answer: Neon vs Nexus Auto Transport
 
-Both are licensed brokers that book independent carriers, and neither charges anything at booking. **Nexus Auto Transport** has been in business since 2015, is a BBB-accredited business with an A rating, and averages **4.2 out of 5 on Trustpilot from 2,355 reviews**; it charges a deposit when a driver is assigned. **Neon Auto Transport**, founded in 2025, has a 5.0 Google rating from 47 reviews, charges $0 until a carrier is assigned, and requires every carrier to carry $500,000 in cargo insurance. Nexus has the longer track record; Neon offers a smaller, hands-on team.
+Both are licensed brokers that book independent carriers, and neither charges anything at booking. **Nexus Auto Transport** has been in business since 2015, is a BBB-accredited business with an A rating, and averages **4.2 out of 5 on Trustpilot from 2,355 reviews**; it charges a deposit when a driver is assigned. **Neon Auto Transport**, founded in 2025, has a 4.9 Google rating from 50 reviews, charges $0 until a carrier is assigned, and requires every carrier to carry $500,000 in cargo insurance. Nexus has the longer track record; Neon offers a smaller, hands-on team.
 
 ## Neon vs Nexus at a Glance
 
@@ -37,7 +37,7 @@ Both are licensed brokers that book independent carriers, and neither charges an
 | When a carrier is assigned | Payment starts only after a carrier is assigned | Deposit charged to your card (customers report about 20–30% of the price) |
 | Carrier insurance | Every carrier must carry $500,000 cargo insurance | Carriers carry cargo insurance |
 | BBB | A-, not accredited | A, accredited since 2016 |
-| Customer reviews | 5.0 on Google (47 reviews) | 4.2 on Trustpilot (2,355 reviews); 1,270 BBB reviews |
+| Customer reviews | 4.9 on Google (50 reviews) | 4.2 on Trustpilot (2,355 reviews); 1,270 BBB reviews |
 
 Nexus figures come from its BBB profile, Trustpilot and published reviews, as of November 2026. Ratings change, so check the sources below before you decide.
 

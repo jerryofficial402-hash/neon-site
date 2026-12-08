@@ -13,7 +13,7 @@ Moving a car in or out of Grand Forks? Open-carrier prices start around $300 for
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Grand Forks, ND
 

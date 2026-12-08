@@ -22,7 +22,7 @@ Ship a car to or from California with door-to-door car shipping services. Neon A
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 Estimated open-carrier pricing varies by distance, vehicle type, season, pickup flexibility, and carrier availability. Use our [Car Shipping Cost Calculator](/cost-calculator/) to compare live market pricing for your exact route, or [request a free quote](/car-shipping-quote/) from an auto transport specialist.
 

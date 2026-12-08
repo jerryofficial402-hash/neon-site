@@ -35,7 +35,7 @@ Enter your route and vehicle details in our interactive calculator to compare op
 
 ✓ Licensed & FMCSA-compliant network 
 
-★★★★★ 5.0 / 5
+★★★★★ 4.9 / 5
 
 Google Reviews 
 

@@ -13,7 +13,7 @@ Auto transport to and from San Diego and the rest of San Diego County. Shipping 
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in San Diego, CA
 

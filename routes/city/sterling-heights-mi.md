@@ -13,7 +13,7 @@ Moving a car in or out of Sterling Heights? Open-carrier prices start around $25
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Sterling Heights, MI
 

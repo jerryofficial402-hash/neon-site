@@ -13,7 +13,7 @@ Ship a car to, from or within Texas — Houston, Dallas–Fort Worth, Austin, Sa
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: How Much Does It Cost to Ship a Car to Texas?
 

@@ -13,7 +13,7 @@ Door-to-door car shipping for Portland, ME: about $200–$375 to Boston and $1,3
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Portland, ME
 

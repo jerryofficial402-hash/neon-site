@@ -13,7 +13,7 @@ Door-to-door car shipping for Bangor, ME: about $250–$450 to Boston and $1,350
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Bangor, ME
 

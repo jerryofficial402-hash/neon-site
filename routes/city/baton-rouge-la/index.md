@@ -13,7 +13,7 @@ Auto transport to and from Baton Rouge and the rest of East Baton Rouge Parish. 
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Baton Rouge, LA
 

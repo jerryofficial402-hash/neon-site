@@ -13,7 +13,7 @@ Door-to-door car shipping for Burlington, VT: about $250–$425 to Boston and $1
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Car Shipping in Burlington, VT
 

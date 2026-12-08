@@ -90,7 +90,7 @@ Yes. RoadRunner is a long-running, federally registered broker with thousands of
 | --- | --- | --- |
 | Business type | Broker | Broker (MC 1703787, USDOT 4355879) |
 | In business | About 30 years | Since 2025 |
-| Reviews | 4.5 / 5 across 4,814 reviews (Move.org) | 5.0 on Google (47 reviews) |
+| Reviews | 4.5 / 5 across 4,814 reviews (Move.org) | 4.9 on Google (50 reviews) |
 | When you pay | No deposit at booking; due once a carrier is booked | $0 until a carrier is assigned |
 | Price guarantee | Online quote not guaranteed | Price lock on your quoted rate unless your shipment details change |
 | Carrier insurance | Carrier's cargo insurance; supplemental insurance available | Every carrier must carry $500,000 in cargo insurance |

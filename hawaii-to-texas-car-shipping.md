@@ -22,7 +22,7 @@ Ocean and truck car shipping from Hawaii to Texas with licensed, insured carrier
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer
 

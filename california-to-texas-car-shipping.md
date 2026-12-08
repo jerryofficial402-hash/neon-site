@@ -14,7 +14,7 @@ Ship a car from Los Angeles, San Diego, the Bay Area or Sacramento to Houston, D
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Shipping a Car from California to Texas
 

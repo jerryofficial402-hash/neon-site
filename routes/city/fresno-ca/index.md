@@ -20,7 +20,7 @@ Estimated open-carrier pricing varies by distance, vehicle type, season, pickup 
 
 - **Direct Dispatch:** [(571) 576-7711](tel:5715767711)
 - **Online Calculator:** [neonautotransport.com/cost-calculator/](https://neonautotransport.com/cost-calculator/)
-- **Trust Indicators:** ★★★★★ 5.0/5 Google Reviews • $0 Upfront Deposit • 100% Insured Carriers
+- **Trust Indicators:** ★★★★★ 4.9/5 Google Reviews • $0 Upfront Deposit • 100% Insured Carriers
 
 ---
 

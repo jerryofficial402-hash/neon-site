@@ -33,7 +33,7 @@ Get a guaranteed, real-time car shipping cost in seconds with Neon Auto Transpor
 
 ✓ FMCSA & USDOT licensed nationwide broker network 
 
-★★★★★ 5.0 / 5 Rating
+★★★★★ 4.9 / 5 Rating
 
 Verified Google Reviews 
 

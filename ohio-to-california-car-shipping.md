@@ -22,7 +22,7 @@ Door-to-door car shipping from Ohio to California with licensed, insured carrier
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer
 

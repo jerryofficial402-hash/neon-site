@@ -20,7 +20,7 @@ Ship a car from Detroit, Ann Arbor, Grand Rapids, Lansing or anywhere in Michiga
 - FMCSA-licensed broker
 - $0 upfront deposit
 - $500,000 carrier cargo insurance
-- 5.0 on Google
+- 4.9 on Google
 
 ## Quick Answer: Shipping a Car from Michigan to California
 
