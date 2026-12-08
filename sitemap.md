@@ -11,7 +11,7 @@
 - [Reviews](https://neonautotransport.com/reviews/) — 4.9 rating on Google from 50 customer reviews, plus video testimonials
 - [FAQs](https://neonautotransport.com/faqs/) — Answers about cost, insurance, transit times, payment, and vehicle prep
 - [Contact](https://neonautotransport.com/contact/) — Phone, email, and contact form
-- [Cost Calculator](https://neonautotransport.com/cost-calculator/) — Free instant car shipping quote calculator
+- [Cost Calculator](https://neonautotransport.com/cost-calculator/) — Instant car shipping price range, no email needed to see it
 - [Get a Quote](https://neonautotransport.com/car-shipping-quote/) — Quote request form
 
 ## Services

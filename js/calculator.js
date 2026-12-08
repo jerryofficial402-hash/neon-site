@@ -467,23 +467,20 @@ function calculateQuote() {
     const transportType = document.getElementById('transportType') ? document.getElementById('transportType').value : 'open';
     const pickupFlexibility = document.getElementById('pickupFlexibility') ? document.getElementById('pickupFlexibility').value : 'flexible';
 
-    // Base rates calculation (Range: Low - High per mile)
-    let rateLow = 0.40;
-    let rateHigh = 0.90;
-    let minFloor = 1100;
-    let maxFloor = 2000;
-
-    if (distance < 500) {
-        rateLow = 1.00;
-        rateHigh = 2.00;
-        minFloor = 400;
-        maxFloor = 900;
-    } else if (distance < 1500) {
-        rateLow = 0.60;
-        rateHigh = 1.20;
-        minFloor = 700;
-        maxFloor = 1600;
-    }
+    // Open-carrier sedan base range, matched to the distance table on /car-shipping-cost/
+    // (straight lines between tier boundaries; every point stays inside its tier's published range)
+    const B = [0, 500, 1000, 1500, 2000, 2500, 3000];
+    const L = [250, 400, 600, 800, 1000, 1200, 1350];
+    const H = [480, 500, 800, 1100, 1300, 1500, 1800];
+    const lerp = (arr) => {
+        if (distance >= 3000) return arr[6] + (distance - 3000) * (arr === L ? 0.35 : 0.5);
+        let i = 0;
+        while (distance > B[i + 1]) i++;
+        const f = (distance - B[i]) / (B[i + 1] - B[i]);
+        return arr[i] + f * (arr[i + 1] - arr[i]);
+    };
+    const baseLow = lerp(L);
+    const baseHigh = lerp(H);
 
     let totalLow = 0;
     let totalHigh = 0;
@@ -494,18 +491,18 @@ function calculateQuote() {
         const vType = group.querySelector('.vehicleType')?.value || 'sedan';
         const vCondition = group.querySelector('.vehicleCondition')?.value || 'run';
 
-        let vLow = distance * rateLow;
-        let vHigh = distance * rateHigh;
+        let vLow = baseLow;
+        let vHigh = baseHigh;
 
-        // Vehicle size/type adjustments per Section 6
+        // Vehicle size/type surcharges (same as the vehicle table on /car-shipping-cost/)
         if (vType === 'suv') {
-            vLow += 100;
-            vHigh += 250;
+            vLow += 50;
+            vHigh += 200;
         } else if (vType === 'truck') {
             vLow += 150;
-            vHigh += 350;
+            vHigh += 300;
         } else if (vType === 'oversized') {
-            vLow += 250;
+            vLow += 200;
             vHigh += 500;
         } else if (vType === 'motorcycle') {
             vLow *= 0.75;
@@ -515,26 +512,25 @@ function calculateQuote() {
             vHigh += 300;
         }
 
-        // Inoperable surcharge
+        // Inoperable: winch or forklift loading
         if (vCondition === 'inop') {
-            vLow += 100;
-            vHigh += 200;
+            vLow += 150;
+            vHigh += 300;
         }
 
-        // Transport type multiplier (Enclosed: 1.4x - 1.6x)
+        // Enclosed carrier: 40-60% more than open
         if (transportType === 'enclosed') {
             vLow *= 1.4;
             vHigh *= 1.6;
         }
 
-        // Flexible pickup window discount (-5% to -10% on low end)
+        // Pickup timing: flexible window trims the low end; exact date / expedited costs more
         if (pickupFlexibility === 'flexible') {
-            vLow *= 0.92;
+            vLow *= 0.95;
+        } else if (pickupFlexibility === 'tight') {
+            vLow *= 1.1;
+            vHigh *= 1.3;
         }
-
-        // Ensure floor minimums
-        vLow = Math.max(minFloor * 0.75, vLow);
-        vHigh = Math.max(maxFloor * 0.75, vHigh);
 
         totalLow += Math.round(vLow);
         totalHigh += Math.round(vHigh);
