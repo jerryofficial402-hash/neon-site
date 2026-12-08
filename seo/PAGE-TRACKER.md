@@ -735,6 +735,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 - .md copies (html-to-md), sitemap lastmod 2026-12-09, llms.txt, sitemap.md.
 **Local check ✅:** Woodbridge 22191 → Miami 33101 Camry open flexible = $600 – $850 (same as page); no console errors; mobile no overflow; JSON-LD valid. Lighthouse mobile local: before 84 (TBT 560 ms) → after 86 / 91 (TBT 510 / 280 ms).
 **Sister-site comparison (9 Dec, owner asked):** sister calculator asks name/email/phone before any price although its H1 says "No Email Required" (Neon shows the range first). Improvements added to this batch: (1) mobile: calculator now right after the H1 (first input 1,500 px → 526 px; sister site 959 px), Quick Answer/checklist/badges below it; desktop unchanged; (2) `WebApplication` schema (#calculator); (3) "How Long Will Shipping Take for the Miles You Entered?" transit table (same tiers as `/car-shipping-transit-times/`) + link. Woodbridge→Orlando transit 2–4 → 2–3 days. Lighthouse mobile local after: 80 / 89 (TBT 780 / 340 ms, CLS 0).
+**After deploy (8 Dec, commit d5bbb9b):** live check ✅ (title, WebApplication, transit, Woodbridge section, calculator.js v=20261209 with new formula) · live calculator 22191→33101 Camry = $600 – $850 shown before the contact form · **Neon Test Lead 4** ✅ CRM row `ad497fad…` (15:27 UTC), Web3Forms 200, thank-you shown · IndexNow 10 URLs → 200 · GSC Request indexing /cost-calculator/ ✅. Measure on +14 days (22 Dec) and +28 days (5 Jan) against the baseline above.
 **Later:** Virginia state page route prices (VA→TX $950–1,200, VA→FL $825–1,025) are higher than the calculator → align in a later batch. Real road miles need a paid API (owner).
 
 ## 7. Change log
@@ -744,6 +745,7 @@ Barhne wale: homepage (698 → 1,510 impressions), `/car-shipping-quote/` (227 �
 | 12 Nov 2026 | 38 state pages unique content; 20 city + 20 route pages content; 226 thin pages noindex; naya layout | a595302, c2c6a46, 96e0aff, 07b6e10 |
 | 17 Nov 2026 | Quick wins (42 pages), cost page form, trust fixes, military/snowbird/another-state/Virginia content, footer addresses, hours | d4c46b0 … c4143ff |
 | 19 Nov 2026 | Lead tracking (har lead ka source/page), GTM 39 pages par, GA4 key event | 71370a8 |
+| 8 Dec 2026 | Calculator page: Neon's own version (formula = cost tables, no-email H1, Woodbridge examples, transit, FAQ 18, WebApplication, mobile tool first) | d5bbb9b |
 | 19 Nov 2026 | 7 worked pages ke liye Google "Request indexing" | — |
 | 19 Nov 2026 | Page #1 transit times: guarantee/FMCSA section, timeline + routes, seasons, din ki ranges theek; live + index request | b8759d7 |
 | 19 Nov 2026 | Page #2 California: in-state routes, Live Oak office, Hawaii→CA, qeematein route pages ke mutabiq, smog claim theek; live + index request | 036b1b5 |
